@@ -29,6 +29,55 @@ window.addEventListener('error', function (ev) {
             window.MedLadderAndroidApp.logEvent(eventName, JSON.stringify(eventParams || {}));
           }
         } catch (err) {}
+        trackMetaEvent(eventName, eventParams);
+      }
+
+      // ─── META PIXEL STANDARD EVENTS ─────────────────────────────────────────
+      // Every GA4 event that has a Meta standard-event equivalent is mirrored
+      // here, so each call site fires both with the same real plan price.
+      // Events with no Meta equivalent (quiz_start, login, ...) are skipped.
+      var META_EVENT_MAP = {
+        view_item: 'ViewContent',          // Pro plans modal opened
+        select_item: 'AddToCart',          // a Pro plan card picked
+        begin_checkout: 'InitiateCheckout',// Razorpay / Google Play opened
+        purchase: 'Purchase',              // payment verified by the server
+        sign_up: 'CompleteRegistration',   // new account (email or Google)
+        search: 'Search'                   // subject/topic search
+      };
+      function trackMetaEvent(eventName, p) {
+        try {
+          var metaName = META_EVENT_MAP[eventName];
+          if (!metaName || typeof window.fbq !== 'function') return;
+          p = p || {};
+          var data = {};
+          if (metaName === 'Search') {
+            data.search_string = String(p.search_term || '');
+          } else if (metaName === 'CompleteRegistration') {
+            data.content_name = p.method || 'email';
+            data.status = p.status === 'pending_verification' ? 'pending' : 'complete';
+          } else {
+            var items = Array.isArray(p.items) ? p.items : [];
+            var value = typeof p.value === 'number' ? p.value
+              : (items[0] && typeof items[0].price === 'number' ? items[0].price : null);
+            data.content_type = 'product';
+            data.content_ids = items.map(function (it) { return it.item_id; });
+            if (items[0] && items[0].item_name) data.content_name = items[0].item_name;
+            data.currency = p.currency || 'INR';
+            if (value !== null) data.value = value;
+            if (metaName === 'InitiateCheckout') data.num_items = items.length || 1;
+          }
+          // Purchase carries an eventID (the order id) so Meta can drop
+          // duplicates if the same order is ever reported twice.
+          if (metaName === 'Purchase' && p.transaction_id) {
+            window.fbq('track', 'Purchase', data, { eventID: 'purchase_' + p.transaction_id });
+            window.fbq('track', 'Subscribe', { value: data.value, currency: data.currency, predicted_ltv: data.value }, { eventID: 'subscribe_' + p.transaction_id });
+          } else {
+            window.fbq('track', metaName, data);
+            if (metaName === 'Purchase') {
+              window.fbq('track', 'Subscribe', { value: data.value, currency: data.currency, predicted_ltv: data.value });
+            }
+          }
+        } catch (err) {}
       }
 
       // ─── GA4 SPA VIRTUAL PAGEVIEWS ─────────────────────────────────────────
@@ -1224,10 +1273,6 @@ window.addEventListener('error', function (ev) {
                     quantity: 1
                   }]
                 });
-                // Meta Pixel Purchase Telemetry (verified payment only)
-                if (typeof window.fbq === 'function') {
-                  window.fbq('track', 'Purchase', { value: plan.price, currency: 'INR' });
-                }
                 showToast('⭐ MedLadder Pro is now ACTIVE. All 740 modules & PYQ bank unlocked!', 'success');
               } else {
                 // Verification failed — do NOT unlock Pro
@@ -3715,6 +3760,19 @@ window.addEventListener('error', function (ev) {
               if (pendingPyqDeepLink) launchPendingPyqDeepLink();
             }
             if (event === 'SIGNED_IN' && !prevUser && !recoveryMode) {
+              // Google sign-in creating a brand-new account counts as a sign-up
+              // (email sign-ups are tracked in the sign-up form). Once per user.
+              try {
+                var cu = currentUser || {};
+                var provider = cu.app_metadata && cu.app_metadata.provider;
+                var created = cu.created_at ? Date.parse(cu.created_at) : 0;
+                var suKey = 'ml_signup_tracked_' + cu.id;
+                if (provider && provider !== 'email' && created && (Date.now() - created) < 10 * 60 * 1000 &&
+                    !localStorage.getItem(suKey)) {
+                  localStorage.setItem(suKey, '1');
+                  trackEvent('sign_up', { method: provider });
+                }
+              } catch (e) {}
               if ((window.location.hash && window.location.hash.includes('access_token')) ||
                   (window.location.search && window.location.search.includes('code='))) {
                 window.history.replaceState({}, document.title, window.location.pathname);
