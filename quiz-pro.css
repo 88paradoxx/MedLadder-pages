@@ -3336,7 +3336,7 @@ html.ml-v2 .v2-classic-link button:hover{color:var(--v2-accent,#13806B)!importan
 .v3 {
   --x-bg: #F3F7F6; --x-card: #FFFFFF; --x-card2: #F5F9F8; --x-line: #DDE8E4; --x-line2: #CFDED9;
   --x-ink: #1A1433; --x-ink2: #5E5880; --x-ink3: #6B6590;
-  --x-acc: #13806B; --x-acc2: #1E9681; --x-accs: #E3F2EE; --x-acc-ink: #13806B;
+  --x-acc: #13806B; --x-acc2: #1E9681; --x-accs: #E3F2EE; --x-acc-ink: #0E6B59;
   --x-sh: 0 1px 2px rgba(40, 20, 90, .04), 0 10px 26px -14px rgba(60, 30, 140, .22);
   --x-ok: #16A34A; --x-okb: #E8F7EE; --x-bad: #E5484D; --x-badb: #FDECEC; --x-mid: #C2680A; --x-midb: #FEF3E2;
   --x-hero: linear-gradient(140deg, #1E9681 0%, #13806B 45%, #0F6B59 100%);
