@@ -10778,9 +10778,30 @@ window.addEventListener('error', function (ev) {
         };
       })(renderPYQSetup);
 
-      handleSeoRoute();
-      document.documentElement.classList.add('app-ready');
-      initAuth();
+      // First render waits until the static homepage HTML (headline, intro,
+      // subject list) has been painted and reported as the Largest
+      // Contentful Paint. LCP then lands at the first paint instead of
+      // waiting for this whole bundle to download and run. On slow
+      // connections the static HTML has painted long before this runs, so
+      // the app renders at once; the timeout caps the wait elsewhere.
+      (function () {
+        var started = false;
+        function boot() {
+          if (started) return;
+          started = true;
+          handleSeoRoute();
+          document.documentElement.classList.add('app-ready');
+          initAuth();
+        }
+        try {
+          if (!document.querySelector('.seo-static') || typeof PerformanceObserver !== 'function' ||
+              (PerformanceObserver.supportedEntryTypes || []).indexOf('largest-contentful-paint') === -1 ||
+              performance.getEntriesByType('largest-contentful-paint').length) { boot(); return; }
+          var po = new PerformanceObserver(function () { po.disconnect(); setTimeout(boot, 0); });
+          po.observe({ type: 'largest-contentful-paint', buffered: true });
+        } catch (e) { boot(); return; }
+        setTimeout(boot, 400);
+      })();
 
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
