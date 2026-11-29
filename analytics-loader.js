@@ -5,7 +5,14 @@
   // the static pages that never load app.js), so it injects the pixel init
   // file eagerly on page load. The fbq stub queues events until the
   // fbevents.js library arrives.
+  // Website only: the Android app bundles these same pages (served from
+  // https://localhost inside the app), so the pixel is skipped there and app
+  // users never show up as website visitors or website purchases.
   (function () {
+    var C = window.Capacitor;
+    var inApp = location.hostname === 'localhost' ||
+      !!(C && typeof C.isNativePlatform === 'function' && C.isNativePlatform());
+    if (inApp) return;
     var pixel = document.createElement('script');
     pixel.async = true;
     pixel.src = '/meta-pixel-init.js';
