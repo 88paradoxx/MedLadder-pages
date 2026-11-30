@@ -1744,6 +1744,37 @@ window.addEventListener('error', function (ev) {
         } catch (e) {}
       })();
 
+      // Replayed sign-in returns. Chrome's "Desktop site" toggle (and some
+      // reloads) re-sends the original Google sign-in request, so the page
+      // comes back with a ?code= that was already used, or with
+      // "OAuth state not found or expired". supabase-js treats either as a
+      // failed sign-in and deletes the session the user already has. If a
+      // session is stored and no new sign-in is waiting (its PKCE code
+      // verifier is gone), strip those params before the client reads them.
+      (function dropReplayedAuthReturn() {
+        try {
+          if (recoveryMode || recoveryTokenHash) return;
+          var ref = (SUPABASE_URL.match(/\/\/([^.]+)\./) || [])[1];
+          var stored = JSON.parse(localStorage.getItem('sb-' + ref + '-auth-token') || 'null');
+          if (!(stored && stored.refresh_token && stored.user)) return;
+          if (localStorage.getItem('sb-' + ref + '-auth-token-code-verifier')) return;
+          var url = new URL(window.location.href);
+          var hs = new URLSearchParams(url.hash.replace(/^#/, ''));
+          var keys = ['code', 'state', 'error', 'error_code', 'error_description'];
+          var changed = false;
+          keys.forEach(function (k) {
+            if (url.searchParams.has(k)) { url.searchParams.delete(k); changed = true; }
+            if (hs.has(k)) { hs.delete(k); changed = true; }
+          });
+          if (!changed) return;
+          var h = hs.toString();
+          url.hash = h ? '#' + h : '';
+          window.history.replaceState(window.history.state, '', url.toString());
+          bootUrlSearch = url.search;
+          bootUrlHash = url.hash;
+        } catch (e) {}
+      })();
+
       try {
         if (window.supabase && typeof window.supabase.createClient === 'function') {
           supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
