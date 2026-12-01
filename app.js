@@ -605,7 +605,7 @@ window.addEventListener('error', function (ev) {
           '<div id="proAuthPrompt"></div>' +
           '<div class="pro-modal-alert hidden" id="proModalAlert"></div>' +
           '<button class="pro-cta-btn" id="proCheckoutBtn">' +
-          '<span>⚡ Unlock MedLadder Pro (' + esc(planPriceLabel(plan)) + ' · ' + plan.durationLabel + ')</span>' +
+          '<span>⚡ Unlock MedLadder Pro (' + esc(planPriceDur(plan)) + ')</span>' +
           '</button>' +
           '<div class="pro-secure-note">' +
           '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>' +
@@ -727,7 +727,7 @@ window.addEventListener('error', function (ev) {
             '</div>' +
             '</div>';
           cta.classList.add('btn-needs-auth');
-          cta.innerHTML = '<span>🔒 Sign In to Unlock Pro (' + esc(planPriceLabel(plan)) + ' · ' + plan.durationLabel + ')</span>';
+          cta.innerHTML = '<span>🔒 Sign In to Unlock Pro (' + esc(planPriceDur(plan)) + ')</span>';
 
           var link = document.getElementById('proAuthInlineLink');
           if (link) {
@@ -746,7 +746,7 @@ window.addEventListener('error', function (ev) {
             '</div>' +
             '</div>';
           cta.classList.remove('btn-needs-auth');
-          cta.innerHTML = '<span>⚡ Unlock MedLadder Pro (' + esc(planPriceLabel(plan)) + ' · ' + plan.durationLabel + ')</span>';
+          cta.innerHTML = '<span>⚡ Unlock MedLadder Pro (' + esc(planPriceDur(plan)) + ')</span>';
         }
       }
 
@@ -955,11 +955,29 @@ window.addEventListener('error', function (ev) {
         return null;
       }
       function usePlayBilling() { return !!playPlugin(); }
+      // Fetch the app's local Google prices early so upgrade buttons can show them.
+      setTimeout(function () { try { loadPlayPrices(); } catch (e) { } }, 2000);
 
       // Price as Google shows it (local currency) in the app; rupees on the website.
       function planPriceLabel(plan) {
-        if (usePlayBilling()) return playPrices[plan.id] || '₹' + plan.price;
+        // In the app never fall back to rupees: Google may charge another currency/amount.
+        if (usePlayBilling()) return playPrices[plan.id] || '';
         return '₹' + plan.price;
+      }
+      // "price · duration", or just the duration while the app's Google price is loading.
+      function planPriceDur(plan) {
+        var l = planPriceLabel(plan);
+        return l ? l + ' · ' + plan.durationLabel : plan.durationLabel;
+      }
+      // Cheapest (1-month) price for "Upgrade (…)" / "from …" teasers: Google's local
+      // price in the app, rupees on the website, '' while the app price is unknown.
+      function proFromPrice() {
+        if (usePlayBilling()) return playPrices['1_month'] || '';
+        return '₹' + PRO_CONFIG.PRICE_INR;
+      }
+      function withProPrice(text) {
+        var p = proFromPrice();
+        return p ? text + ' (' + p + ')' : text;
       }
 
       function loadPlayPrices() {
@@ -980,6 +998,13 @@ window.addEventListener('error', function (ev) {
             if (playPrices[k]) el.textContent = playPrices[k];
           });
           updateProModalUI();
+          // Upgrade buttons drawn before the prices arrived show no price; fill it in.
+          var p1 = proFromPrice();
+          if (p1) {
+            var hb = document.getElementById('headerGoProBtn'); if (hb) hb.title = withProPrice('Upgrade to MedLadder Pro');
+            var db = document.getElementById('dropdownUpgradeBtn'); if (db) db.textContent = withProPrice('⚡ Upgrade to Pro');
+            var bb = document.getElementById('proBannerUpgradeBtn'); if (bb) bb.textContent = withProPrice('⚡ Upgrade');
+          }
         }).catch(function (e) {
           playPricesLoaded = false;
           console.warn('Play prices unavailable:', e && e.message);
@@ -1696,7 +1721,7 @@ window.addEventListener('error', function (ev) {
         if (isUserPro(currentUser)) {
           return '<span class="pro-badge-header" title="MedLadder Pro Active">⭐ PRO</span>';
         }
-        return '<button class="btn-go-pro" id="headerGoProBtn" title="Upgrade to MedLadder Pro (₹' + PRO_CONFIG.PRICE_INR + ')">⚡ Pro</button>';
+        return '<button class="btn-go-pro" id="headerGoProBtn" title="' + esc(withProPrice('Upgrade to MedLadder Pro')) + '">⚡ Pro</button>';
       }
 
 
@@ -2552,7 +2577,7 @@ window.addEventListener('error', function (ev) {
         var planSectionHtml = isPro
           ? '<div class="dropdown-stat-row"><span class="dropdown-stat-label">Membership</span><span class="dropdown-stat-val" style="color:#FFB23D;font-weight:800;text-align:right;">⭐ Pro Active' + proDaysLeftHtml() + '</span></div>'
           : '<div class="dropdown-stat-row"><span class="dropdown-stat-label">Plan</span><span class="dropdown-stat-val">Free (8 topics/subj)</span></div>' +
-          '<button class="dropdown-action-btn" id="dropdownUpgradeBtn" style="color:#FF7A3D;font-weight:700;">⚡ Upgrade to Pro (₹' + PRO_CONFIG.PRICE_INR + ')</button>';
+          '<button class="dropdown-action-btn" id="dropdownUpgradeBtn" style="color:#FF7A3D;font-weight:700;">' + esc(withProPrice('⚡ Upgrade to Pro')) + '</button>';
 
         return '<div class="user-menu-wrap" id="userMenuWrap">' +
           '<button class="auth-user-btn" id="authUserBtn" aria-label="User profile menu" aria-expanded="false">' +
@@ -5623,7 +5648,7 @@ window.addEventListener('error', function (ev) {
             '<span class="pro-badge-glow">FREE TIER</span>' +
             '<span class="pro-banner-text"><strong>First 8 topics unlocked</strong> in this subject. Upgrade to Pro to unlock all ' + modules.length + ' topics.</span>' +
             '</div>' +
-            '<button class="pro-banner-btn" id="proBannerUpgradeBtn">⚡ Upgrade (₹' + PRO_CONFIG.PRICE_INR + ')</button>' +
+            '<button class="pro-banner-btn" id="proBannerUpgradeBtn">' + esc(withProPrice('⚡ Upgrade')) + '</button>' +
             '</div>');
 
         app.innerHTML =
@@ -5970,7 +5995,7 @@ window.addEventListener('error', function (ev) {
         var guestOk = !currentUser && !isLocked && guestCanStart(pool);
 
         var startBtnLabel = isLocked
-          ? 'Unlock with MedLadder Pro (₹' + PRO_CONFIG.PRICE_INR + ')'
+          ? esc(withProPrice('Unlock with MedLadder Pro'))
           : ((currentUser || guestOk) ? 'Start quiz' : 'Sign in to start quiz');
         var startBtnClass = isLocked ? 'btn start btn-locked-pro' : 'btn start';
 
@@ -8188,7 +8213,7 @@ window.addEventListener('error', function (ev) {
         if (!currentUser || isUserPro(currentUser)) return '';
         return '<section class="v2-sec"><div class="v2-card2 v2-pro">' +
           '<div class="v2-cont-main"><span class="v2-pro-k">MedLadder Pro</span><span class="v2-pro-h">All ' + totalTopics() + ' topics, past papers and full-subject mocks</span>' +
-          '<span class="v2-cont-s">From ₹' + PRO_CONFIG.PRICE_INR + ' a month. You are using ' + (SUBJECT_INDEX.length * PRO_CONFIG.FREE_MODULES_PER_SUBJECT) + ' free topics.</span></div>' +
+          '<span class="v2-cont-s">' + (proFromPrice() ? 'From ' + esc(proFromPrice()) + ' a month. ' : '') + 'You are using ' + (SUBJECT_INDEX.length * PRO_CONFIG.FREE_MODULES_PER_SUBJECT) + ' free topics.</span></div>' +
           '<button class="v2-btn v2-pro-btn" id="v2ProBtn">See plans</button></div></section>';
       }
 
@@ -8902,7 +8927,7 @@ window.addEventListener('error', function (ev) {
         if (currentUser) colB += v3BadgesHtml(rd, ix);
         if (currentUser && !pro) {
           colB += '<button class="v3-pro" id="v2ProBtn"><span class="v3-pro-ic" aria-hidden="true">👑</span><span class="v3-pro-t"><b>Go Pro with MedLadder</b>' +
-            '<small>All ' + totalTopics() + ' topics, past papers and full-subject mocks from ₹' + PRO_CONFIG.PRICE_INR + '.</small></span>' + v3Ic('chev', 20) + '</button>';
+            '<small>All ' + totalTopics() + ' topics, past papers and full-subject mocks' + (proFromPrice() ? ' from ' + esc(proFromPrice()) : '') + '.</small></span>' + v3Ic('chev', 20) + '</button>';
         }
 
         var out = '<div class="v3-home"><div class="v3-col">' + colA + '</div><div class="v3-col">' + colB + '</div></div>';
