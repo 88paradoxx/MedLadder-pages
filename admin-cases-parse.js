@@ -7,11 +7,13 @@
  *   Title: Crushing chest pain and a falling BP
  *   Region: Cardiovascular          (name, short name or id: cardio, CVS, heart…)
  *   Level: Core                     (Core / Advanced)
- *   Topic: Acute coronary syndromes (optional; the region's list or your own)
+ *   Topic: Ischaemic heart disease & ACS  (must be on the region's topic list,
+ *                                          or the admin panel asks to add it)
  *   Keywords: RV infarct, V4R       (optional; searchable, never shown)
  *   Tags: NEET PG, INI-CET, USMLE
  *   Summary: A 58-year-old smoker with chest pain.
- *   Minutes: 8          Free: yes   (optional)
+ *   Minutes: 8          Free: yes   (Free: yes = free for everyone; leave out
+ *                                    or "Free: no" = Pro)
  *
  *   Case:
  *   A 58-year-old man presents with…
@@ -379,12 +381,13 @@
   var EXAMPLE = [
     'Title: Crushing chest pain and a falling BP',
     'Region: Cardiovascular',
-    'Level: Core',
-    'Topic: Acute coronary syndromes',
+    'Level: Advanced',
+    'Topic: Ischaemic heart disease & ACS',
     'Keywords: right ventricular infarction, RCA, V4R',
-    'Tags: NEET PG, INI-CET, USMLE',
+    'Tags: USMLE, NEET SS, NEET PG, FMGE, INI-CET',
     'Summary: A 58-year-old smoker with 40 minutes of central chest pain.',
-    'Free: no',
+    'Minutes: 6',
+    'Free: yes',
     '',
     'Case:',
     'A 58-year-old man presents with **40 minutes of crushing central chest pain** radiating to the jaw.',

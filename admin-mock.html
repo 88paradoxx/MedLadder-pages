@@ -147,10 +147,12 @@
         <div id="csBulk" class="am-card cs-paste" hidden>
           <h3 style="margin-top:0">Paste one or more cases</h3>
           <p class="am-hint">Paste plain text (typed, from Word, or from ChatGPT). Each case starts with its own <code>Title:</code> line (a line of <code>---</code> between cases also works).
+            Add <code>Free: yes</code> to a case to make it free for everyone; without it the case is Pro.
+            The <code>Topic:</code> must be one on that region's topic list.
             After <b>Check</b>, publish the ready cases straight away, or save them as drafts to review and add images first.
             <button type="button" class="am-linkbtn" data-fmt="csBulkEx">Show the format</button></p>
           <pre class="cs-fmt" id="csBulkEx" hidden></pre>
-          <textarea id="csBulkText" rows="14" spellcheck="false" placeholder="Title: …&#10;Region: …&#10;Level: Core&#10;&#10;Case:&#10;…&#10;&#10;Step 1&#10;Q: …&#10;A. …&#10;B. …&#10;Answer: B&#10;Explanation: …&#10;Key point: …&#10;&#10;---&#10;&#10;Title: (next case)"></textarea>
+          <textarea id="csBulkText" rows="14" spellcheck="false" placeholder="Title: …&#10;Region: …&#10;Level: Advanced&#10;Topic: …&#10;Tags: …&#10;Free: yes&#10;&#10;Case:&#10;…&#10;&#10;Step 1&#10;Q: …&#10;A. …&#10;B. …&#10;Answer: B&#10;Explanation: …&#10;Key point: …&#10;&#10;---&#10;&#10;Title: (next case)"></textarea>
           <div class="am-row cs-paste-acts">
             <button id="csBulkCheck" class="am-btn am-btn-primary" type="button">Check</button>
             <button id="csBulkPub" class="am-btn am-btn-primary" type="button" hidden>Publish now</button>
@@ -178,7 +180,7 @@
           <p class="am-hint" style="margin-top:0">Paste the whole case as text. It fills the form below; nothing is saved until you press Save.
             <button type="button" class="am-linkbtn" data-fmt="ceEx">Show the format</button></p>
           <pre class="cs-fmt" id="ceEx" hidden></pre>
-          <textarea id="cePasteText" rows="12" spellcheck="false" placeholder="Title: …&#10;Region: …&#10;Level: Core&#10;&#10;Case:&#10;…&#10;&#10;Step 1&#10;Q: …&#10;A. …&#10;B. …&#10;Answer: B&#10;Explanation: …&#10;Key point: …"></textarea>
+          <textarea id="cePasteText" rows="12" spellcheck="false" placeholder="Title: …&#10;Region: …&#10;Level: Advanced&#10;Topic: …&#10;Tags: …&#10;Free: yes&#10;&#10;Case:&#10;…&#10;&#10;Step 1&#10;Q: …&#10;A. …&#10;B. …&#10;Answer: B&#10;Explanation: …&#10;Key point: …"></textarea>
           <div class="am-row cs-paste-acts">
             <button id="cePasteGo" class="am-btn am-btn-primary" type="button">Fill the form</button>
             <button id="cePasteClose" class="am-btn" type="button">Close</button>
