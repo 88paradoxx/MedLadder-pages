@@ -102,6 +102,11 @@
   function clean(line) {
     return line.replace(/^\s*(?:#{1,6}\s*|>\s*|[-•▪]\s+)*/, '').replace(/^\*\*\s*/, '').replace(/^__\s*/, '');
   }
+  // "--- STEP 2 ---", "=== END ===", "*** ***": strip rule characters written
+  // around a marker so the marker itself can be read. Returns '' for a plain rule.
+  function unrule(line) {
+    return line.replace(/^\s*[-=*_]{2,}\s*/, '').replace(/\s*[-=*_]{2,}\s*$/, '').trim();
+  }
   // "**Answer:** C" / "Answer - C" / "ANSWER: c" → ['answer', 'C']
   function labelOf(line) {
     var c = clean(line);
@@ -197,7 +202,13 @@
 
     lines.forEach(function (raw) {
       var line = raw.replace(/\s+$/, '');
-      if (/^\s*(?:\*{3,}|_{3,}|={3,})\s*$/.test(line)) return;   // decorative rules
+      // Decorative rules, and the separators some writers put around a marker:
+      // "--- STEP 2 ---" is a step, "=== END ===" is the end of the case. Neither
+      // is case text, and neither should be left in the vignette or a key point.
+      var bare = unrule(line);
+      if (!bare && /[-=*_]{2,}/.test(line)) return;              // a rule on its own
+      if (bare !== line && /^end$/i.test(bare)) return;          // an end-of-case banner
+      if (bare !== line && stepOf(bare) && !stepOf(line)) line = bare;
       var st = stepOf(line);
       // A markdown heading ("### Clinical Case: Fever…") is a heading, not case text.
       // Its text becomes the title when no "Title:" line is given.
@@ -334,8 +345,12 @@
       if (!exp) warnings.push('Step ' + n2 + ': no explanation.');
       var lp = plain(s.lp);
       if (!lp) warnings.push('Step ' + n2 + ': no key point.');
+      // "Findings: (none)" means there is nothing new to show, so show nothing
+      // rather than a New findings panel containing the word "(none)".
+      var rev = toHtml(s.reveal);
+      if (/^\(?\s*(?:none|nil|n\/a|nothing new|no change)\s*\)?\.?$/i.test(rev.replace(/<[^>]+>/g, ' ').trim())) rev = '';
       return {
-        reveal: toHtml(s.reveal), stem: stem,
+        reveal: rev, stem: stem,
         options: s.options.map(function (o) { return { key: o.key, text: o.text.replace(/\*\*|__/g, '').trim() }; }),
         correct_key: ans || 'A', explanation: exp, learning_point: lp
       };
