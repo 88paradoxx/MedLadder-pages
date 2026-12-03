@@ -1498,6 +1498,6 @@ dialog.pv::backdrop{background:#2b2b30}
 .tn-print,.tn-print *{font-family:Arial,Helvetica,"Liberation Sans",sans-serif!important;letter-spacing:normal!important;word-spacing:normal!important;font-kerning:none!important;font-feature-settings:normal!important;font-variant-ligatures:none!important;text-rendering:auto!important;overflow-wrap:break-word!important;word-break:normal!important}
 .tn-print h1{font-weight:700}
 
-/* LaunchBuff badge is for the website only */
-html.is-native-app .launchbuff-badge,
-body.is-native-app .launchbuff-badge { display: none !important; }
+/* "Featured on" badges are for the website only */
+html.is-native-app .featured-badges,
+body.is-native-app .featured-badges { display: none !important; }

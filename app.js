@@ -2758,7 +2758,7 @@ window.addEventListener('error', function (ev) {
           '</a>' +
           '</div>' +
           directoryHtml +
-          LAUNCHBUFF_BADGE_HTML +
+          featuredBadgesHtml() +
           '<div class="footer-copy"><strong>MedLadder</strong> · Medical Entrance Exam Question Bank</div>' +
           '<div class="footer-subcopy">MBBS · FMGE · NEET PG · INI-CET · NEET SS</div>' +
           '<p class="footer-disclaimer">MedLadder is for medical exam preparation and education only. It is not medical advice and is not a substitute for clinical judgement.</p>' +
@@ -2773,8 +2773,12 @@ window.addEventListener('error', function (ev) {
       ];
       // The new-look footer: one centred column on phones, brand + links side
       // by side on wide screens. Same links as the classic footer.
-      // Website-only "Featured on LaunchBuff" badge (never shown in the Android app).
-      var LAUNCHBUFF_BADGE_HTML = '<div class="launchbuff-badge" style="display:flex;justify-content:center;margin:14px 0 6px;"><a href="https://launchbuff.com/products/medladder-7ptdnk" target="_blank" rel="noopener noreferrer" title="Featured on LaunchBuff"><img src="https://launchbuff.com/badge-featured-dark.svg" alt="Featured on LaunchBuff" width="256" height="80" loading="lazy" decoding="async" style="max-width:100%;height:auto;" /></a></div>';
+      // Homepage-only "Featured on" badges (never shown in the Android app).
+      var FEATURED_BADGES_HTML = '<div class="featured-badges" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin:14px 0 6px;"><a href="https://launchbuff.com/products/medladder-7ptdnk" target="_blank" rel="noopener noreferrer" title="Featured on LaunchBuff"><img src="https://launchbuff.com/badge-featured-dark.svg" alt="Featured on LaunchBuff" width="256" height="80" loading="lazy" decoding="async" style="max-width:100%;height:auto;" /></a><a href="https://launchigniter.com/product/medladder?ref=badge-medladder" target="_blank" rel="noopener" title="Featured on LaunchIgniter"><img src="https://launchigniter.com/api/badge/medladder?theme=light" alt="Featured on LaunchIgniter" width="212" height="55" loading="lazy" decoding="async" style="max-width:100%;height:auto;" /></a></div>';
+      function featuredBadgesHtml() {
+        var p = (window.location.pathname || '/').replace(/\/index\.html$/, '/');
+        return p === '/' ? FEATURED_BADGES_HTML : '';
+      }
 
       function v3FooterHtml(isNative, directoryHtml) {
         var year = new Date().getFullYear();
@@ -2790,7 +2794,7 @@ window.addEventListener('error', function (ev) {
             return '<a href="' + x[0] + '" target="_blank" rel="noopener noreferrer" aria-label="MedLadder on ' + x[1] + '" title="' + x[1] + '"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + x[2] + '</svg></a>';
           }).join('') + '</div></div></div>' +
           directoryHtml +
-          (isNative ? '' : LAUNCHBUFF_BADGE_HTML) +
+          (isNative ? '' : featuredBadgesHtml()) +
           '<p class="v3f-copy">© ' + year + ' MedLadder · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/pricing">Pricing</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/refunds">Refunds</a></p>' +
           '<p class="footer-disclaimer">MedLadder is for medical exam preparation and education only. It is not medical advice and is not a substitute for clinical judgement.</p>' +
           '</div></footer>';
