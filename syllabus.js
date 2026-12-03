@@ -901,7 +901,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000112,
     "name": "Pathology",
-    "questionCount": 1739,
+    "questionCount": 1737,
     "moduleCount": 64,
     "modules": [
       {
@@ -909,7 +909,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "Cellular Adaptations and Injury",
         "section": "General Pathology",
-        "questionCount": 33
+        "questionCount": 32
       },
       {
         "id": 127,
@@ -1336,7 +1336,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m61",
         "name": "Skin Pathology",
         "section": "Skin Pathology",
-        "questionCount": 44
+        "questionCount": 43
       },
       {
         "id": 188,
@@ -1357,7 +1357,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000185,
     "name": "Microbiology",
-    "questionCount": 1737,
+    "questionCount": 1736,
     "moduleCount": 31,
     "modules": [
       {
@@ -1547,7 +1547,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m26",
         "name": "Protozoology - Sporozoa",
         "section": "Parasitology",
-        "questionCount": 63
+        "questionCount": 62
       },
       {
         "id": 217,
@@ -1582,7 +1582,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000114,
     "name": "Pharmacology",
-    "questionCount": 1341,
+    "questionCount": 1340,
     "moduleCount": 52,
     "modules": [
       {
@@ -1590,7 +1590,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "Pharmacokinetics",
         "section": "General Pharmacology",
-        "questionCount": 44
+        "questionCount": 43
       },
       {
         "id": 222,
@@ -1954,7 +1954,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000115,
     "name": "Forensic Medicine",
-    "questionCount": 911,
+    "questionCount": 910,
     "moduleCount": 21,
     "modules": [
       {
@@ -2102,7 +2102,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m20",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Toxicology",
-        "questionCount": 41
+        "questionCount": 40
       }
     ]
   },
@@ -2369,7 +2369,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000117,
     "name": "Ophthalmology",
-    "questionCount": 1496,
+    "questionCount": 1495,
     "moduleCount": 26,
     "modules": [
       {
@@ -2475,7 +2475,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m14",
         "name": "Uveitis - Posterior and Panuveitis",
         "section": "Uveal Tract",
-        "questionCount": 27
+        "questionCount": 26
       },
       {
         "id": 344,
@@ -3815,7 +3815,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000155,
     "name": "OB & G",
-    "questionCount": 1711,
+    "questionCount": 1709,
     "moduleCount": 44,
     "modules": [
       {
@@ -4117,21 +4117,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m42",
         "name": "Carcinoma Endometrium",
         "section": "Gynaecologic Oncology",
-        "questionCount": 30
+        "questionCount": 29
       },
       {
         "id": 574,
         "moduleId": "m43",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Instruments",
-        "questionCount": 41
+        "questionCount": 40
       }
     ]
   },
   {
     "subjectId": 1000122,
     "name": "Pediatrics",
-    "questionCount": 1339,
+    "questionCount": 1336,
     "moduleCount": 34,
     "modules": [
       {
@@ -4139,7 +4139,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "Basics of Neonatology and Routine Newborn Care",
         "section": "Neonatology",
-        "questionCount": 53
+        "questionCount": 52
       },
       {
         "id": 576,
@@ -4167,7 +4167,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m4",
         "name": "Facets of Growth and Development",
         "section": "Growth and Development",
-        "questionCount": 54
+        "questionCount": 52
       },
       {
         "id": 580,
@@ -4377,7 +4377,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000190,
     "name": "Anaesthesia",
-    "questionCount": 999,
+    "questionCount": 995,
     "moduleCount": 24,
     "modules": [
       {
@@ -4504,7 +4504,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m17",
         "name": "Regional Anaesthesia: Techniques",
         "section": "Local and Regional Anaesthesia",
-        "questionCount": 41
+        "questionCount": 40
       },
       {
         "id": 627,
@@ -4525,7 +4525,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m20",
         "name": "Anaesthetic Implication of Concurrent Diseases",
         "section": "Anaesthesia in Specific Conditions",
-        "questionCount": 18
+        "questionCount": 16
       },
       {
         "id": 630,
@@ -4539,7 +4539,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "Complications of Anaesthesia",
         "section": "Complications of Anaesthesia",
-        "questionCount": 38
+        "questionCount": 37
       },
       {
         "id": 632,
@@ -4729,7 +4729,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000141,
     "name": "Orthopaedics",
-    "questionCount": 1355,
+    "questionCount": 1353,
     "moduleCount": 30,
     "modules": [
       {
@@ -4737,7 +4737,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "Basics of Fracture and its Management",
         "section": "Fracture and its Complications",
-        "questionCount": 88
+        "questionCount": 87
       },
       {
         "id": 658,
@@ -4884,7 +4884,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m21",
         "name": "Osteoporosis and Osteomalacia",
         "section": "Metabolic Bone Diseases",
-        "questionCount": 52
+        "questionCount": 51
       },
       {
         "id": 679,
@@ -5186,7 +5186,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000127,
     "name": "Radiology",
-    "questionCount": 1063,
+    "questionCount": 1062,
     "moduleCount": 20,
     "modules": [
       {
@@ -5222,7 +5222,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m4",
         "name": "Basics of Chest Imaging",
         "section": "Diagnostic Radiology",
-        "questionCount": 48
+        "questionCount": 47
       },
       {
         "id": 725,
@@ -5332,4 +5332,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":35169,"pyq":6937,"topics":740,"bank":28232};
+window.SYLLABUS_TOTALS = {"total":35151,"pyq":6937,"topics":740,"bank":28214};
