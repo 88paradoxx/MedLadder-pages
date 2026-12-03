@@ -73,6 +73,8 @@ function injectNativeScript(filePath) {
 
   // SEO directory navigation is for the website only.
   html = html.replace(/<nav\s+aria-label="Browse MedLadder"[\s\S]*?<\/nav>/gi, '');
+  // The LaunchBuff badge is for the website only.
+  html = html.replace(/<div class="launchbuff-badge"[^>]*>[\s\S]*?<\/a><\/div>/g, '');
 
   if (!html.includes('medladder-native.js')) {
     const tag = '<script src="/medladder-native.js" defer></script>';

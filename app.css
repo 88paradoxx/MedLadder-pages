@@ -1497,3 +1497,7 @@ dialog.pv::backdrop{background:#2b2b30}
    with tight letter-spacing make the PDF renderer merge words on Android. */
 .tn-print,.tn-print *{font-family:Arial,Helvetica,"Liberation Sans",sans-serif!important;letter-spacing:normal!important;word-spacing:normal!important;font-kerning:none!important;font-feature-settings:normal!important;font-variant-ligatures:none!important;text-rendering:auto!important;overflow-wrap:break-word!important;word-break:normal!important}
 .tn-print h1{font-weight:700}
+
+/* LaunchBuff badge is for the website only */
+html.is-native-app .launchbuff-badge,
+body.is-native-app .launchbuff-badge { display: none !important; }
