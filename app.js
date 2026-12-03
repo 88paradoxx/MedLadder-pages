@@ -6011,7 +6011,7 @@ window.addEventListener('error', function (ev) {
         var setupNoteHtml = isLocked
           ? '<p class="rr-note">This topic is part of MedLadder Pro. The first 8 topics in this subject are free.</p>'
           : (guestOk
-            ? '<p class="rr-note">Free to try \u2014 no account needed. Sign in afterwards to keep your score and open the rest of this subject.</p>'
+            ? '<p class="rr-note">Free to try \u2014 no account needed. Create a free account to keep your score and unlock the first ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.</p>'
             : (!currentUser ? '<p class="rr-note">Sign in or create a free account to take quizzes and save test history. <button class="auth-link" id="setupAuthLink">Sign in / Register</button></p>' : ''));
 
         // pool.title is "Subject \u2014 Topic": the topic is the heading, the
@@ -10080,9 +10080,9 @@ window.addEventListener('error', function (ev) {
           '</div></section>' +
           (currentUser ? '' :
             '<div class="rr-res-guest">' +
-            '<p>You answered these without an account. Sign in to keep this result' +
+            '<p>You answered these without an account. Create a free account to keep this result' +
             (wrongCount ? ' and the ' + wrongCount + ' you missed' : '') +
-            ', and to open the rest of this subject.</p>' +
+            ', and to unlock the first ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.</p>' +
             '<button class="btn" id="guestSaveBtn">Keep my result</button>' +
             '</div>') +
           missesHtml +
@@ -10109,7 +10109,7 @@ window.addEventListener('error', function (ev) {
         if (guestSaveBtn) {
           guestSaveBtn.addEventListener('click', function () {
             openAuthModal('signup', {
-              reason: 'Create a free account to keep this result and open the rest of the subject.'
+              reason: 'Create a free account to keep this result and unlock the first ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.'
             });
           });
         }

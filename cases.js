@@ -559,7 +559,33 @@
     if (P.result && !P.finished) body += '<button class="cs-btn cs-next" id="csNext">' + (P.result.next ? 'Continue the case' : 'See summary') + '</button>';
     paint('cases-play', body, backFromPlay);
     wirePlay();
-    if (scrollTo) { var t = el(scrollTo); if (t) try { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { t.scrollIntoView(); } }
+    if (scrollTo) scrollToEl(scrollTo);
+  }
+  // Every repaint re-creates the case images (vignette, ECGs, X-rays), so the page is briefly
+  // shorter until they load again. On phones that cut a smooth scroll short and left the reader
+  // on the answer explanation after "See summary". Scroll once the layout is in place, then make
+  // sure the target really is on screen as the images finish loading, unless the reader has
+  // started scrolling themselves.
+  function scrollToEl(id) {
+    var moved = false, until = Date.now() + 3000;
+    var go = function (smooth) {
+      var t = el(id); if (!t) return;
+      try { t.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }); } catch (e) { t.scrollIntoView(); }
+    };
+    var check = function () {
+      if (moved || Date.now() > until) return;
+      var t = el(id); if (!t) return;
+      var r = t.getBoundingClientRect(), h = window.innerHeight || 600;
+      if (r.top > h * 0.6 || r.bottom < 0) go(false);
+    };
+    var touch = function () { moved = true; window.removeEventListener('touchstart', touch, true); window.removeEventListener('wheel', touch, true); };
+    window.addEventListener('touchstart', touch, true);
+    window.addEventListener('wheel', touch, true);
+    setTimeout(touch, 3000);
+    (window.requestAnimationFrame || setTimeout)(function () { go(true); });
+    document.querySelectorAll('#app .cs img').forEach(function (im) { if (!im.complete) im.addEventListener('load', function () { setTimeout(check, 50); }, { once: true }); });
+    setTimeout(check, 700);
+    setTimeout(check, 1600);
   }
   function wirePlay() {
     var P = S.play;
@@ -589,6 +615,7 @@
     };
     var nx = el('csNext');
     if (nx) nx.onclick = function () {
+      if (nx.disabled) return; nx.disabled = true;
       var r = P.result; P.result = null;
       if (r && r.next) { P.step = r.next; drawPlay('csStep' + P.timeline.length); }
       else finish();
