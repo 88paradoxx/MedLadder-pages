@@ -546,6 +546,12 @@ window.addEventListener('error', function (ev) {
       function isModuleLocked(subjectId, moduleId, index) {
         if (isUserPro(currentUser)) return false;
         if (moduleId === 'all') return true; // Full subject mock exam is Pro
+        // A topic is free by its fixed key (m0..m7 are the first 8 topics each
+        // subject launched with, the same set as the free_modules table), not by
+        // where it sits on screen, so topics added in the middle of a list stay
+        // Pro and do not push a free topic out of the free set.
+        var keyNum = /^m\d+$/.test(String(moduleId)) ? parseInt(String(moduleId).slice(1), 10) : NaN;
+        if (!isNaN(keyNum)) return keyNum >= PRO_CONFIG.FREE_MODULES_PER_SUBJECT;
         if (typeof index === 'number' && index >= PRO_CONFIG.FREE_MODULES_PER_SUBJECT) return true;
         return false;
       }
@@ -774,7 +780,7 @@ window.addEventListener('error', function (ev) {
 
         if (reason === 'locked_module' && context && context.moduleName) {
           titleEl.textContent = 'Unlock ' + context.moduleName;
-          subEl.innerHTML = 'Free registered accounts include the <strong>first 8 topics</strong> in this subject. Upgrade to MedLadder Pro to unlock ' + esc(context.moduleName) + ' and all ' + totalTopics() + ' topics!';
+          subEl.innerHTML = 'Free registered accounts include <strong>8 topics</strong> in this subject. Upgrade to MedLadder Pro to unlock ' + esc(context.moduleName) + ' and all ' + totalTopics() + ' topics!';
         } else if (reason === 'battle') {
           titleEl.textContent = 'Host bigger battles with Pro';
           subEl.innerHTML = 'Free hosts can start <strong>3 battles a day</strong> with up to <strong>5 players</strong> and 20 questions. <strong>Pro</strong> hosts unlimited battles with up to <strong>100 players</strong>, any topic and up to 200 questions.';
@@ -6009,9 +6015,9 @@ window.addEventListener('error', function (ev) {
         var startBtnClass = isLocked ? 'btn start btn-locked-pro' : 'btn start';
 
         var setupNoteHtml = isLocked
-          ? '<p class="rr-note">This topic is part of MedLadder Pro. The first 8 topics in this subject are free.</p>'
+          ? '<p class="rr-note">This topic is part of MedLadder Pro. 8 topics in this subject are free.</p>'
           : (guestOk
-            ? '<p class="rr-note">Free to try \u2014 no account needed. Create a free account to keep your score and unlock the first ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.</p>'
+            ? '<p class="rr-note">Free to try \u2014 no account needed. Create a free account to keep your score and unlock ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.</p>'
             : (!currentUser ? '<p class="rr-note">Sign in or create a free account to take quizzes and save test history. <button class="auth-link" id="setupAuthLink">Sign in / Register</button></p>' : ''));
 
         // pool.title is "Subject \u2014 Topic": the topic is the heading, the
@@ -10082,7 +10088,7 @@ window.addEventListener('error', function (ev) {
             '<div class="rr-res-guest">' +
             '<p>You answered these without an account. Create a free account to keep this result' +
             (wrongCount ? ' and the ' + wrongCount + ' you missed' : '') +
-            ', and to unlock the first ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.</p>' +
+            ', and to unlock ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.</p>' +
             '<button class="btn" id="guestSaveBtn">Keep my result</button>' +
             '</div>') +
           missesHtml +
@@ -10109,7 +10115,7 @@ window.addEventListener('error', function (ev) {
         if (guestSaveBtn) {
           guestSaveBtn.addEventListener('click', function () {
             openAuthModal('signup', {
-              reason: 'Create a free account to keep this result and unlock the first ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.'
+              reason: 'Create a free account to keep this result and unlock ' + PRO_CONFIG.FREE_MODULES_PER_SUBJECT + ' topics in this subject.'
             });
           });
         }
