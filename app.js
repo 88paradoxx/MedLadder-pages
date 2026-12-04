@@ -253,7 +253,11 @@ window.addEventListener('error', function (ev) {
       function loadSiteCounts() {
         try {
           var cached = JSON.parse(localStorage.getItem('ml_site_counts') || 'null');
-          if (cached && cached.c && Date.now() - cached.at < 6 * 3600e3) { applySiteCounts(cached.c); return; }
+          // Use the saved counts only if they cover every topic in this build;
+          // after topics are added or questions re-filed they are out of date.
+          var fresh = cached && cached.c && cached.c.modules && Date.now() - cached.at < 6 * 3600e3 &&
+            SYLLABUS.every(function (s) { return (s.modules || []).every(function (m) { return m.id in cached.c.modules; }); });
+          if (fresh) { applySiteCounts(cached.c); return; }
         } catch (e) { }
         if (!supabaseClient) return;
         supabaseClient.rpc('site_counts').then(function (res) {
