@@ -2,8 +2,8 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000109,
     "name": "Anatomy",
-    "questionCount": 2055,
-    "moduleCount": 58,
+    "questionCount": 2057,
+    "moduleCount": 59,
     "modules": [
       {
         "id": 1,
@@ -94,7 +94,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m12",
         "name": "Digestive, Hepatobiliary & Genitourinary Systems",
         "section": "Histology",
-        "questionCount": 24
+        "questionCount": 25
       },
       {
         "id": 14,
@@ -108,7 +108,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m14",
         "name": "Meninges and Dural Venous Sinuses",
         "section": "Neuroanatomy",
-        "questionCount": 20
+        "questionCount": 21
       },
       {
         "id": 16,
@@ -185,14 +185,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m25",
         "name": "Deep Fascia and Triangles of the Neck",
         "section": "Head and Neck",
-        "questionCount": 31
+        "questionCount": 32
       },
       {
         "id": 27,
         "moduleId": "m26",
         "name": "Muscles, Neurovascular Anatomy of Head & Neck",
         "section": "Head and Neck",
-        "questionCount": 66
+        "questionCount": 67
       },
       {
         "id": 28,
@@ -214,6 +214,13 @@ window.SYLLABUS_DATA = [
         "name": "Pharynx",
         "section": "Head and Neck",
         "questionCount": 39
+      },
+      {
+        "id": 832,
+        "moduleId": "m58",
+        "name": "Larynx",
+        "section": "Head and Neck",
+        "questionCount": 1
       },
       {
         "id": 31,
@@ -262,7 +269,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m36",
         "name": "Thoracic Wall",
         "section": "Thorax",
-        "questionCount": 44
+        "questionCount": 45
       },
       {
         "id": 38,
@@ -297,7 +304,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m41",
         "name": "Abdominal Cavity and Peritoneum",
         "section": "Abdomen and Pelvis",
-        "questionCount": 34
+        "questionCount": 35
       },
       {
         "id": 43,
@@ -395,7 +402,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m55",
         "name": "Cardiovascular, Lymphatic and Nervous Systems",
         "section": "General Anatomy",
-        "questionCount": 7
+        "questionCount": 8
       },
       {
         "id": 57,
@@ -409,15 +416,15 @@ window.SYLLABUS_DATA = [
         "moduleId": "m57",
         "name": "Mixed / Miscellaneous Topics",
         "section": "General Anatomy",
-        "questionCount": 7
+        "questionCount": 1
       }
     ]
   },
   {
     "subjectId": 1000110,
     "name": "Physiology",
-    "questionCount": 1449,
-    "moduleCount": 40,
+    "questionCount": 1452,
+    "moduleCount": 44,
     "modules": [
       {
         "id": 59,
@@ -438,7 +445,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m2",
         "name": "Transport Across Cell Membrane",
         "section": "General Physiology",
-        "questionCount": 47
+        "questionCount": 48
       },
       {
         "id": 62,
@@ -452,21 +459,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m4",
         "name": "Body Fluids",
         "section": "General Physiology",
-        "questionCount": 67
+        "questionCount": 68
+      },
+      {
+        "id": 793,
+        "moduleId": "m40",
+        "name": "Blood and Haemostasis",
+        "section": "Blood",
+        "questionCount": 2
       },
       {
         "id": 64,
         "moduleId": "m5",
         "name": "Physiology of Nerve",
         "section": "Nerve Muscle Physiology",
-        "questionCount": 40
+        "questionCount": 41
       },
       {
         "id": 65,
         "moduleId": "m6",
         "name": "Muscle Physiology I",
         "section": "Nerve Muscle Physiology",
-        "questionCount": 51
+        "questionCount": 52
       },
       {
         "id": 66,
@@ -508,7 +522,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m12",
         "name": "Motor Physiology - 1",
         "section": "Central Nervous System",
-        "questionCount": 42
+        "questionCount": 44
       },
       {
         "id": 72,
@@ -522,7 +536,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m14",
         "name": "Hypothalamus and Limbic System",
         "section": "Central Nervous System",
-        "questionCount": 23
+        "questionCount": 24
+      },
+      {
+        "id": 794,
+        "moduleId": "m41",
+        "name": "Autonomic Nervous System",
+        "section": "Central Nervous System",
+        "questionCount": 1
+      },
+      {
+        "id": 795,
+        "moduleId": "m42",
+        "name": "Body Temperature Regulation",
+        "section": "Central Nervous System",
+        "questionCount": 1
       },
       {
         "id": 74,
@@ -550,70 +578,70 @@ window.SYLLABUS_DATA = [
         "moduleId": "m18",
         "name": "Alveolar Gas Exchange",
         "section": "The Respiratory System",
-        "questionCount": 20
+        "questionCount": 21
       },
       {
         "id": 78,
         "moduleId": "m19",
         "name": "Gas Transport in Blood",
         "section": "The Respiratory System",
-        "questionCount": 39
+        "questionCount": 41
       },
       {
         "id": 79,
         "moduleId": "m20",
         "name": "Lung Volumes and Lung Function Tests",
         "section": "The Respiratory System",
-        "questionCount": 54
+        "questionCount": 55
       },
       {
         "id": 80,
         "moduleId": "m21",
         "name": "Respiratory Adaptations in Hypoxia, Anemia and with Pressure Changes",
         "section": "The Respiratory System",
-        "questionCount": 24
+        "questionCount": 27
       },
       {
         "id": 81,
         "moduleId": "m22",
         "name": "Regulation of Respiration",
         "section": "The Respiratory System",
-        "questionCount": 28
+        "questionCount": 29
       },
       {
         "id": 82,
         "moduleId": "m23",
         "name": "Vascular System and Regional Circulation I",
         "section": "The Cardiovascular System",
-        "questionCount": 30
+        "questionCount": 32
       },
       {
         "id": 83,
         "moduleId": "m24",
         "name": "Cardiac Cycle and Cardiac Output",
         "section": "The Cardiovascular System",
-        "questionCount": 68
+        "questionCount": 71
       },
       {
         "id": 84,
         "moduleId": "m25",
         "name": "Electrophysiology of the Heart",
         "section": "The Cardiovascular System",
-        "questionCount": 52
+        "questionCount": 55
       },
       {
         "id": 85,
         "moduleId": "m26",
         "name": "Blood Pressure and Regulation",
         "section": "The Cardiovascular System",
-        "questionCount": 56
+        "questionCount": 57
       },
       {
         "id": 86,
         "moduleId": "m27",
         "name": "Gastrointestinal Secretion and Gastrointestinal Hormones",
         "section": "The Gastrointestinal Tract",
-        "questionCount": 38
+        "questionCount": 43
       },
       {
         "id": 87,
@@ -627,40 +655,47 @@ window.SYLLABUS_DATA = [
         "moduleId": "m29",
         "name": "GI Peristalsis and Motility",
         "section": "The Gastrointestinal Tract",
-        "questionCount": 33
+        "questionCount": 39
       },
       {
         "id": 89,
         "moduleId": "m30",
         "name": "Glomerular Filtration Rate, Renal Blood Flow, and Renal Clearance",
         "section": "Renal Physiology",
-        "questionCount": 61
+        "questionCount": 63
       },
       {
         "id": 90,
         "moduleId": "m31",
         "name": "Renal Tubular Functions, Urine Concentration and Dilution",
         "section": "Renal Physiology",
-        "questionCount": 47
+        "questionCount": 53
       },
       {
         "id": 91,
         "moduleId": "m32",
         "name": "Acid-Base Balance, Renal Hormones and Micturition Reflex",
         "section": "Renal Physiology",
-        "questionCount": 39
+        "questionCount": 42
       },
       {
         "id": 92,
         "moduleId": "m33",
         "name": "Pituitary and Thyroid",
         "section": "Endocrine Physiology",
-        "questionCount": 87
+        "questionCount": 89
       },
       {
         "id": 93,
         "moduleId": "m34",
         "name": "The Pancreas",
+        "section": "Endocrine Physiology",
+        "questionCount": 15
+      },
+      {
+        "id": 796,
+        "moduleId": "m43",
+        "name": "Adrenal Physiology",
         "section": "Endocrine Physiology",
         "questionCount": 15
       },
@@ -676,14 +711,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m36",
         "name": "Male Reproductive Physiology",
         "section": "Reproductive Physiology",
-        "questionCount": 33
+        "questionCount": 35
       },
       {
         "id": 96,
         "moduleId": "m37",
         "name": "Female Reproductive Physiology",
         "section": "Reproductive Physiology",
-        "questionCount": 34
+        "questionCount": 46
       },
       {
         "id": 97,
@@ -697,7 +732,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m39",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Exercise Physiology",
-        "questionCount": 78
+        "questionCount": 0
       }
     ]
   },
@@ -705,8 +740,22 @@ window.SYLLABUS_DATA = [
     "subjectId": 1000187,
     "name": "Biochemistry",
     "questionCount": 1343,
-    "moduleCount": 27,
+    "moduleCount": 34,
     "modules": [
+      {
+        "id": 797,
+        "moduleId": "m27",
+        "name": "Cell Biology and Membrane Transport",
+        "section": "Cell Biology",
+        "questionCount": 10
+      },
+      {
+        "id": 798,
+        "moduleId": "m28",
+        "name": "Hormone Action and Signal Transduction",
+        "section": "Cell Biology",
+        "questionCount": 6
+      },
       {
         "id": 99,
         "moduleId": "m0",
@@ -741,6 +790,13 @@ window.SYLLABUS_DATA = [
         "name": "Krebs Cycle",
         "section": "Carbohydrates",
         "questionCount": 21
+      },
+      {
+        "id": 799,
+        "moduleId": "m29",
+        "name": "Biological Oxidation and Electron Transport Chain",
+        "section": "Bioenergetics",
+        "questionCount": 20
       },
       {
         "id": 104,
@@ -803,7 +859,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m13",
         "name": "Metabolism of Acylglycerols and Sphingolipids",
         "section": "Lipids",
-        "questionCount": 31
+        "questionCount": 32
       },
       {
         "id": 113,
@@ -818,6 +874,13 @@ window.SYLLABUS_DATA = [
         "name": "Porphyrins and Bile Pigments",
         "section": "Enzymes and Porphyrins",
         "questionCount": 18
+      },
+      {
+        "id": 800,
+        "moduleId": "m30",
+        "name": "Metabolism of Xenobiotics",
+        "section": "Enzymes and Porphyrins",
+        "questionCount": 3
       },
       {
         "id": 115,
@@ -852,7 +915,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m20",
         "name": "Antioxidants & Minerals",
         "section": "Clinical Biochemistry & Nutrition",
-        "questionCount": 45
+        "questionCount": 53
+      },
+      {
+        "id": 801,
+        "moduleId": "m31",
+        "name": "Nutrition and Energy Metabolism",
+        "section": "Clinical Biochemistry & Nutrition",
+        "questionCount": 5
+      },
+      {
+        "id": 802,
+        "moduleId": "m32",
+        "name": "Acid-Base Balance and Buffers",
+        "section": "Clinical Biochemistry & Nutrition",
+        "questionCount": 14
+      },
+      {
+        "id": 803,
+        "moduleId": "m33",
+        "name": "Clinical Biochemistry and Laboratory Techniques",
+        "section": "Clinical Biochemistry & Nutrition",
+        "questionCount": 7
       },
       {
         "id": 120,
@@ -894,16 +978,23 @@ window.SYLLABUS_DATA = [
         "moduleId": "m26",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Genetics",
-        "questionCount": 75
+        "questionCount": 1
       }
     ]
   },
   {
     "subjectId": 1000112,
     "name": "Pathology",
-    "questionCount": 1737,
-    "moduleCount": 64,
+    "questionCount": 1738,
+    "moduleCount": 67,
     "modules": [
+      {
+        "id": 813,
+        "moduleId": "m64",
+        "name": "Laboratory Techniques and Sample Collection",
+        "section": "General Pathology",
+        "questionCount": 19
+      },
       {
         "id": 126,
         "moduleId": "m0",
@@ -951,14 +1042,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m6",
         "name": "Disorders of Hemodynamics and Hemostasis",
         "section": "General Pathology",
-        "questionCount": 33
+        "questionCount": 35
       },
       {
         "id": 133,
         "moduleId": "m7",
         "name": "Modes of Inheritance",
         "section": "General Pathology",
-        "questionCount": 35
+        "questionCount": 36
       },
       {
         "id": 134,
@@ -986,28 +1077,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m11",
         "name": "Molecular Basis of Cancer and Tumor Immunity",
         "section": "General Pathology",
-        "questionCount": 69
+        "questionCount": 70
       },
       {
         "id": 138,
         "moduleId": "m12",
         "name": "Carcinogenesis, Paraneoplastic Syndromes and Tumor Markers",
         "section": "General Pathology",
-        "questionCount": 28
+        "questionCount": 29
       },
       {
         "id": 139,
         "moduleId": "m13",
         "name": "Components of Immune System",
         "section": "General Pathology",
-        "questionCount": 32
+        "questionCount": 34
       },
       {
         "id": 140,
         "moduleId": "m14",
         "name": "Hypersensitivity and Autoimmunity",
         "section": "General Pathology",
-        "questionCount": 30
+        "questionCount": 31
       },
       {
         "id": 141,
@@ -1021,7 +1112,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m16",
         "name": "Microcytic Anemia",
         "section": "Hematology",
-        "questionCount": 34
+        "questionCount": 35
       },
       {
         "id": 143,
@@ -1056,7 +1147,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m21",
         "name": "Platelet Disorders",
         "section": "Hematology",
-        "questionCount": 25
+        "questionCount": 26
       },
       {
         "id": 148,
@@ -1070,21 +1161,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m23",
         "name": "Blood Products and Transfusion Reactions",
         "section": "Hematology",
-        "questionCount": 30
+        "questionCount": 31
       },
       {
         "id": 150,
         "moduleId": "m24",
         "name": "Acute Lymphocytic Leukemia (ALL)",
         "section": "Hematology",
-        "questionCount": 10
+        "questionCount": 11
       },
       {
         "id": 151,
         "moduleId": "m25",
         "name": "Acute Myeloid Leukemia (AML)",
         "section": "Hematology",
-        "questionCount": 14
+        "questionCount": 15
       },
       {
         "id": 152,
@@ -1098,14 +1189,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m27",
         "name": "Non Hodgkin Lymphomas: Low Grade",
         "section": "Hematology",
-        "questionCount": 23
+        "questionCount": 24
       },
       {
         "id": 154,
         "moduleId": "m28",
         "name": "Non Hodgkin Lymphomas: High Grade",
         "section": "Hematology",
-        "questionCount": 11
+        "questionCount": 12
       },
       {
         "id": 155,
@@ -1126,14 +1217,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m31",
         "name": "Leukemoid, Leukocytosis and Lymphadenitis",
         "section": "Hematology",
-        "questionCount": 10
+        "questionCount": 12
       },
       {
         "id": 158,
         "moduleId": "m32",
         "name": "Hypertensive Vascular Disease and Atherosclerosis",
         "section": "Cardiovascular System",
-        "questionCount": 38
+        "questionCount": 40
       },
       {
         "id": 159,
@@ -1175,14 +1266,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m38",
         "name": "Rheumatic Fever and Endocarditis",
         "section": "Cardiovascular System",
-        "questionCount": 12
+        "questionCount": 13
       },
       {
         "id": 165,
         "moduleId": "m39",
         "name": "Glomerular Diseases",
         "section": "Genitourinary System",
-        "questionCount": 60
+        "questionCount": 61
       },
       {
         "id": 166,
@@ -1196,7 +1287,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m41",
         "name": "Renal Tumors",
         "section": "Genitourinary System",
-        "questionCount": 11
+        "questionCount": 12
       },
       {
         "id": 168,
@@ -1210,7 +1301,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m43",
         "name": "Female Genital Tract",
         "section": "Genitourinary System",
-        "questionCount": 33
+        "questionCount": 37
       },
       {
         "id": 170,
@@ -1224,7 +1315,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m45",
         "name": "Alcoholic and Infectious Liver Diseases",
         "section": "Gastrointestinal System",
-        "questionCount": 30
+        "questionCount": 31
       },
       {
         "id": 172,
@@ -1248,6 +1339,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 23
       },
       {
+        "id": 814,
+        "moduleId": "m65",
+        "name": "Oral Cavity and Salivary Gland Pathology",
+        "section": "Gastrointestinal System",
+        "questionCount": 3
+      },
+      {
         "id": 175,
         "moduleId": "m49",
         "name": "Esophagus",
@@ -1259,14 +1357,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m50",
         "name": "Stomach",
         "section": "Gastrointestinal System",
-        "questionCount": 8
+        "questionCount": 9
       },
       {
         "id": 177,
         "moduleId": "m51",
         "name": "Small Intestine",
         "section": "Gastrointestinal System",
-        "questionCount": 16
+        "questionCount": 17
       },
       {
         "id": 178,
@@ -1308,7 +1406,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m57",
         "name": "Thyroid Glands",
         "section": "Endocrine System and Breast",
-        "questionCount": 28
+        "questionCount": 29
       },
       {
         "id": 184,
@@ -1329,7 +1427,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m60",
         "name": "Joints and Soft Tissue Tumors",
         "section": "Bone and Musculoskeletal System",
-        "questionCount": 44
+        "questionCount": 45
       },
       {
         "id": 187,
@@ -1343,43 +1441,50 @@ window.SYLLABUS_DATA = [
         "moduleId": "m62",
         "name": "Infective and Vascular CNS Pathology",
         "section": "Nervous System",
-        "questionCount": 48
+        "questionCount": 49
+      },
+      {
+        "id": 815,
+        "moduleId": "m66",
+        "name": "CNS Tumours",
+        "section": "Nervous System",
+        "questionCount": 1
       },
       {
         "id": 189,
         "moduleId": "m63",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Nervous System",
-        "questionCount": 57
+        "questionCount": 3
       }
     ]
   },
   {
     "subjectId": 1000185,
     "name": "Microbiology",
-    "questionCount": 1736,
-    "moduleCount": 31,
+    "questionCount": 1738,
+    "moduleCount": 37,
     "modules": [
       {
         "id": 190,
         "moduleId": "m0",
         "name": "General Microbiology",
         "section": "General Microbiology",
-        "questionCount": 125
+        "questionCount": 131
       },
       {
         "id": 191,
         "moduleId": "m1",
         "name": "Components of Immune System",
         "section": "Immunology",
-        "questionCount": 51
+        "questionCount": 53
       },
       {
         "id": 192,
         "moduleId": "m2",
         "name": "Structure and Functions of the Immune System & Immune Response",
         "section": "Immunology",
-        "questionCount": 118
+        "questionCount": 120
       },
       {
         "id": 193,
@@ -1389,25 +1494,32 @@ window.SYLLABUS_DATA = [
         "questionCount": 65
       },
       {
+        "id": 758,
+        "moduleId": "m31",
+        "name": "Staphylococcus and Micrococcus",
+        "section": "Bacteriology",
+        "questionCount": 25
+      },
+      {
         "id": 194,
         "moduleId": "m4",
         "name": "Streptococci and Enterococci",
         "section": "Bacteriology",
-        "questionCount": 39
+        "questionCount": 42
       },
       {
         "id": 195,
         "moduleId": "m5",
         "name": "Corynebacterium, Listeria and Actinomyces",
         "section": "Bacteriology",
-        "questionCount": 42
+        "questionCount": 43
       },
       {
         "id": 196,
         "moduleId": "m6",
         "name": "Clostridium and Bacillus",
         "section": "Bacteriology",
-        "questionCount": 55
+        "questionCount": 57
       },
       {
         "id": 197,
@@ -1421,35 +1533,35 @@ window.SYLLABUS_DATA = [
         "moduleId": "m8",
         "name": "Other Mycobacteria",
         "section": "Bacteriology",
-        "questionCount": 21
+        "questionCount": 23
       },
       {
         "id": 199,
         "moduleId": "m9",
         "name": "Escherichia, Proteus and Klebsiella",
         "section": "Bacteriology",
-        "questionCount": 30
+        "questionCount": 32
       },
       {
         "id": 200,
         "moduleId": "m10",
         "name": "Shigella and Salmonella",
         "section": "Bacteriology",
-        "questionCount": 26
+        "questionCount": 27
       },
       {
         "id": 201,
         "moduleId": "m11",
         "name": "Vibrio and Campylobacterales",
         "section": "Bacteriology",
-        "questionCount": 30
+        "questionCount": 35
       },
       {
         "id": 202,
         "moduleId": "m12",
         "name": "Pseudomonas and Burkholderiales",
         "section": "Bacteriology",
-        "questionCount": 26
+        "questionCount": 27
       },
       {
         "id": 203,
@@ -1470,7 +1582,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m15",
         "name": "Gram Negative Cocci",
         "section": "Bacteriology",
-        "questionCount": 32
+        "questionCount": 34
       },
       {
         "id": 206,
@@ -1491,42 +1603,77 @@ window.SYLLABUS_DATA = [
         "moduleId": "m18",
         "name": "General Properties of Viruses",
         "section": "Virology",
+        "questionCount": 31
+      },
+      {
+        "id": 759,
+        "moduleId": "m32",
+        "name": "Herpesviruses",
+        "section": "Virology",
+        "questionCount": 48
+      },
+      {
+        "id": 760,
+        "moduleId": "m33",
+        "name": "Poxviruses, Papillomaviruses, Polyomaviruses and Parvoviruses",
+        "section": "Virology",
+        "questionCount": 36
+      },
+      {
+        "id": 761,
+        "moduleId": "m34",
+        "name": "Respiratory Viruses - Orthomyxo, Paramyxo and Adenoviruses",
+        "section": "Virology",
+        "questionCount": 33
+      },
+      {
+        "id": 762,
+        "moduleId": "m35",
+        "name": "Rabies",
+        "section": "Virology",
         "questionCount": 18
+      },
+      {
+        "id": 763,
+        "moduleId": "m36",
+        "name": "HIV and Other Retroviruses",
+        "section": "Virology",
+        "questionCount": 43
       },
       {
         "id": 209,
         "moduleId": "m19",
         "name": "Hepatitis",
         "section": "Virology",
-        "questionCount": 83
+        "questionCount": 84
       },
       {
         "id": 210,
         "moduleId": "m20",
         "name": "Arboviruses and Picorna Viruses",
         "section": "Virology",
-        "questionCount": 39
+        "questionCount": 47
       },
       {
         "id": 211,
         "moduleId": "m21",
         "name": "Miscellaneous Viruses - Rubella, Coronaviruses, Prions, Rotavirus, Filovirus, Zika Virus and Nipah Virus",
         "section": "Virology",
-        "questionCount": 226
+        "questionCount": 37
       },
       {
         "id": 212,
         "moduleId": "m22",
         "name": "Superficial and Systemic Mycoses",
         "section": "Mycology",
-        "questionCount": 90
+        "questionCount": 91
       },
       {
         "id": 213,
         "moduleId": "m23",
         "name": "Opportunistic Mycoses",
         "section": "Mycology",
-        "questionCount": 75
+        "questionCount": 79
       },
       {
         "id": 214,
@@ -1540,99 +1687,113 @@ window.SYLLABUS_DATA = [
         "moduleId": "m25",
         "name": "Protozoology - Amoebae, Ciliates & Flagellates",
         "section": "Parasitology",
-        "questionCount": 70
+        "questionCount": 74
       },
       {
         "id": 216,
         "moduleId": "m26",
         "name": "Protozoology - Sporozoa",
         "section": "Parasitology",
-        "questionCount": 62
+        "questionCount": 65
       },
       {
         "id": 217,
         "moduleId": "m27",
         "name": "Helminthology - Cestodes & Trematodes",
         "section": "Parasitology",
-        "questionCount": 49
+        "questionCount": 53
       },
       {
         "id": 218,
         "moduleId": "m28",
         "name": "Helminthology - Nematodes",
         "section": "Parasitology",
-        "questionCount": 39
+        "questionCount": 40
       },
       {
         "id": 219,
         "moduleId": "m29",
         "name": "Applied Microbiology",
         "section": "Applied Microbiology",
-        "questionCount": 57
+        "questionCount": 62
       },
       {
         "id": 220,
         "moduleId": "m30",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Applied Microbiology",
-        "questionCount": 90
+        "questionCount": 5
       }
     ]
   },
   {
     "subjectId": 1000114,
     "name": "Pharmacology",
-    "questionCount": 1340,
-    "moduleCount": 52,
+    "questionCount": 1333,
+    "moduleCount": 61,
     "modules": [
       {
         "id": 221,
         "moduleId": "m0",
         "name": "Pharmacokinetics",
         "section": "General Pharmacology",
-        "questionCount": 43
+        "questionCount": 46
       },
       {
         "id": 222,
         "moduleId": "m1",
         "name": "Clinical Trials and Miscellaneous",
         "section": "General Pharmacology",
-        "questionCount": 24
+        "questionCount": 26
       },
       {
         "id": 223,
         "moduleId": "m2",
         "name": "Sympathomimetics",
         "section": "Autonomic Nervous System",
-        "questionCount": 56
+        "questionCount": 58
+      },
+      {
+        "id": 782,
+        "moduleId": "m52",
+        "name": "Adrenergic Blockers",
+        "section": "Autonomic Nervous System",
+        "questionCount": 6
       },
       {
         "id": 224,
         "moduleId": "m3",
         "name": "Drugs for Glaucoma",
         "section": "Autonomic Nervous System",
-        "questionCount": 9
+        "questionCount": 10
+      },
+      {
+        "id": 783,
+        "moduleId": "m53",
+        "name": "Skeletal Muscle Relaxants",
+        "section": "Autonomic Nervous System",
+        "questionCount": 3
       },
       {
         "id": 740,
         "moduleId": "m51",
         "name": "Parasympathomimetics & Cholinergic Agonists",
         "section": "Autonomic Nervous System",
-        "questionCount": 59
+        "questionCount": 60
       },
       {
         "id": 225,
         "moduleId": "m4",
         "name": "Anti-Anginal Drugs",
         "section": "Cardiovascular System",
-        "questionCount": 14
+        "questionCount": 15
       },
       {
         "id": 226,
         "moduleId": "m5",
         "name": "Heart Failure Drugs",
         "section": "Cardiovascular System",
-        "questionCount": 32
+        "questionCount": 33
       },
       {
         "id": 227,
@@ -1646,7 +1807,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m7",
         "name": "Diuretics",
         "section": "Cardiovascular System",
-        "questionCount": 43
+        "questionCount": 46
       },
       {
         "id": 229,
@@ -1660,35 +1821,49 @@ window.SYLLABUS_DATA = [
         "moduleId": "m9",
         "name": "Hypolipidemic Drugs",
         "section": "Cardiovascular System",
-        "questionCount": 18
+        "questionCount": 21
       },
       {
         "id": 231,
         "moduleId": "m10",
         "name": "Renin-Angiotensin-Aldosterone System",
         "section": "Cardiovascular System",
-        "questionCount": 30
+        "questionCount": 31
       },
       {
         "id": 232,
         "moduleId": "m11",
         "name": "Anti-diuretics",
         "section": "Cardiovascular System",
-        "questionCount": 9
+        "questionCount": 10
+      },
+      {
+        "id": 784,
+        "moduleId": "m54",
+        "name": "General and Local Anaesthetics",
+        "section": "Central and Peripheral Nervous System",
+        "questionCount": 35
+      },
+      {
+        "id": 785,
+        "moduleId": "m55",
+        "name": "Sedative-Hypnotics and Alcohol",
+        "section": "Central and Peripheral Nervous System",
+        "questionCount": 3
       },
       {
         "id": 233,
         "moduleId": "m12",
         "name": "Anti-epileptics I",
         "section": "Central and Peripheral Nervous System",
-        "questionCount": 41
+        "questionCount": 43
       },
       {
         "id": 234,
         "moduleId": "m13",
         "name": "Anti-manic Drugs",
         "section": "Central and Peripheral Nervous System",
-        "questionCount": 9
+        "questionCount": 10
       },
       {
         "id": 235,
@@ -1698,25 +1873,39 @@ window.SYLLABUS_DATA = [
         "questionCount": 33
       },
       {
+        "id": 786,
+        "moduleId": "m56",
+        "name": "Antipsychotic Drugs",
+        "section": "Central and Peripheral Nervous System",
+        "questionCount": 1
+      },
+      {
+        "id": 787,
+        "moduleId": "m57",
+        "name": "Antiparkinsonian Drugs",
+        "section": "Central and Peripheral Nervous System",
+        "questionCount": 2
+      },
+      {
         "id": 236,
         "moduleId": "m15",
         "name": "Opioids - Functions and Classification",
         "section": "Central and Peripheral Nervous System",
-        "questionCount": 29
+        "questionCount": 35
       },
       {
         "id": 237,
         "moduleId": "m16",
         "name": "Synthetic Opioids",
         "section": "Central and Peripheral Nervous System",
-        "questionCount": 12
+        "questionCount": 20
       },
       {
         "id": 238,
         "moduleId": "m17",
         "name": "Opioid Antagonists",
         "section": "Central and Peripheral Nervous System",
-        "questionCount": 5
+        "questionCount": 7
       },
       {
         "id": 239,
@@ -1730,14 +1919,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m19",
         "name": "Antimalarial Drugs",
         "section": "Antimicrobials",
-        "questionCount": 22
+        "questionCount": 25
       },
       {
         "id": 241,
         "moduleId": "m20",
         "name": "Sulfonamides, Quinolones and Urinary Antiseptics",
         "section": "Antimicrobials",
-        "questionCount": 18
+        "questionCount": 19
       },
       {
         "id": 242,
@@ -1745,6 +1934,13 @@ window.SYLLABUS_DATA = [
         "name": "Antimicrobials Acting on 30S Subunit",
         "section": "Antimicrobials",
         "questionCount": 7
+      },
+      {
+        "id": 788,
+        "moduleId": "m58",
+        "name": "Macrolides and Other Protein Synthesis Inhibitors",
+        "section": "Antimicrobials",
+        "questionCount": 5
       },
       {
         "id": 243,
@@ -1765,7 +1961,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m24",
         "name": "Cephalosporins, Vancomycin and Carbapenems",
         "section": "Antimicrobials",
-        "questionCount": 15
+        "questionCount": 17
       },
       {
         "id": 246,
@@ -1779,14 +1975,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m26",
         "name": "Antifungal Agents",
         "section": "Antimicrobials",
-        "questionCount": 29
+        "questionCount": 31
       },
       {
         "id": 248,
         "moduleId": "m27",
         "name": "First Line Drugs for Tuberculosis",
         "section": "Antimicrobials",
-        "questionCount": 30
+        "questionCount": 31
       },
       {
         "id": 249,
@@ -1814,7 +2010,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m31",
         "name": "Hypothalamus and Pituitary",
         "section": "Endocrine System",
-        "questionCount": 12
+        "questionCount": 15
       },
       {
         "id": 253,
@@ -1849,14 +2045,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m36",
         "name": "OCPs, Estrogens and Progestins",
         "section": "Endocrine System",
-        "questionCount": 17
+        "questionCount": 18
       },
       {
         "id": 258,
         "moduleId": "m37",
         "name": "Androgens and Drugs for Erectile Dysfunction",
         "section": "Endocrine System",
-        "questionCount": 13
+        "questionCount": 15
       },
       {
         "id": 259,
@@ -1866,11 +2062,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 3
       },
       {
+        "id": 789,
+        "moduleId": "m59",
+        "name": "Autacoids - Histamine, Serotonin and Prostaglandins",
+        "section": "Autacoids",
+        "questionCount": 4
+      },
+      {
         "id": 260,
         "moduleId": "m39",
         "name": "NSAIDs",
         "section": "Autacoids",
-        "questionCount": 29
+        "questionCount": 30
       },
       {
         "id": 261,
@@ -1891,14 +2094,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m42",
         "name": "Antiplatelets, Fibrinolytics and Antifibrinolytics",
         "section": "Hematology",
-        "questionCount": 25
+        "questionCount": 27
       },
       {
         "id": 264,
         "moduleId": "m43",
         "name": "Anticoagulants",
         "section": "Hematology",
-        "questionCount": 33
+        "questionCount": 36
       },
       {
         "id": 265,
@@ -1912,14 +2115,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m45",
         "name": "Acid Peptic Disorders and Inflammatory Bowel Disease",
         "section": "Gastrointestinal System",
-        "questionCount": 16
+        "questionCount": 21
       },
       {
         "id": 267,
         "moduleId": "m46",
         "name": "Anti-emetics and Drugs Affecting Gastrointestinal Motility",
         "section": "Gastrointestinal System",
-        "questionCount": 24
+        "questionCount": 25
       },
       {
         "id": 268,
@@ -1933,29 +2136,36 @@ window.SYLLABUS_DATA = [
         "moduleId": "m48",
         "name": "Monoclonal Antibodies",
         "section": "Anti-Neoplastic Agents",
-        "questionCount": 10
+        "questionCount": 14
       },
       {
         "id": 270,
         "moduleId": "m49",
         "name": "Interleukins, Growth Factors and Targeted Therapies",
         "section": "Anti-Neoplastic Agents",
-        "questionCount": 21
+        "questionCount": 23
+      },
+      {
+        "id": 790,
+        "moduleId": "m60",
+        "name": "Heavy Metal Poisoning, Chelators and Antidotes",
+        "section": "Toxicology",
+        "questionCount": 14
       },
       {
         "id": 271,
         "moduleId": "m50",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Anti-Neoplastic Agents",
-        "questionCount": 166
+        "questionCount": 15
       }
     ]
   },
   {
     "subjectId": 1000115,
     "name": "Forensic Medicine",
-    "questionCount": 910,
-    "moduleCount": 21,
+    "questionCount": 911,
+    "moduleCount": 26,
     "modules": [
       {
         "id": 272,
@@ -1979,18 +2189,32 @@ window.SYLLABUS_DATA = [
         "questionCount": 23
       },
       {
+        "id": 820,
+        "moduleId": "m21",
+        "name": "Forensic Science - Blood Stains, Trace Evidence and DNA",
+        "section": "Identification",
+        "questionCount": 10
+      },
+      {
         "id": 275,
         "moduleId": "m3",
         "name": "BNS, BNSS, and BSA",
         "section": "Medical Jurisprudence",
-        "questionCount": 114
+        "questionCount": 115
+      },
+      {
+        "id": 821,
+        "moduleId": "m22",
+        "name": "Medical Ethics, Negligence and Legal Procedure",
+        "section": "Medical Jurisprudence",
+        "questionCount": 8
       },
       {
         "id": 276,
         "moduleId": "m4",
         "name": "Death and Post-Mortem Changes",
         "section": "Death, PM Changes",
-        "questionCount": 73
+        "questionCount": 74
       },
       {
         "id": 277,
@@ -2004,7 +2228,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m6",
         "name": "Mechanical Injuries",
         "section": "Injuries",
-        "questionCount": 55
+        "questionCount": 56
       },
       {
         "id": 279,
@@ -2028,6 +2252,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 53
       },
       {
+        "id": 822,
+        "moduleId": "m23",
+        "name": "Torture and Custodial Violence",
+        "section": "Injuries",
+        "questionCount": 5
+      },
+      {
         "id": 282,
         "moduleId": "m10",
         "name": "Mechanical Asphyxia",
@@ -2046,14 +2277,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m12",
         "name": "Sexual Offences and Abortion",
         "section": "Sexual Offences and Abortion",
-        "questionCount": 87
+        "questionCount": 88
       },
       {
         "id": 285,
         "moduleId": "m13",
         "name": "Childhood Violence, Infanticide and Starvation",
         "section": "Childhood Violence, Infanticide and Starvation",
-        "questionCount": 29
+        "questionCount": 32
+      },
+      {
+        "id": 823,
+        "moduleId": "m24",
+        "name": "Forensic Psychiatry",
+        "section": "Forensic Psychiatry",
+        "questionCount": 9
       },
       {
         "id": 286,
@@ -2084,6 +2322,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 30
       },
       {
+        "id": 824,
+        "moduleId": "m25",
+        "name": "Drugs of Abuse",
+        "section": "Toxicology",
+        "questionCount": 2
+      },
+      {
         "id": 290,
         "moduleId": "m18",
         "name": "Inorganic Irritants - Metallic and Non-metallic",
@@ -2102,15 +2347,15 @@ window.SYLLABUS_DATA = [
         "moduleId": "m20",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Toxicology",
-        "questionCount": 40
+        "questionCount": 0
       }
     ]
   },
   {
     "subjectId": 1000116,
     "name": "ENT",
-    "questionCount": 1115,
-    "moduleCount": 36,
+    "questionCount": 1114,
+    "moduleCount": 42,
     "modules": [
       {
         "id": 293,
@@ -2138,7 +2383,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m3",
         "name": "Anatomy of Mastoid",
         "section": "Ear",
-        "questionCount": 6
+        "questionCount": 7
       },
       {
         "id": 297,
@@ -2153,6 +2398,13 @@ window.SYLLABUS_DATA = [
         "name": "Disorders of External Ear",
         "section": "Ear",
         "questionCount": 20
+      },
+      {
+        "id": 807,
+        "moduleId": "m36",
+        "name": "Acute Otitis Media and Otitis Media with Effusion",
+        "section": "Ear",
+        "questionCount": 5
       },
       {
         "id": 299,
@@ -2187,7 +2439,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m10",
         "name": "Tumors of Ear",
         "section": "Ear",
-        "questionCount": 37
+        "questionCount": 38
+      },
+      {
+        "id": 808,
+        "moduleId": "m37",
+        "name": "Temporal Bone Fractures and Ear Trauma",
+        "section": "Ear",
+        "questionCount": 11
       },
       {
         "id": 304,
@@ -2222,7 +2481,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m15",
         "name": "Audiometric Tests and Special Tests of Hearing",
         "section": "Ear",
-        "questionCount": 47
+        "questionCount": 48
+      },
+      {
+        "id": 809,
+        "moduleId": "m38",
+        "name": "Hearing Aids and Implantable Devices",
+        "section": "Ear",
+        "questionCount": 13
       },
       {
         "id": 309,
@@ -2264,7 +2530,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m21",
         "name": "Rhinitis",
         "section": "Nose",
-        "questionCount": 17
+        "questionCount": 18
       },
       {
         "id": 315,
@@ -2295,11 +2561,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 41
       },
       {
+        "id": 810,
+        "moduleId": "m39",
+        "name": "Oral Cavity Lesions",
+        "section": "Oral Cavity",
+        "questionCount": 4
+      },
+      {
         "id": 319,
         "moduleId": "m26",
         "name": "Anatomy and Physiology of Pharynx",
         "section": "Pharynx",
-        "questionCount": 53
+        "questionCount": 55
       },
       {
         "id": 320,
@@ -2320,7 +2593,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m29",
         "name": "Nasopharyngeal Angiofibroma",
         "section": "Pharynx",
-        "questionCount": 30
+        "questionCount": 31
       },
       {
         "id": 323,
@@ -2341,7 +2614,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m32",
         "name": "Stridor and Congenital Conditions of Larynx",
         "section": "Larynx",
-        "questionCount": 78
+        "questionCount": 80
       },
       {
         "id": 326,
@@ -2355,29 +2628,43 @@ window.SYLLABUS_DATA = [
         "moduleId": "m34",
         "name": "Laryngeal Carcinoma",
         "section": "Larynx",
-        "questionCount": 33
+        "questionCount": 35
+      },
+      {
+        "id": 811,
+        "moduleId": "m40",
+        "name": "Head and Neck Cancer and Neck Dissection",
+        "section": "Head and Neck",
+        "questionCount": 11
+      },
+      {
+        "id": 812,
+        "moduleId": "m41",
+        "name": "Foreign Bodies in ENT",
+        "section": "Head and Neck",
+        "questionCount": 6
       },
       {
         "id": 328,
         "moduleId": "m35",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Instruments",
-        "questionCount": 70
+        "questionCount": 8
       }
     ]
   },
   {
     "subjectId": 1000117,
     "name": "Ophthalmology",
-    "questionCount": 1495,
-    "moduleCount": 26,
+    "questionCount": 1496,
+    "moduleCount": 28,
     "modules": [
       {
         "id": 329,
         "moduleId": "m0",
         "name": "Anatomy and Development of Eye",
         "section": "Basics of Ophthalmology",
-        "questionCount": 43
+        "questionCount": 45
       },
       {
         "id": 330,
@@ -2401,11 +2688,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 24
       },
       {
+        "id": 828,
+        "moduleId": "m26",
+        "name": "Ocular Pharmacology",
+        "section": "Ocular Pharmacology",
+        "questionCount": 5
+      },
+      {
         "id": 333,
         "moduleId": "m4",
         "name": "Conjunctiva",
         "section": "Conjunctiva",
-        "questionCount": 126
+        "questionCount": 128
       },
       {
         "id": 334,
@@ -2419,35 +2713,35 @@ window.SYLLABUS_DATA = [
         "moduleId": "m6",
         "name": "Basics of Cornea and Infectious Keratitis",
         "section": "Cornea",
-        "questionCount": 98
+        "questionCount": 99
       },
       {
         "id": 336,
         "moduleId": "m7",
         "name": "Non-infectious Disorders of Cornea",
         "section": "Cornea",
-        "questionCount": 61
+        "questionCount": 63
       },
       {
         "id": 337,
         "moduleId": "m8",
         "name": "Retinal Vascular Disorders and Retinal Detachment",
         "section": "Retina and Vitreous",
-        "questionCount": 109
+        "questionCount": 113
       },
       {
         "id": 338,
         "moduleId": "m9",
         "name": "Macular Disorders, Retinal Dystrophies, and Vitreal Disorders",
         "section": "Retina and Vitreous",
-        "questionCount": 67
+        "questionCount": 70
       },
       {
         "id": 339,
         "moduleId": "m10",
         "name": "Lens - Introduction, Types of Cataract and Clinical Features",
         "section": "Lens",
-        "questionCount": 45
+        "questionCount": 46
       },
       {
         "id": 340,
@@ -2461,7 +2755,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m12",
         "name": "Glaucoma",
         "section": "Glaucoma",
-        "questionCount": 132
+        "questionCount": 134
       },
       {
         "id": 342,
@@ -2489,14 +2783,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m16",
         "name": "Disorders of Lacrimal Apparatus and Glands of the Eye",
         "section": "Lid and Lacrimal Apparatus",
-        "questionCount": 28
+        "questionCount": 30
       },
       {
         "id": 346,
         "moduleId": "m17",
         "name": "Orbit Anatomy and Ocular Injuries",
         "section": "Orbit",
-        "questionCount": 59
+        "questionCount": 60
       },
       {
         "id": 347,
@@ -2510,7 +2804,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m19",
         "name": "Strabismus - Introduction, Symptomatology, and Evaluation",
         "section": "Specific Disorders of the Eye",
-        "questionCount": 43
+        "questionCount": 44
       },
       {
         "id": 349,
@@ -2531,14 +2825,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "Disorders of Optic Nerve and Gaze Palsies",
         "section": "Specific Disorders of the Eye",
-        "questionCount": 104
+        "questionCount": 106
       },
       {
         "id": 352,
         "moduleId": "m23",
         "name": "Tumors of Eye",
         "section": "Specific Disorders of the Eye",
-        "questionCount": 55
+        "questionCount": 56
+      },
+      {
+        "id": 829,
+        "moduleId": "m27",
+        "name": "Community Ophthalmology",
+        "section": "Practical Ophthalmology",
+        "questionCount": 5
       },
       {
         "id": 353,
@@ -2552,14 +2853,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m25",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Instruments",
-        "questionCount": 36
+        "questionCount": 3
       }
     ]
   },
   {
     "subjectId": 1000118,
     "name": "PSM",
-    "questionCount": 2147,
+    "questionCount": 2150,
     "moduleCount": 56,
     "modules": [
       {
@@ -2567,14 +2868,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "History of Medicine",
         "section": "History of Medicine",
-        "questionCount": 2
+        "questionCount": 5
       },
       {
         "id": 356,
         "moduleId": "m1",
         "name": "Health Determinants and Indicators",
         "section": "Concepts of Health and Disease",
-        "questionCount": 54
+        "questionCount": 59
       },
       {
         "id": 357,
@@ -2602,14 +2903,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m5",
         "name": "Experimental Epidemiology",
         "section": "Epidemiology",
-        "questionCount": 7
+        "questionCount": 8
       },
       {
         "id": 361,
         "moduleId": "m6",
         "name": "Basic Definitions in Infectious Disease Epidemiology",
         "section": "Epidemiology",
-        "questionCount": 22
+        "questionCount": 24
       },
       {
         "id": 362,
@@ -2623,28 +2924,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m8",
         "name": "Principles of Immunization and Vaccination",
         "section": "Epidemiology",
-        "questionCount": 33
+        "questionCount": 34
       },
       {
         "id": 364,
         "moduleId": "m9",
         "name": "Vaccine Production and Storage",
         "section": "Epidemiology",
-        "questionCount": 8
+        "questionCount": 10
       },
       {
         "id": 365,
         "moduleId": "m10",
         "name": "Sterilization and Disinfection",
         "section": "Epidemiology",
-        "questionCount": 3
+        "questionCount": 8
       },
       {
         "id": 366,
         "moduleId": "m11",
         "name": "Screening",
         "section": "Screening",
-        "questionCount": 128
+        "questionCount": 133
       },
       {
         "id": 367,
@@ -2658,21 +2959,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m13",
         "name": "Bacterial Respiratory Infections",
         "section": "Epidemiology of Communicable Diseases",
-        "questionCount": 10
+        "questionCount": 12
       },
       {
         "id": 369,
         "moduleId": "m14",
         "name": "Intestinal Infections",
         "section": "Epidemiology of Communicable Diseases",
-        "questionCount": 30
+        "questionCount": 37
       },
       {
         "id": 370,
         "moduleId": "m15",
         "name": "Arthropod-Borne Infections",
         "section": "Epidemiology of Communicable Diseases",
-        "questionCount": 32
+        "questionCount": 34
       },
       {
         "id": 371,
@@ -2686,28 +2987,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m17",
         "name": "Zoonotic Infections - Bacterial & Parasitic",
         "section": "Epidemiology of Communicable Diseases",
-        "questionCount": 13
+        "questionCount": 14
       },
       {
         "id": 373,
         "moduleId": "m18",
         "name": "STDs and Surface Infections",
         "section": "Epidemiology of Communicable Diseases",
-        "questionCount": 24
+        "questionCount": 25
       },
       {
         "id": 374,
         "moduleId": "m19",
         "name": "Non-Communicable Diseases - Cardiovascular Diseases and Diabetes",
         "section": "Epidemiology of Non-Communicable Diseases",
-        "questionCount": 31
+        "questionCount": 34
       },
       {
         "id": 375,
         "moduleId": "m20",
         "name": "Non-Communicable Diseases - Cancer, Obesity and Blindness",
         "section": "Epidemiology of Non-Communicable Diseases",
-        "questionCount": 22
+        "questionCount": 27
       },
       {
         "id": 376,
@@ -2721,70 +3022,70 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "National Health Programmes II - NLEP, NTEP & NACO",
         "section": "Indian Health Programmes",
-        "questionCount": 96
+        "questionCount": 102
       },
       {
         "id": 378,
         "moduleId": "m23",
         "name": "National Health Programmes III - NIS, JSY, RBSK and Others",
         "section": "Indian Health Programmes",
-        "questionCount": 60
+        "questionCount": 67
       },
       {
         "id": 379,
         "moduleId": "m24",
         "name": "Demography I: Demographic Cycle, Annual Growth Rate and Age Pyramid",
         "section": "Demography and Family Planning",
-        "questionCount": 51
+        "questionCount": 53
       },
       {
         "id": 380,
         "moduleId": "m25",
         "name": "Demography II: Demographic Indicators",
         "section": "Demography and Family Planning",
-        "questionCount": 79
+        "questionCount": 89
       },
       {
         "id": 381,
         "moduleId": "m26",
         "name": "Family Planning",
         "section": "Demography and Family Planning",
-        "questionCount": 76
+        "questionCount": 79
       },
       {
         "id": 382,
         "moduleId": "m27",
         "name": "Preventive Obstetrics, Paediatrics and Geriatrics",
         "section": "Preventive Obstetrics, Paediatrics and Geriatrics",
-        "questionCount": 48
+        "questionCount": 62
       },
       {
         "id": 383,
         "moduleId": "m28",
         "name": "Micronutrients and Water",
         "section": "Nutrition and Health",
-        "questionCount": 153
+        "questionCount": 168
       },
       {
         "id": 384,
         "moduleId": "m29",
         "name": "Food Quality and Processing",
         "section": "Nutrition and Health",
-        "questionCount": 38
+        "questionCount": 40
       },
       {
         "id": 385,
         "moduleId": "m30",
         "name": "Concepts of Sociology and Psychology",
         "section": "Medicine and Social Sciences",
-        "questionCount": 21
+        "questionCount": 26
       },
       {
         "id": 386,
         "moduleId": "m31",
         "name": "Social Organization and Economics",
         "section": "Medicine and Social Sciences",
-        "questionCount": 27
+        "questionCount": 30
       },
       {
         "id": 387,
@@ -2812,42 +3113,42 @@ window.SYLLABUS_DATA = [
         "moduleId": "m35",
         "name": "Housing and Ventilation",
         "section": "Environment and Health",
-        "questionCount": 17
+        "questionCount": 20
       },
       {
         "id": 391,
         "moduleId": "m36",
         "name": "Light, Sound and Radiation",
         "section": "Environment and Health",
-        "questionCount": 22
+        "questionCount": 23
       },
       {
         "id": 392,
         "moduleId": "m37",
         "name": "Waste and Sewage Disposal",
         "section": "Environment and Health",
-        "questionCount": 19
+        "questionCount": 22
       },
       {
         "id": 393,
         "moduleId": "m38",
         "name": "Medical Entomology - Mosquitoes and Flies",
         "section": "Environment and Health",
-        "questionCount": 33
+        "questionCount": 35
       },
       {
         "id": 394,
         "moduleId": "m39",
         "name": "Medical Entomology - Ticks, Fleas and Mites",
         "section": "Environment and Health",
-        "questionCount": 22
+        "questionCount": 23
       },
       {
         "id": 395,
         "moduleId": "m40",
         "name": "Methods of Pest Control",
         "section": "Environment and Health",
-        "questionCount": 7
+        "questionCount": 9
       },
       {
         "id": 396,
@@ -2861,70 +3162,70 @@ window.SYLLABUS_DATA = [
         "moduleId": "m42",
         "name": "Disaster Management",
         "section": "Disaster Management",
-        "questionCount": 21
+        "questionCount": 24
       },
       {
         "id": 398,
         "moduleId": "m43",
         "name": "Occupational Health Diseases",
         "section": "Occupational Community Medicine",
-        "questionCount": 38
+        "questionCount": 41
       },
       {
         "id": 399,
         "moduleId": "m44",
         "name": "Communication for Health Education",
         "section": "Communication for Health Education",
-        "questionCount": 38
+        "questionCount": 43
       },
       {
         "id": 400,
         "moduleId": "m45",
         "name": "Health Planning and Management",
         "section": "Healthcare of the Community",
-        "questionCount": 30
+        "questionCount": 38
       },
       {
         "id": 401,
         "moduleId": "m46",
         "name": "Healthcare in India",
         "section": "Healthcare of the Community",
-        "questionCount": 37
+        "questionCount": 40
       },
       {
         "id": 402,
         "moduleId": "m47",
         "name": "International Health",
         "section": "International Health",
-        "questionCount": 17
+        "questionCount": 22
       },
       {
         "id": 403,
         "moduleId": "m48",
         "name": "Descriptive Statistics I - Probability and Data",
         "section": "Biostatistics",
-        "questionCount": 86
+        "questionCount": 90
       },
       {
         "id": 404,
         "moduleId": "m49",
         "name": "Descriptive Statistics II - Measures of Location",
         "section": "Biostatistics",
-        "questionCount": 19
+        "questionCount": 24
       },
       {
         "id": 405,
         "moduleId": "m50",
         "name": "Descriptive Statistics III - Measures of Dispersion",
         "section": "Biostatistics",
-        "questionCount": 67
+        "questionCount": 70
       },
       {
         "id": 406,
         "moduleId": "m51",
         "name": "Correlational and Predictive Techniques",
         "section": "Biostatistics",
-        "questionCount": 14
+        "questionCount": 17
       },
       {
         "id": 407,
@@ -2938,7 +3239,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m53",
         "name": "Facets of Clinical Research and Biostatistics",
         "section": "Biostatistics",
-        "questionCount": 33
+        "questionCount": 34
       },
       {
         "id": 409,
@@ -2952,15 +3253,15 @@ window.SYLLABUS_DATA = [
         "moduleId": "m55",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Mental Health and Genetics",
-        "questionCount": 170
+        "questionCount": 6
       }
     ]
   },
   {
     "subjectId": 1000119,
     "name": "Medicine",
-    "questionCount": 2554,
-    "moduleCount": 69,
+    "questionCount": 2528,
+    "moduleCount": 86,
     "modules": [
       {
         "id": 411,
@@ -2968,6 +3269,27 @@ window.SYLLABUS_DATA = [
         "name": "Clinical Hypotheses",
         "section": "General Medicine",
         "questionCount": 10
+      },
+      {
+        "id": 741,
+        "moduleId": "m69",
+        "name": "Resuscitation and Critical Care",
+        "section": "General Medicine",
+        "questionCount": 9
+      },
+      {
+        "id": 742,
+        "moduleId": "m70",
+        "name": "Poisoning and Environmental Emergencies",
+        "section": "General Medicine",
+        "questionCount": 9
+      },
+      {
+        "id": 743,
+        "moduleId": "m71",
+        "name": "Fluid and Electrolyte Disorders",
+        "section": "Fluid and Electrolyte Disorders",
+        "questionCount": 3
       },
       {
         "id": 412,
@@ -2988,21 +3310,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m3",
         "name": "Disorders of Anterior Pituitary",
         "section": "Endocrine System",
-        "questionCount": 30
+        "questionCount": 32
       },
       {
         "id": 415,
         "moduleId": "m4",
         "name": "Pituitary Tumors and Sheehan Syndrome",
         "section": "Endocrine System",
-        "questionCount": 13
+        "questionCount": 14
       },
       {
         "id": 416,
         "moduleId": "m5",
         "name": "Posterior Pituitary - ADH, Diabetes Insipidus",
         "section": "Endocrine System",
-        "questionCount": 32
+        "questionCount": 36
       },
       {
         "id": 417,
@@ -3016,7 +3338,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m7",
         "name": "Thyroid Disorders - Clinical Features",
         "section": "Endocrine System",
-        "questionCount": 42
+        "questionCount": 46
       },
       {
         "id": 419,
@@ -3030,7 +3352,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m9",
         "name": "Cushing Syndrome",
         "section": "Endocrine System",
-        "questionCount": 23
+        "questionCount": 26
+      },
+      {
+        "id": 744,
+        "moduleId": "m72",
+        "name": "Adrenal Disorders",
+        "section": "Endocrine System",
+        "questionCount": 7
       },
       {
         "id": 421,
@@ -3044,28 +3373,42 @@ window.SYLLABUS_DATA = [
         "moduleId": "m11",
         "name": "Diabetes Mellitus - Complications and Management",
         "section": "Endocrine System",
-        "questionCount": 46
+        "questionCount": 49
       },
       {
         "id": 423,
         "moduleId": "m12",
         "name": "Reproductive Endocrinology",
         "section": "Endocrine System",
-        "questionCount": 21
+        "questionCount": 23
       },
       {
         "id": 424,
         "moduleId": "m13",
         "name": "Disorders of Parathyroid and Calcium",
         "section": "Endocrine System",
-        "questionCount": 51
+        "questionCount": 55
+      },
+      {
+        "id": 745,
+        "moduleId": "m73",
+        "name": "Nutrition, Obesity and Lipid Disorders",
+        "section": "Endocrine System",
+        "questionCount": 13
+      },
+      {
+        "id": 746,
+        "moduleId": "m74",
+        "name": "Upper GI, Pancreas and Colon",
+        "section": "Gastrointestinal System",
+        "questionCount": 46
       },
       {
         "id": 425,
         "moduleId": "m14",
         "name": "Hyperbilirubinemia and Functions of Liver",
         "section": "Hepatobiliary System",
-        "questionCount": 12
+        "questionCount": 14
       },
       {
         "id": 426,
@@ -3086,14 +3429,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m17",
         "name": "Acute Liver Failure and Complications of Cirrhosis",
         "section": "Hepatobiliary System",
-        "questionCount": 30
+        "questionCount": 44
       },
       {
         "id": 429,
         "moduleId": "m18",
         "name": "Hemochromatosis and Wilsons Disease",
         "section": "Hepatobiliary System",
-        "questionCount": 20
+        "questionCount": 24
       },
       {
         "id": 430,
@@ -3135,7 +3478,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m24",
         "name": "Malabsorption Syndrome",
         "section": "Inflammatory Bowel Disease",
-        "questionCount": 22
+        "questionCount": 25
       },
       {
         "id": 436,
@@ -3149,14 +3492,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m26",
         "name": "Small vessel vasculitis",
         "section": "Rheumatological and Vascular Disorders",
-        "questionCount": 30
+        "questionCount": 35
       },
       {
         "id": 438,
         "moduleId": "m27",
         "name": "Sjogrens Syndrome and Scleroderma",
         "section": "Rheumatological and Vascular Disorders",
-        "questionCount": 29
+        "questionCount": 31
       },
       {
         "id": 439,
@@ -3164,6 +3507,13 @@ window.SYLLABUS_DATA = [
         "name": "Dermatomyositis and Related Disorders",
         "section": "Rheumatological and Vascular Disorders",
         "questionCount": 9
+      },
+      {
+        "id": 747,
+        "moduleId": "m75",
+        "name": "Systemic Lupus Erythematosus",
+        "section": "Rheumatological and Vascular Disorders",
+        "questionCount": 26
       },
       {
         "id": 440,
@@ -3180,11 +3530,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 72
       },
       {
+        "id": 748,
+        "moduleId": "m76",
+        "name": "Gout, Spondyloarthritis and Other Arthritis",
+        "section": "Rheumatological and Vascular Disorders",
+        "questionCount": 29
+      },
+      {
         "id": 442,
         "moduleId": "m31",
         "name": "Asthma & COPD",
         "section": "Respiratory System",
-        "questionCount": 64
+        "questionCount": 65
       },
       {
         "id": 443,
@@ -3192,6 +3549,13 @@ window.SYLLABUS_DATA = [
         "name": "Pneumonia",
         "section": "Respiratory System",
         "questionCount": 47
+      },
+      {
+        "id": 749,
+        "moduleId": "m77",
+        "name": "Tuberculosis",
+        "section": "Respiratory System",
+        "questionCount": 27
       },
       {
         "id": 444,
@@ -3205,7 +3569,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m34",
         "name": "Bronchiectasis and Lung Abscess",
         "section": "Respiratory System",
-        "questionCount": 17
+        "questionCount": 21
+      },
+      {
+        "id": 750,
+        "moduleId": "m78",
+        "name": "Pleural and Mediastinal Diseases",
+        "section": "Respiratory System",
+        "questionCount": 5
       },
       {
         "id": 446,
@@ -3219,14 +3590,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m36",
         "name": "Respiratory Failure and ARDS",
         "section": "Respiratory System",
-        "questionCount": 36
+        "questionCount": 37
       },
       {
         "id": 448,
         "moduleId": "m37",
         "name": "Neoplasms of the Lung",
         "section": "Respiratory System",
-        "questionCount": 26
+        "questionCount": 33
       },
       {
         "id": 449,
@@ -3240,7 +3611,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m39",
         "name": "Acute Kidney Injury",
         "section": "Renal System",
-        "questionCount": 43
+        "questionCount": 44
       },
       {
         "id": 451,
@@ -3257,6 +3628,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 28
       },
       {
+        "id": 751,
+        "moduleId": "m79",
+        "name": "Glomerular Diseases",
+        "section": "Renal System",
+        "questionCount": 16
+      },
+      {
         "id": 453,
         "moduleId": "m42",
         "name": "Cysts and Inherited Disorders of the Kidney",
@@ -3268,35 +3646,42 @@ window.SYLLABUS_DATA = [
         "moduleId": "m43",
         "name": "Renal Tubular Diseases of Kidney",
         "section": "Renal System",
-        "questionCount": 22
+        "questionCount": 24
       },
       {
         "id": 455,
         "moduleId": "m44",
         "name": "Diagnosis of cardiovascular disorders",
         "section": "Cardiovascular System",
-        "questionCount": 18
+        "questionCount": 21
+      },
+      {
+        "id": 752,
+        "moduleId": "m80",
+        "name": "Hypertension and Aortic Disease",
+        "section": "Cardiovascular System",
+        "questionCount": 16
       },
       {
         "id": 456,
         "moduleId": "m45",
         "name": "Supraventricular Arrhythmias",
         "section": "Cardiovascular System",
-        "questionCount": 37
+        "questionCount": 39
       },
       {
         "id": 457,
         "moduleId": "m46",
         "name": "Ventricular Arrhythmias and Heart Blocks",
         "section": "Cardiovascular System",
-        "questionCount": 42
+        "questionCount": 44
       },
       {
         "id": 458,
         "moduleId": "m47",
         "name": "Vascular Heart Diseases",
         "section": "Cardiovascular System",
-        "questionCount": 99
+        "questionCount": 125
       },
       {
         "id": 459,
@@ -3310,35 +3695,35 @@ window.SYLLABUS_DATA = [
         "moduleId": "m49",
         "name": "Ischemic Heart Disease - Complications and Management",
         "section": "Cardiovascular System",
-        "questionCount": 25
+        "questionCount": 26
       },
       {
         "id": 461,
         "moduleId": "m50",
         "name": "Cardiomyopathy and Myocarditis",
         "section": "Cardiovascular System",
-        "questionCount": 26
+        "questionCount": 27
       },
       {
         "id": 462,
         "moduleId": "m51",
         "name": "Heart Failure",
         "section": "Cardiovascular System",
-        "questionCount": 50
+        "questionCount": 52
       },
       {
         "id": 463,
         "moduleId": "m52",
         "name": "DVT and Pulmonary Embolism",
         "section": "Cardiovascular System",
-        "questionCount": 18
+        "questionCount": 20
       },
       {
         "id": 464,
         "moduleId": "m53",
         "name": "Cerebral Neurology: Dementia, Death and Coma",
         "section": "Nervous System",
-        "questionCount": 53
+        "questionCount": 60
       },
       {
         "id": 465,
@@ -3352,14 +3737,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m55",
         "name": "Extrapyramidal Syndromes and Movement Disorders",
         "section": "Nervous System",
-        "questionCount": 57
+        "questionCount": 59
       },
       {
         "id": 467,
         "moduleId": "m56",
         "name": "Myasthenia Gravis and Other Neuromuscular Disorders",
         "section": "Nervous System",
-        "questionCount": 33
+        "questionCount": 36
       },
       {
         "id": 468,
@@ -3373,7 +3758,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m58",
         "name": "Multiple Sclerosis and Other Demyelinating Disorders",
         "section": "Nervous System",
-        "questionCount": 21
+        "questionCount": 23
       },
       {
         "id": 470,
@@ -3387,35 +3772,56 @@ window.SYLLABUS_DATA = [
         "moduleId": "m60",
         "name": "Spinal Cord Disorders",
         "section": "Nervous System",
-        "questionCount": 37
+        "questionCount": 39
       },
       {
         "id": 472,
         "moduleId": "m61",
         "name": "Cranial Nerve Disorders",
         "section": "Nervous System",
-        "questionCount": 29
+        "questionCount": 32
       },
       {
         "id": 473,
         "moduleId": "m62",
         "name": "Cerebrovascular Disease",
         "section": "Nervous System",
-        "questionCount": 66
+        "questionCount": 67
       },
       {
         "id": 474,
         "moduleId": "m63",
         "name": "Meningitis Encephalitis",
         "section": "Nervous System",
-        "questionCount": 27
+        "questionCount": 28
+      },
+      {
+        "id": 753,
+        "moduleId": "m81",
+        "name": "Anaemias and Red Cell Disorders",
+        "section": "Haematology and Oncology",
+        "questionCount": 43
+      },
+      {
+        "id": 754,
+        "moduleId": "m82",
+        "name": "Bleeding, Clotting and Transfusion",
+        "section": "Haematology and Oncology",
+        "questionCount": 17
+      },
+      {
+        "id": 755,
+        "moduleId": "m83",
+        "name": "Acute Leukaemias, Lymphomas and Myeloproliferative Disorders",
+        "section": "Haematology and Oncology",
+        "questionCount": 7
       },
       {
         "id": 475,
         "moduleId": "m64",
         "name": "Plasma Cell Disorders",
         "section": "Plasma Cell Disorders",
-        "questionCount": 21
+        "questionCount": 22
       },
       {
         "id": 476,
@@ -3425,11 +3831,25 @@ window.SYLLABUS_DATA = [
         "questionCount": 39
       },
       {
+        "id": 756,
+        "moduleId": "m84",
+        "name": "Oncology and Paraneoplastic Syndromes",
+        "section": "Haematology and Oncology",
+        "questionCount": 9
+      },
+      {
+        "id": 757,
+        "moduleId": "m85",
+        "name": "Infectious Diseases",
+        "section": "Infectious Diseases",
+        "questionCount": 51
+      },
+      {
         "id": 477,
         "moduleId": "m66",
         "name": "HIV / AIDS - Epidemiology and Diagnosis",
         "section": "HIV / AIDS - Epidemiology and Diagnosis",
-        "questionCount": 34
+        "questionCount": 35
       },
       {
         "id": 478,
@@ -3443,22 +3863,22 @@ window.SYLLABUS_DATA = [
         "moduleId": "m68",
         "name": "Mixed / Miscellaneous Topics",
         "section": "COVID 19 - Investigations",
-        "questionCount": 514
+        "questionCount": 24
       }
     ]
   },
   {
     "subjectId": 1000120,
     "name": "Surgery",
-    "questionCount": 2111,
-    "moduleCount": 51,
+    "questionCount": 2118,
+    "moduleCount": 60,
     "modules": [
       {
         "id": 480,
         "moduleId": "m0",
         "name": "Fluids, Electrolytes & Nutrition",
         "section": "General Surgery",
-        "questionCount": 40
+        "questionCount": 41
       },
       {
         "id": 481,
@@ -3472,35 +3892,63 @@ window.SYLLABUS_DATA = [
         "moduleId": "m2",
         "name": "Instruments & Sutures",
         "section": "General Surgery",
-        "questionCount": 63
+        "questionCount": 68
+      },
+      {
+        "id": 764,
+        "moduleId": "m51",
+        "name": "Perioperative Care",
+        "section": "General Surgery",
+        "questionCount": 17
+      },
+      {
+        "id": 765,
+        "moduleId": "m52",
+        "name": "Surgical Infections",
+        "section": "General Surgery",
+        "questionCount": 10
+      },
+      {
+        "id": 766,
+        "moduleId": "m53",
+        "name": "Principles of Surgical Oncology",
+        "section": "General Surgery",
+        "questionCount": 7
       },
       {
         "id": 483,
         "moduleId": "m3",
         "name": "Paediatric Surgery",
         "section": "General Surgery",
-        "questionCount": 54
+        "questionCount": 55
       },
       {
         "id": 484,
         "moduleId": "m4",
         "name": "Trauma - Scores, Investigations and Assessment",
         "section": "General Surgery",
-        "questionCount": 35
+        "questionCount": 36
       },
       {
         "id": 485,
         "moduleId": "m5",
         "name": "Trauma - Spinal, Thoracic and Abdominal Injuries",
         "section": "General Surgery",
-        "questionCount": 91
+        "questionCount": 95
+      },
+      {
+        "id": 767,
+        "moduleId": "m54",
+        "name": "Transplantation",
+        "section": "General Surgery",
+        "questionCount": 22
       },
       {
         "id": 486,
         "moduleId": "m6",
         "name": "Breast - Anatomy, Congenital and Benign Diseases",
         "section": "Breast",
-        "questionCount": 56
+        "questionCount": 58
       },
       {
         "id": 487,
@@ -3514,7 +3962,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m8",
         "name": "Investigations in Breast diseases",
         "section": "Breast",
-        "questionCount": 6
+        "questionCount": 7
       },
       {
         "id": 489,
@@ -3528,14 +3976,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m10",
         "name": "Carcinoma Breast - Treatment",
         "section": "Breast",
-        "questionCount": 12
+        "questionCount": 13
       },
       {
         "id": 491,
         "moduleId": "m11",
         "name": "Benign Lesions of Thyroid",
         "section": "Endocrine System",
-        "questionCount": 80
+        "questionCount": 82
       },
       {
         "id": 492,
@@ -3545,11 +3993,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 40
       },
       {
+        "id": 768,
+        "moduleId": "m55",
+        "name": "Adrenal and Parathyroid Surgery",
+        "section": "Endocrine System",
+        "questionCount": 15
+      },
+      {
         "id": 493,
         "moduleId": "m13",
         "name": "Esophagus - Congenital, Motility & Inflammatory Disorders",
         "section": "Upper GI Surgery",
-        "questionCount": 53
+        "questionCount": 55
       },
       {
         "id": 494,
@@ -3563,7 +4018,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m15",
         "name": "Stomach and Duodenum",
         "section": "Upper GI Surgery",
-        "questionCount": 56
+        "questionCount": 58
       },
       {
         "id": 496,
@@ -3584,28 +4039,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m18",
         "name": "Small Intestine",
         "section": "Lower GI & Hernia Surgery",
-        "questionCount": 86
+        "questionCount": 89
       },
       {
         "id": 499,
         "moduleId": "m19",
         "name": "Large Intestine",
         "section": "Lower GI & Hernia Surgery",
-        "questionCount": 41
+        "questionCount": 42
       },
       {
         "id": 500,
         "moduleId": "m20",
         "name": "Appendix",
         "section": "Lower GI & Hernia Surgery",
-        "questionCount": 39
+        "questionCount": 42
       },
       {
         "id": 501,
         "moduleId": "m21",
         "name": "Polyps and Colorectal Carcinoma",
         "section": "Lower GI & Hernia Surgery",
-        "questionCount": 29
+        "questionCount": 32
       },
       {
         "id": 502,
@@ -3619,7 +4074,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m23",
         "name": "Anus and Anal Canal",
         "section": "Lower GI & Hernia Surgery",
-        "questionCount": 27
+        "questionCount": 28
       },
       {
         "id": 504,
@@ -3629,11 +4084,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 95
       },
       {
+        "id": 769,
+        "moduleId": "m56",
+        "name": "Peritoneum and Retroperitoneum",
+        "section": "Lower GI & Hernia Surgery",
+        "questionCount": 3
+      },
+      {
         "id": 505,
         "moduleId": "m25",
         "name": "Benign Conditions of Liver",
         "section": "Hepato Biliary Surgery",
-        "questionCount": 53
+        "questionCount": 58
       },
       {
         "id": 506,
@@ -3654,14 +4116,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m28",
         "name": "Gall Bladder",
         "section": "Hepato Biliary Surgery",
-        "questionCount": 41
+        "questionCount": 44
       },
       {
         "id": 509,
         "moduleId": "m29",
         "name": "Bile Duct",
         "section": "Hepato Biliary Surgery",
-        "questionCount": 43
+        "questionCount": 44
       },
       {
         "id": 510,
@@ -3696,42 +4158,42 @@ window.SYLLABUS_DATA = [
         "moduleId": "m34",
         "name": "Carcinoma Pancreas",
         "section": "Spleen & Pancreatic Surgery",
-        "questionCount": 16
+        "questionCount": 17
       },
       {
         "id": 515,
         "moduleId": "m35",
         "name": "Congenital Diseases of Kidney and Urinary Calculi",
         "section": "Urology",
-        "questionCount": 38
+        "questionCount": 39
       },
       {
         "id": 516,
         "moduleId": "m36",
         "name": "Infections and Tumors of Kidney",
         "section": "Urology",
-        "questionCount": 27
+        "questionCount": 28
       },
       {
         "id": 517,
         "moduleId": "m37",
         "name": "Urinary Bladder and Ureters",
         "section": "Urology",
-        "questionCount": 48
+        "questionCount": 49
       },
       {
         "id": 518,
         "moduleId": "m38",
         "name": "Prostate",
         "section": "Urology",
-        "questionCount": 33
+        "questionCount": 34
       },
       {
         "id": 519,
         "moduleId": "m39",
         "name": "Urethra and Penis",
         "section": "Urology",
-        "questionCount": 33
+        "questionCount": 35
       },
       {
         "id": 520,
@@ -3745,14 +4207,21 @@ window.SYLLABUS_DATA = [
         "moduleId": "m41",
         "name": "Head Injury",
         "section": "Neurosurgery",
-        "questionCount": 50
+        "questionCount": 52
+      },
+      {
+        "id": 770,
+        "moduleId": "m57",
+        "name": "Neurosurgery - Brain Tumours, Hydrocephalus and Vascular Lesions",
+        "section": "Neurosurgery",
+        "questionCount": 30
       },
       {
         "id": 522,
         "moduleId": "m42",
         "name": "Oral Cavity & Salivary glands",
         "section": "Head and Neck",
-        "questionCount": 73
+        "questionCount": 78
       },
       {
         "id": 523,
@@ -3776,25 +4245,39 @@ window.SYLLABUS_DATA = [
         "questionCount": 24
       },
       {
+        "id": 771,
+        "moduleId": "m58",
+        "name": "Cardiac Surgery",
+        "section": "Cardiothoracic & Vascular Surgery",
+        "questionCount": 22
+      },
+      {
+        "id": 772,
+        "moduleId": "m59",
+        "name": "Thoracic Surgery and Mediastinum",
+        "section": "Cardiothoracic & Vascular Surgery",
+        "questionCount": 17
+      },
+      {
         "id": 526,
         "moduleId": "m46",
         "name": "Ischemic Arterial Diseases",
         "section": "Cardiothoracic & Vascular Surgery",
-        "questionCount": 23
+        "questionCount": 24
       },
       {
         "id": 527,
         "moduleId": "m47",
         "name": "Arterial Aneurysms, Dissections and Malformations",
         "section": "Cardiothoracic & Vascular Surgery",
-        "questionCount": 17
+        "questionCount": 18
       },
       {
         "id": 528,
         "moduleId": "m48",
         "name": "Venous Diseases",
         "section": "Cardiothoracic & Vascular Surgery",
-        "questionCount": 17
+        "questionCount": 18
       },
       {
         "id": 529,
@@ -3808,22 +4291,22 @@ window.SYLLABUS_DATA = [
         "moduleId": "m50",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Skin",
-        "questionCount": 204
+        "questionCount": 9
       }
     ]
   },
   {
     "subjectId": 1000155,
     "name": "OB & G",
-    "questionCount": 1709,
-    "moduleCount": 44,
+    "questionCount": 1710,
+    "moduleCount": 47,
     "modules": [
       {
         "id": 531,
         "moduleId": "m0",
         "name": "Anatomy of Female Pelvic Organs",
         "section": "Fundamentals of Reproduction",
-        "questionCount": 68
+        "questionCount": 69
       },
       {
         "id": 532,
@@ -3872,7 +4355,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m7",
         "name": "Antenatal Investigations",
         "section": "Normal Pregnancy and Antenatal Care",
-        "questionCount": 33
+        "questionCount": 35
       },
       {
         "id": 539,
@@ -3917,6 +4400,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 33
       },
       {
+        "id": 825,
+        "moduleId": "m44",
+        "name": "Puerperium and Lactation",
+        "section": "Labor and Puerperium",
+        "questionCount": 2
+      },
+      {
         "id": 545,
         "moduleId": "m14",
         "name": "Multifetal Pregnancy",
@@ -3935,7 +4425,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m16",
         "name": "Abortion and Medical Termination of Pregnancy",
         "section": "Obstetric Complications",
-        "questionCount": 48
+        "questionCount": 49
       },
       {
         "id": 548,
@@ -3998,7 +4488,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m25",
         "name": "Rhesus Isoimmunization",
         "section": "Medical and Surgical Complications in Pregnancy",
-        "questionCount": 6
+        "questionCount": 7
       },
       {
         "id": 557,
@@ -4012,7 +4502,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m27",
         "name": "Disorders of Menstruation",
         "section": "General Gynaecology",
-        "questionCount": 54
+        "questionCount": 55
       },
       {
         "id": 559,
@@ -4020,6 +4510,13 @@ window.SYLLABUS_DATA = [
         "name": "Prolapse",
         "section": "General Gynaecology",
         "questionCount": 44
+      },
+      {
+        "id": 826,
+        "moduleId": "m45",
+        "name": "Genital Fistulae and Urinary Incontinence",
+        "section": "General Gynaecology",
+        "questionCount": 13
       },
       {
         "id": 560,
@@ -4040,7 +4537,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m31",
         "name": "Disorders of Ovary",
         "section": "General Gynaecology",
-        "questionCount": 54
+        "questionCount": 55
       },
       {
         "id": 563,
@@ -4068,7 +4565,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m35",
         "name": "Pelvic Inflammatory Disease",
         "section": "Gynaecologic Infections",
-        "questionCount": 15
+        "questionCount": 16
       },
       {
         "id": 567,
@@ -4082,7 +4579,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m37",
         "name": "Infertility",
         "section": "Infertility and Menopause",
-        "questionCount": 71
+        "questionCount": 72
       },
       {
         "id": 569,
@@ -4096,14 +4593,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m39",
         "name": "Ovarian Tumors",
         "section": "Gynaecologic Oncology",
-        "questionCount": 70
+        "questionCount": 71
       },
       {
         "id": 571,
         "moduleId": "m40",
         "name": "Vulval & Vaginal Malignancy",
         "section": "Gynaecologic Oncology",
-        "questionCount": 14
+        "questionCount": 15
       },
       {
         "id": 572,
@@ -4120,19 +4617,26 @@ window.SYLLABUS_DATA = [
         "questionCount": 29
       },
       {
+        "id": 827,
+        "moduleId": "m46",
+        "name": "Gynaecological Procedures and Endoscopy",
+        "section": "Gynaecological Procedures",
+        "questionCount": 4
+      },
+      {
         "id": 574,
         "moduleId": "m43",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Instruments",
-        "questionCount": 40
+        "questionCount": 11
       }
     ]
   },
   {
     "subjectId": 1000122,
     "name": "Pediatrics",
-    "questionCount": 1336,
-    "moduleCount": 34,
+    "questionCount": 1332,
+    "moduleCount": 43,
     "modules": [
       {
         "id": 575,
@@ -4167,7 +4671,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m4",
         "name": "Facets of Growth and Development",
         "section": "Growth and Development",
-        "questionCount": 52
+        "questionCount": 54
       },
       {
         "id": 580,
@@ -4205,11 +4709,25 @@ window.SYLLABUS_DATA = [
         "questionCount": 38
       },
       {
+        "id": 773,
+        "moduleId": "m34",
+        "name": "Paediatric Emergencies, Resuscitation and Poisoning",
+        "section": "Paediatric Emergencies",
+        "questionCount": 18
+      },
+      {
         "id": 585,
         "moduleId": "m10",
         "name": "Chromosomal Disorders",
         "section": "Genetic Disorders",
         "questionCount": 72
+      },
+      {
+        "id": 774,
+        "moduleId": "m35",
+        "name": "Genetic Syndromes and Skeletal Dysplasias",
+        "section": "Genetic Disorders",
+        "questionCount": 12
       },
       {
         "id": 586,
@@ -4237,35 +4755,49 @@ window.SYLLABUS_DATA = [
         "moduleId": "m14",
         "name": "Paediatric Bacterial and Parasitic Infections",
         "section": "Childhood Infections",
-        "questionCount": 39
+        "questionCount": 40
       },
       {
         "id": 590,
         "moduleId": "m15",
         "name": "Measles, Mumps, Rubella and Other Viral Infections",
         "section": "Childhood Infections",
-        "questionCount": 61
+        "questionCount": 62
+      },
+      {
+        "id": 775,
+        "moduleId": "m36",
+        "name": "Immunisation",
+        "section": "Childhood Infections",
+        "questionCount": 18
+      },
+      {
+        "id": 776,
+        "moduleId": "m37",
+        "name": "Primary Immunodeficiency Disorders",
+        "section": "Childhood Infections",
+        "questionCount": 14
       },
       {
         "id": 591,
         "moduleId": "m16",
         "name": "Surgical GI Disorders",
         "section": "Gastrointestinal System",
-        "questionCount": 48
+        "questionCount": 51
       },
       {
         "id": 592,
         "moduleId": "m17",
         "name": "Medical GI Disorders",
         "section": "Gastrointestinal System",
-        "questionCount": 22
+        "questionCount": 24
       },
       {
         "id": 593,
         "moduleId": "m18",
         "name": "Disorders of the Liver",
         "section": "Gastrointestinal System",
-        "questionCount": 16
+        "questionCount": 17
       },
       {
         "id": 594,
@@ -4303,11 +4835,46 @@ window.SYLLABUS_DATA = [
         "questionCount": 27
       },
       {
+        "id": 777,
+        "moduleId": "m38",
+        "name": "Acquired Heart Disease and Arrhythmias in Children",
+        "section": "Cardiovascular System",
+        "questionCount": 10
+      },
+      {
         "id": 599,
         "moduleId": "m24",
         "name": "Paediatric Nephrology",
         "section": "Genito-Urinary System",
         "questionCount": 71
+      },
+      {
+        "id": 778,
+        "moduleId": "m39",
+        "name": "Seizures and Epilepsy in Children",
+        "section": "Paediatric Neurology",
+        "questionCount": 32
+      },
+      {
+        "id": 779,
+        "moduleId": "m40",
+        "name": "Hydrocephalus, CNS Malformations and Cerebral Palsy",
+        "section": "Paediatric Neurology",
+        "questionCount": 25
+      },
+      {
+        "id": 780,
+        "moduleId": "m41",
+        "name": "Neurocutaneous Syndromes",
+        "section": "Paediatric Neurology",
+        "questionCount": 13
+      },
+      {
+        "id": 781,
+        "moduleId": "m42",
+        "name": "Neuromuscular Disorders",
+        "section": "Paediatric Neurology",
+        "questionCount": 22
       },
       {
         "id": 600,
@@ -4342,7 +4909,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m29",
         "name": "Solid Neoplasms of Childhood",
         "section": "Childhood Malignancies",
-        "questionCount": 28
+        "questionCount": 32
       },
       {
         "id": 605,
@@ -4370,22 +4937,22 @@ window.SYLLABUS_DATA = [
         "moduleId": "m33",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Hematology",
-        "questionCount": 186
+        "questionCount": 4
       }
     ]
   },
   {
     "subjectId": 1000190,
     "name": "Anaesthesia",
-    "questionCount": 995,
-    "moduleCount": 24,
+    "questionCount": 1002,
+    "moduleCount": 27,
     "modules": [
       {
         "id": 609,
         "moduleId": "m0",
         "name": "History and Ethical Aspects of Anaesthesia",
         "section": "Preoperative Evaluation and Monitoring",
-        "questionCount": 15
+        "questionCount": 16
       },
       {
         "id": 610,
@@ -4399,7 +4966,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m2",
         "name": "CNS and CVS Monitoring in Anaesthesia",
         "section": "Preoperative Evaluation and Monitoring",
-        "questionCount": 35
+        "questionCount": 37
       },
       {
         "id": 612,
@@ -4420,7 +4987,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m5",
         "name": "Intubation",
         "section": "Airway Management and Resuscitation",
-        "questionCount": 58
+        "questionCount": 59
       },
       {
         "id": 615,
@@ -4434,7 +5001,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m7",
         "name": "Anaesthesia Workstation",
         "section": "Airway Management and Resuscitation",
-        "questionCount": 40
+        "questionCount": 41
       },
       {
         "id": 617,
@@ -4448,7 +5015,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m9",
         "name": "Ventilation and O2 Delivery Systems",
         "section": "Airway Management and Resuscitation",
-        "questionCount": 58
+        "questionCount": 61
       },
       {
         "id": 619,
@@ -4462,14 +5029,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m11",
         "name": "Inhaled Anaesthetics - Properties, N2O and Halothane",
         "section": "General Anaesthesia",
-        "questionCount": 45
+        "questionCount": 46
       },
       {
         "id": 621,
         "moduleId": "m12",
         "name": "Inhaled Anaesthetics - Fluorinated Agents, Inert Agents and Therapeutic Gases",
         "section": "General Anaesthesia",
-        "questionCount": 48
+        "questionCount": 50
       },
       {
         "id": 622,
@@ -4521,6 +5088,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 24
       },
       {
+        "id": 804,
+        "moduleId": "m24",
+        "name": "Pain Medicine",
+        "section": "Local and Regional Anaesthesia",
+        "questionCount": 52
+      },
+      {
         "id": 629,
         "moduleId": "m20",
         "name": "Anaesthetic Implication of Concurrent Diseases",
@@ -4532,29 +5106,43 @@ window.SYLLABUS_DATA = [
         "moduleId": "m21",
         "name": "Paediatric and Obstetric Anaesthesia",
         "section": "Anaesthesia in Specific Conditions",
-        "questionCount": 65
+        "questionCount": 68
+      },
+      {
+        "id": 805,
+        "moduleId": "m25",
+        "name": "Geriatric Anaesthesia",
+        "section": "Anaesthesia in Specific Conditions",
+        "questionCount": 6
+      },
+      {
+        "id": 806,
+        "moduleId": "m26",
+        "name": "Trauma, Fluids and Transfusion in Anaesthesia",
+        "section": "Anaesthesia in Specific Conditions",
+        "questionCount": 4
       },
       {
         "id": 631,
         "moduleId": "m22",
         "name": "Complications of Anaesthesia",
         "section": "Complications of Anaesthesia",
-        "questionCount": 37
+        "questionCount": 40
       },
       {
         "id": 632,
         "moduleId": "m23",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Complications of Anaesthesia",
-        "questionCount": 74
+        "questionCount": 2
       }
     ]
   },
   {
     "subjectId": 1000124,
     "name": "Dermatology",
-    "questionCount": 805,
-    "moduleCount": 24,
+    "questionCount": 807,
+    "moduleCount": 25,
     "modules": [
       {
         "id": 633,
@@ -4578,11 +5166,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 26
       },
       {
+        "id": 831,
+        "moduleId": "m24",
+        "name": "Dermatological Therapy and Procedures",
+        "section": "Clinical Dermatology",
+        "questionCount": 2
+      },
+      {
         "id": 636,
         "moduleId": "m3",
         "name": "Acne, Rosacea and Others",
         "section": "Adnexa and Appendages",
-        "questionCount": 23
+        "questionCount": 27
       },
       {
         "id": 637,
@@ -4596,7 +5191,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m5",
         "name": "Disorders of Skin Pigmentation",
         "section": "Skin Pigmentation",
-        "questionCount": 37
+        "questionCount": 39
       },
       {
         "id": 639,
@@ -4610,7 +5205,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m7",
         "name": "Urticaria & Angioedema",
         "section": "Allergic Disorders & Dermatitis",
-        "questionCount": 19
+        "questionCount": 20
       },
       {
         "id": 641,
@@ -4652,7 +5247,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m13",
         "name": "Bacterial Infections",
         "section": "Skin Infections & Infestations",
-        "questionCount": 35
+        "questionCount": 36
       },
       {
         "id": 647,
@@ -4666,14 +5261,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m15",
         "name": "Fungal and Protozoal Infections",
         "section": "Skin Infections & Infestations",
-        "questionCount": 30
+        "questionCount": 32
       },
       {
         "id": 649,
         "moduleId": "m16",
         "name": "Arthropod and Parasitic Infections",
         "section": "Skin Infections & Infestations",
-        "questionCount": 11
+        "questionCount": 13
       },
       {
         "id": 650,
@@ -4687,14 +5282,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m18",
         "name": "Non Syphilitic Sexually Transmitted Diseases",
         "section": "Sexually Transmitted Infections",
-        "questionCount": 31
+        "questionCount": 32
       },
       {
         "id": 652,
         "moduleId": "m19",
         "name": "Genodermatoses & Nutritional Disorders",
         "section": "Genodermatoses & Nutritional Disorders",
-        "questionCount": 34
+        "questionCount": 35
       },
       {
         "id": 653,
@@ -4715,36 +5310,43 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "Systemic Diseases and Skin",
         "section": "Skin in Systemic Disorders",
-        "questionCount": 24
+        "questionCount": 29
       },
       {
         "id": 656,
         "moduleId": "m23",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Skin in Systemic Disorders",
-        "questionCount": 23
+        "questionCount": 4
       }
     ]
   },
   {
     "subjectId": 1000141,
     "name": "Orthopaedics",
-    "questionCount": 1353,
-    "moduleCount": 30,
+    "questionCount": 1355,
+    "moduleCount": 31,
     "modules": [
+      {
+        "id": 830,
+        "moduleId": "m30",
+        "name": "Bone and Cartilage Biology",
+        "section": "Basic Sciences",
+        "questionCount": 16
+      },
       {
         "id": 657,
         "moduleId": "m0",
         "name": "Basics of Fracture and its Management",
         "section": "Fracture and its Complications",
-        "questionCount": 87
+        "questionCount": 88
       },
       {
         "id": 658,
         "moduleId": "m1",
         "name": "Complications of Fracture",
         "section": "Fracture and its Complications",
-        "questionCount": 43
+        "questionCount": 44
       },
       {
         "id": 659,
@@ -4772,14 +5374,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m5",
         "name": "Injuries of Hand",
         "section": "Upper Limb",
-        "questionCount": 37
+        "questionCount": 39
       },
       {
         "id": 663,
         "moduleId": "m6",
         "name": "Regional Conditions of the Upper Limb",
         "section": "Upper Limb",
-        "questionCount": 35
+        "questionCount": 37
       },
       {
         "id": 664,
@@ -4793,7 +5395,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m8",
         "name": "Fractures of Femur",
         "section": "Lower Limb",
-        "questionCount": 33
+        "questionCount": 35
       },
       {
         "id": 666,
@@ -4807,7 +5409,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m10",
         "name": "AVN and Regional Conditions of Lower Limb",
         "section": "Lower Limb",
-        "questionCount": 41
+        "questionCount": 42
       },
       {
         "id": 668,
@@ -4821,14 +5423,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m12",
         "name": "Regional Conditions of Spine",
         "section": "Spine & Pelvis",
-        "questionCount": 11
+        "questionCount": 12
       },
       {
         "id": 670,
         "moduleId": "m13",
         "name": "Spondylolisthesis & IVDP",
         "section": "Spine & Pelvis",
-        "questionCount": 19
+        "questionCount": 21
       },
       {
         "id": 671,
@@ -4856,7 +5458,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m17",
         "name": "Fractures in Children",
         "section": "Paediatric Orthopaedics",
-        "questionCount": 26
+        "questionCount": 28
       },
       {
         "id": 675,
@@ -4870,7 +5472,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m19",
         "name": "Congenital Malformations, Perthes Disease and SCFE",
         "section": "Paediatric Orthopaedics",
-        "questionCount": 59
+        "questionCount": 60
       },
       {
         "id": 677,
@@ -4884,7 +5486,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m21",
         "name": "Osteoporosis and Osteomalacia",
         "section": "Metabolic Bone Diseases",
-        "questionCount": 51
+        "questionCount": 52
       },
       {
         "id": 679,
@@ -4898,7 +5500,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m23",
         "name": "Rheumatoid Arthritis and Osteoarthritis",
         "section": "Arthritis & Other Joint Disorders",
-        "questionCount": 99
+        "questionCount": 103
       },
       {
         "id": 681,
@@ -4926,36 +5528,50 @@ window.SYLLABUS_DATA = [
         "moduleId": "m27",
         "name": "Trauma Amputations, Prosthetics and Joint Replacement Surgery",
         "section": "Advanced Orthopaedics & Management",
-        "questionCount": 28
+        "questionCount": 29
       },
       {
         "id": 685,
         "moduleId": "m28",
         "name": "Sports Injury",
         "section": "Advanced Orthopaedics & Management",
-        "questionCount": 25
+        "questionCount": 27
       },
       {
         "id": 686,
         "moduleId": "m29",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Advanced Orthopaedics & Management",
-        "questionCount": 39
+        "questionCount": 2
       }
     ]
   },
   {
     "subjectId": 1000161,
     "name": "Psychiatry",
-    "questionCount": 962,
-    "moduleCount": 33,
+    "questionCount": 966,
+    "moduleCount": 37,
     "modules": [
+      {
+        "id": 816,
+        "moduleId": "m33",
+        "name": "Neurobiology of Behaviour",
+        "section": "Facets of Psychiatry",
+        "questionCount": 14
+      },
+      {
+        "id": 817,
+        "moduleId": "m34",
+        "name": "Psychology - Learning, Memory and Development",
+        "section": "Facets of Psychiatry",
+        "questionCount": 17
+      },
       {
         "id": 687,
         "moduleId": "m0",
         "name": "Theories of Personality & Defense Mechanisms",
         "section": "Facets of Psychiatry",
-        "questionCount": 33
+        "questionCount": 34
       },
       {
         "id": 688,
@@ -4972,11 +5588,18 @@ window.SYLLABUS_DATA = [
         "questionCount": 7
       },
       {
+        "id": 818,
+        "moduleId": "m35",
+        "name": "Psychiatric Epidemiology, Classification and Mental Health Law",
+        "section": "Clinical Psychiatry",
+        "questionCount": 6
+      },
+      {
         "id": 690,
         "moduleId": "m3",
         "name": "Specific Treatment Modalities",
         "section": "Clinical Psychiatry",
-        "questionCount": 64
+        "questionCount": 68
       },
       {
         "id": 691,
@@ -5039,7 +5662,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m12",
         "name": "Alcohol-Related Disorders",
         "section": "Substance-Related Disorders",
-        "questionCount": 57
+        "questionCount": 58
       },
       {
         "id": 700,
@@ -5070,6 +5693,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 21
       },
       {
+        "id": 819,
+        "moduleId": "m36",
+        "name": "Death, Dying and Grief",
+        "section": "Neurosis",
+        "questionCount": 8
+      },
+      {
         "id": 704,
         "moduleId": "m17",
         "name": "Personality Disorders",
@@ -5081,7 +5711,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m18",
         "name": "Somatoform Disorders",
         "section": "Specific Psychiatric Conditions",
-        "questionCount": 15
+        "questionCount": 16
       },
       {
         "id": 706,
@@ -5123,7 +5753,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m24",
         "name": "Psychiatric Emergencies",
         "section": "Psychiatric Emergencies",
-        "questionCount": 13
+        "questionCount": 14
       },
       {
         "id": 712,
@@ -5144,7 +5774,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m27",
         "name": "Intellectual Disability & Specific Learning Disorders",
         "section": "Child Psychiatry",
-        "questionCount": 26
+        "questionCount": 27
       },
       {
         "id": 715,
@@ -5158,14 +5788,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m29",
         "name": "Attention-Deficit Disorders and Disruptive Behaviour",
         "section": "Child Psychiatry",
-        "questionCount": 27
+        "questionCount": 28
       },
       {
         "id": 717,
         "moduleId": "m30",
         "name": "Special Areas of Childhood Mental Health",
         "section": "Child Psychiatry",
-        "questionCount": 25
+        "questionCount": 27
       },
       {
         "id": 718,
@@ -5179,36 +5809,36 @@ window.SYLLABUS_DATA = [
         "moduleId": "m32",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Forensic Psychiatry",
-        "questionCount": 53
+        "questionCount": 0
       }
     ]
   },
   {
     "subjectId": 1000127,
     "name": "Radiology",
-    "questionCount": 1062,
-    "moduleCount": 20,
+    "questionCount": 1064,
+    "moduleCount": 22,
     "modules": [
       {
         "id": 720,
         "moduleId": "m0",
         "name": "Fundamentals of Imaging",
         "section": "Fundamentals of Radiology",
-        "questionCount": 58
+        "questionCount": 73
       },
       {
         "id": 721,
         "moduleId": "m1",
         "name": "Radiation - Exposure and Protection",
         "section": "Fundamentals of Radiology",
-        "questionCount": 60
+        "questionCount": 62
       },
       {
         "id": 722,
         "moduleId": "m2",
         "name": "Contrast Media and Patient Preparation",
         "section": "Fundamentals of Radiology",
-        "questionCount": 44
+        "questionCount": 46
       },
       {
         "id": 723,
@@ -5218,18 +5848,25 @@ window.SYLLABUS_DATA = [
         "questionCount": 33
       },
       {
+        "id": 791,
+        "moduleId": "m20",
+        "name": "Nuclear Medicine",
+        "section": "Fundamentals of Radiology",
+        "questionCount": 11
+      },
+      {
         "id": 724,
         "moduleId": "m4",
         "name": "Basics of Chest Imaging",
         "section": "Diagnostic Radiology",
-        "questionCount": 47
+        "questionCount": 48
       },
       {
         "id": 725,
         "moduleId": "m5",
         "name": "Chest Imaging - Lung Diseases",
         "section": "Diagnostic Radiology",
-        "questionCount": 72
+        "questionCount": 75
       },
       {
         "id": 726,
@@ -5239,74 +5876,81 @@ window.SYLLABUS_DATA = [
         "questionCount": 29
       },
       {
+        "id": 792,
+        "moduleId": "m21",
+        "name": "Cardiovascular Imaging",
+        "section": "Cardiovascular Imaging",
+        "questionCount": 23
+      },
+      {
         "id": 727,
         "moduleId": "m7",
         "name": "Neuroimaging - Neurovascular Disorders, Trauma & CT Brain",
         "section": "Diagnostic Radiology",
-        "questionCount": 41
+        "questionCount": 42
       },
       {
         "id": 728,
         "moduleId": "m8",
         "name": "Neuroimaging - CNS Tumors, Infections & Neurocutaneous Syndromes",
         "section": "Diagnostic Radiology",
-        "questionCount": 31
+        "questionCount": 34
       },
       {
         "id": 729,
         "moduleId": "m9",
         "name": "Neuroimaging - MRI Brain in Neurodegenerative & Other CNS Disorders",
         "section": "Diagnostic Radiology",
-        "questionCount": 21
+        "questionCount": 23
       },
       {
         "id": 730,
         "moduleId": "m10",
         "name": "Head and Neck Imaging",
         "section": "Diagnostic Radiology",
-        "questionCount": 24
+        "questionCount": 30
       },
       {
         "id": 731,
         "moduleId": "m11",
         "name": "GI Imaging - Upper GI Disorders & Pneumoperitoneum",
         "section": "Diagnostic Radiology",
-        "questionCount": 37
+        "questionCount": 40
       },
       {
         "id": 732,
         "moduleId": "m12",
         "name": "GI Imaging - Lower GI Disorders",
         "section": "Diagnostic Radiology",
-        "questionCount": 40
+        "questionCount": 48
       },
       {
         "id": 733,
         "moduleId": "m13",
         "name": "Hepatobiliary and Pancreatic Imaging",
         "section": "Diagnostic Radiology",
-        "questionCount": 53
+        "questionCount": 62
       },
       {
         "id": 734,
         "moduleId": "m14",
         "name": "Renal Imaging",
         "section": "Diagnostic Radiology",
-        "questionCount": 70
+        "questionCount": 77
       },
       {
         "id": 735,
         "moduleId": "m15",
         "name": "Women's Imaging",
         "section": "Diagnostic Radiology",
-        "questionCount": 76
+        "questionCount": 90
       },
       {
         "id": 736,
         "moduleId": "m16",
         "name": "Musculoskeletal Imaging",
         "section": "Diagnostic Radiology",
-        "questionCount": 113
+        "questionCount": 131
       },
       {
         "id": 737,
@@ -5320,16 +5964,16 @@ window.SYLLABUS_DATA = [
         "moduleId": "m18",
         "name": "Emergency and Interventional Radiology",
         "section": "Emergency and Interventional Radiology",
-        "questionCount": 47
+        "questionCount": 50
       },
       {
         "id": 739,
         "moduleId": "m19",
         "name": "Mixed / Miscellaneous Topics",
         "section": "Emergency and Interventional Radiology",
-        "questionCount": 134
+        "questionCount": 5
       }
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":35151,"pyq":6937,"topics":740,"bank":28214};
+window.SYLLABUS_TOTALS = {"total":35151,"pyq":6937,"topics":832,"bank":28214};
