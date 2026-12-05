@@ -3995,6 +3995,7 @@ window.addEventListener('error', function (ev) {
           SMALL: true,
           SPAN: true,
           P: true, DIV: true,
+          H2: true, H3: true, H4: true,
           UL: true, LI: true, OL: true
         };
         function clean(parent) {
