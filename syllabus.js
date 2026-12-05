@@ -1764,7 +1764,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000114,
     "name": "Pharmacology",
-    "questionCount": 1333,
+    "questionCount": 1477,
     "moduleCount": 66,
     "modules": [
       {
@@ -1779,7 +1779,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m61",
         "name": "Pharmacodynamics and Adverse Drug Reactions",
         "section": "General Pharmacology",
-        "questionCount": 0
+        "questionCount": 30
       },
       {
         "id": 222,
@@ -2087,7 +2087,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m62",
         "name": "Insulin and Injectable Antidiabetics",
         "section": "Endocrine System",
-        "questionCount": 0
+        "questionCount": 30
       },
       {
         "id": 257,
@@ -2143,7 +2143,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m63",
         "name": "Drugs for Anaemia",
         "section": "Hematology",
-        "questionCount": 0
+        "questionCount": 30
       },
       {
         "id": 263,
@@ -2192,7 +2192,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m64",
         "name": "Cell Cycle Non-specific Cytotoxic Drugs",
         "section": "Anti-Neoplastic Agents",
-        "questionCount": 0
+        "questionCount": 27
       },
       {
         "id": 269,
@@ -2213,7 +2213,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m65",
         "name": "Immunosuppressants",
         "section": "Immunomodulators",
-        "questionCount": 0
+        "questionCount": 27
       },
       {
         "id": 790,
@@ -6081,4 +6081,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":35151,"pyq":6937,"topics":847,"bank":28214};
+window.SYLLABUS_TOTALS = {"total":35295,"pyq":6937,"topics":847,"bank":28358};
