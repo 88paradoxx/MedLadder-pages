@@ -2,7 +2,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000109,
     "name": "Anatomy",
-    "questionCount": 2057,
+    "questionCount": 2111,
     "moduleCount": 61,
     "modules": [
       {
@@ -59,7 +59,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m59",
         "name": "Urogenital System",
         "section": "Embryology",
-        "questionCount": 0
+        "questionCount": 29
       },
       {
         "id": 8,
@@ -108,7 +108,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m60",
         "name": "Nervous Tissue and Endocrine Glands",
         "section": "Histology",
-        "questionCount": 0
+        "questionCount": 25
       },
       {
         "id": 14,
@@ -999,7 +999,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000112,
     "name": "Pathology",
-    "questionCount": 1738,
+    "questionCount": 1835,
     "moduleCount": 70,
     "modules": [
       {
@@ -1084,7 +1084,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m67",
         "name": "Environmental and Nutritional Diseases",
         "section": "General Pathology",
-        "questionCount": 0
+        "questionCount": 41
       },
       {
         "id": 136,
@@ -1399,7 +1399,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m68",
         "name": "Large Intestine - Neoplastic Conditions",
         "section": "Gastrointestinal System",
-        "questionCount": 0
+        "questionCount": 26
       },
       {
         "id": 179,
@@ -1441,7 +1441,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m69",
         "name": "Adrenal Gland",
         "section": "Endocrine System and Breast",
-        "questionCount": 0
+        "questionCount": 30
       },
       {
         "id": 184,
@@ -3940,7 +3940,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000120,
     "name": "Surgery",
-    "questionCount": 2118,
+    "questionCount": 2197,
     "moduleCount": 63,
     "modules": [
       {
@@ -3969,7 +3969,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m60",
         "name": "Minimally Invasive Surgery",
         "section": "General Surgery",
-        "questionCount": 0
+        "questionCount": 28
       },
       {
         "id": 764,
@@ -4361,14 +4361,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m61",
         "name": "Lymphatics and Lymphoedema",
         "section": "Cardiothoracic & Vascular Surgery",
-        "questionCount": 0
+        "questionCount": 24
       },
       {
         "id": 845,
         "moduleId": "m62",
         "name": "Benign Skin and Subcutaneous Lesions",
         "section": "Skin",
-        "questionCount": 0
+        "questionCount": 27
       },
       {
         "id": 529,
@@ -4389,7 +4389,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000155,
     "name": "OB & G",
-    "questionCount": 1710,
+    "questionCount": 1740,
     "moduleCount": 48,
     "modules": [
       {
@@ -4593,7 +4593,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m47",
         "name": "Other Medical Disorders in Pregnancy",
         "section": "Medical and Surgical Complications in Pregnancy",
-        "questionCount": 0
+        "questionCount": 30
       },
       {
         "id": 558,
@@ -5422,7 +5422,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000141,
     "name": "Orthopaedics",
-    "questionCount": 1355,
+    "questionCount": 1385,
     "moduleCount": 32,
     "modules": [
       {
@@ -5577,7 +5577,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m31",
         "name": "Poliomyelitis and Cerebral Palsy",
         "section": "Paediatric Orthopaedics",
-        "questionCount": 0
+        "questionCount": 30
       },
       {
         "id": 677,
@@ -6081,4 +6081,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":35295,"pyq":6937,"topics":847,"bank":28358};
+window.SYLLABUS_TOTALS = {"total":35585,"pyq":6937,"topics":847,"bank":28648};
