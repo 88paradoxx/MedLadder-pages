@@ -3,7 +3,7 @@ window.SYLLABUS_DATA = [
     "subjectId": 1000109,
     "name": "Anatomy",
     "questionCount": 2057,
-    "moduleCount": 59,
+    "moduleCount": 61,
     "modules": [
       {
         "id": 1,
@@ -55,6 +55,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 27
       },
       {
+        "id": 833,
+        "moduleId": "m59",
+        "name": "Urogenital System",
+        "section": "Embryology",
+        "questionCount": 0
+      },
+      {
         "id": 8,
         "moduleId": "m7",
         "name": "Face, Nose & Palate, Eye, Ear",
@@ -95,6 +102,13 @@ window.SYLLABUS_DATA = [
         "name": "Digestive, Hepatobiliary & Genitourinary Systems",
         "section": "Histology",
         "questionCount": 25
+      },
+      {
+        "id": 834,
+        "moduleId": "m60",
+        "name": "Nervous Tissue and Endocrine Glands",
+        "section": "Histology",
+        "questionCount": 0
       },
       {
         "id": 14,
@@ -986,7 +1000,7 @@ window.SYLLABUS_DATA = [
     "subjectId": 1000112,
     "name": "Pathology",
     "questionCount": 1738,
-    "moduleCount": 67,
+    "moduleCount": 70,
     "modules": [
       {
         "id": 813,
@@ -1064,6 +1078,13 @@ window.SYLLABUS_DATA = [
         "name": "Chromosomal Disorders and Other Genetic Diseases",
         "section": "General Pathology",
         "questionCount": 63
+      },
+      {
+        "id": 835,
+        "moduleId": "m67",
+        "name": "Environmental and Nutritional Diseases",
+        "section": "General Pathology",
+        "questionCount": 0
       },
       {
         "id": 136,
@@ -1374,6 +1395,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 11
       },
       {
+        "id": 836,
+        "moduleId": "m68",
+        "name": "Large Intestine - Neoplastic Conditions",
+        "section": "Gastrointestinal System",
+        "questionCount": 0
+      },
+      {
         "id": 179,
         "moduleId": "m53",
         "name": "Congenital Anomalies, ARDS, Infections",
@@ -1407,6 +1435,13 @@ window.SYLLABUS_DATA = [
         "name": "Thyroid Glands",
         "section": "Endocrine System and Breast",
         "questionCount": 29
+      },
+      {
+        "id": 837,
+        "moduleId": "m69",
+        "name": "Adrenal Gland",
+        "section": "Endocrine System and Breast",
+        "questionCount": 0
       },
       {
         "id": 184,
@@ -1729,8 +1764,8 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000114,
     "name": "Pharmacology",
-    "questionCount": 1333,
-    "moduleCount": 61,
+    "questionCount": 1477,
+    "moduleCount": 66,
     "modules": [
       {
         "id": 221,
@@ -1738,6 +1773,13 @@ window.SYLLABUS_DATA = [
         "name": "Pharmacokinetics",
         "section": "General Pharmacology",
         "questionCount": 46
+      },
+      {
+        "id": 838,
+        "moduleId": "m61",
+        "name": "Pharmacodynamics and Adverse Drug Reactions",
+        "section": "General Pharmacology",
+        "questionCount": 30
       },
       {
         "id": 222,
@@ -2041,6 +2083,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 41
       },
       {
+        "id": 839,
+        "moduleId": "m62",
+        "name": "Insulin and Injectable Antidiabetics",
+        "section": "Endocrine System",
+        "questionCount": 30
+      },
+      {
         "id": 257,
         "moduleId": "m36",
         "name": "OCPs, Estrogens and Progestins",
@@ -2090,6 +2139,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 13
       },
       {
+        "id": 840,
+        "moduleId": "m63",
+        "name": "Drugs for Anaemia",
+        "section": "Hematology",
+        "questionCount": 30
+      },
+      {
         "id": 263,
         "moduleId": "m42",
         "name": "Antiplatelets, Fibrinolytics and Antifibrinolytics",
@@ -2132,6 +2188,13 @@ window.SYLLABUS_DATA = [
         "questionCount": 25
       },
       {
+        "id": 841,
+        "moduleId": "m64",
+        "name": "Cell Cycle Non-specific Cytotoxic Drugs",
+        "section": "Anti-Neoplastic Agents",
+        "questionCount": 27
+      },
+      {
         "id": 269,
         "moduleId": "m48",
         "name": "Monoclonal Antibodies",
@@ -2144,6 +2207,13 @@ window.SYLLABUS_DATA = [
         "name": "Interleukins, Growth Factors and Targeted Therapies",
         "section": "Anti-Neoplastic Agents",
         "questionCount": 23
+      },
+      {
+        "id": 842,
+        "moduleId": "m65",
+        "name": "Immunosuppressants",
+        "section": "Immunomodulators",
+        "questionCount": 27
       },
       {
         "id": 790,
@@ -3871,7 +3941,7 @@ window.SYLLABUS_DATA = [
     "subjectId": 1000120,
     "name": "Surgery",
     "questionCount": 2118,
-    "moduleCount": 60,
+    "moduleCount": 63,
     "modules": [
       {
         "id": 480,
@@ -3893,6 +3963,13 @@ window.SYLLABUS_DATA = [
         "name": "Instruments & Sutures",
         "section": "General Surgery",
         "questionCount": 68
+      },
+      {
+        "id": 843,
+        "moduleId": "m60",
+        "name": "Minimally Invasive Surgery",
+        "section": "General Surgery",
+        "questionCount": 0
       },
       {
         "id": 764,
@@ -4280,6 +4357,20 @@ window.SYLLABUS_DATA = [
         "questionCount": 18
       },
       {
+        "id": 844,
+        "moduleId": "m61",
+        "name": "Lymphatics and Lymphoedema",
+        "section": "Cardiothoracic & Vascular Surgery",
+        "questionCount": 0
+      },
+      {
+        "id": 845,
+        "moduleId": "m62",
+        "name": "Benign Skin and Subcutaneous Lesions",
+        "section": "Skin",
+        "questionCount": 0
+      },
+      {
         "id": 529,
         "moduleId": "m49",
         "name": "Skin Malignancies",
@@ -4299,7 +4390,7 @@ window.SYLLABUS_DATA = [
     "subjectId": 1000155,
     "name": "OB & G",
     "questionCount": 1710,
-    "moduleCount": 47,
+    "moduleCount": 48,
     "modules": [
       {
         "id": 531,
@@ -4496,6 +4587,13 @@ window.SYLLABUS_DATA = [
         "name": "Hepatic Disorders and Infections in Pregnancy",
         "section": "Medical and Surgical Complications in Pregnancy",
         "questionCount": 24
+      },
+      {
+        "id": 846,
+        "moduleId": "m47",
+        "name": "Other Medical Disorders in Pregnancy",
+        "section": "Medical and Surgical Complications in Pregnancy",
+        "questionCount": 0
       },
       {
         "id": 558,
@@ -5325,7 +5423,7 @@ window.SYLLABUS_DATA = [
     "subjectId": 1000141,
     "name": "Orthopaedics",
     "questionCount": 1355,
-    "moduleCount": 31,
+    "moduleCount": 32,
     "modules": [
       {
         "id": 830,
@@ -5473,6 +5571,13 @@ window.SYLLABUS_DATA = [
         "name": "Congenital Malformations, Perthes Disease and SCFE",
         "section": "Paediatric Orthopaedics",
         "questionCount": 60
+      },
+      {
+        "id": 847,
+        "moduleId": "m31",
+        "name": "Poliomyelitis and Cerebral Palsy",
+        "section": "Paediatric Orthopaedics",
+        "questionCount": 0
       },
       {
         "id": 677,
@@ -5976,4 +6081,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":35151,"pyq":6937,"topics":832,"bank":28214};
+window.SYLLABUS_TOTALS = {"total":35295,"pyq":6937,"topics":847,"bank":28358};
