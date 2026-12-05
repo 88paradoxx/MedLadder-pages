@@ -1764,7 +1764,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000114,
     "name": "Pharmacology",
-    "questionCount": 2026,
+    "questionCount": 2028,
     "moduleCount": 66,
     "modules": [
       {
@@ -1800,7 +1800,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m52",
         "name": "Adrenergic Blockers",
         "section": "Autonomic Nervous System",
-        "questionCount": 81
+        "questionCount": 80
       },
       {
         "id": 224,
@@ -1982,7 +1982,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m58",
         "name": "Macrolides and Other Protein Synthesis Inhibitors",
         "section": "Antimicrobials",
-        "questionCount": 60
+        "questionCount": 61
       },
       {
         "id": 243,
@@ -2031,7 +2031,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m28",
         "name": "Second Line Drugs for Tuberculosis",
         "section": "Antimicrobials",
-        "questionCount": 69
+        "questionCount": 68
       },
       {
         "id": 250,
@@ -2115,7 +2115,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m59",
         "name": "Autacoids - Histamine, Serotonin and Prostaglandins",
         "section": "Autacoids",
-        "questionCount": 71
+        "questionCount": 73
       },
       {
         "id": 260,
@@ -2164,7 +2164,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m44",
         "name": "Respiratory System",
         "section": "Respiratory System",
-        "questionCount": 35
+        "questionCount": 36
       },
       {
         "id": 266,
@@ -2930,7 +2930,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000118,
     "name": "PSM",
-    "questionCount": 2402,
+    "questionCount": 2404,
     "moduleCount": 56,
     "modules": [
       {
@@ -2973,7 +2973,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m5",
         "name": "Experimental Epidemiology",
         "section": "Epidemiology",
-        "questionCount": 50
+        "questionCount": 52
       },
       {
         "id": 361,
@@ -3330,7 +3330,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000119,
     "name": "Medicine",
-    "questionCount": 3359,
+    "questionCount": 3358,
     "moduleCount": 86,
     "modules": [
       {
@@ -3541,7 +3541,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m23",
         "name": "Inflammatory Bowel Disease - Complications and Treatment",
         "section": "Inflammatory Bowel Disease",
-        "questionCount": 45
+        "questionCount": 43
       },
       {
         "id": 435,
@@ -3891,7 +3891,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m64",
         "name": "Plasma Cell Disorders",
         "section": "Plasma Cell Disorders",
-        "questionCount": 22
+        "questionCount": 23
       },
       {
         "id": 476,
@@ -4389,7 +4389,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000155,
     "name": "OB & G",
-    "questionCount": 1878,
+    "questionCount": 1876,
     "moduleCount": 48,
     "modules": [
       {
@@ -4579,7 +4579,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m25",
         "name": "Rhesus Isoimmunization",
         "section": "Medical and Surgical Complications in Pregnancy",
-        "questionCount": 43
+        "questionCount": 41
       },
       {
         "id": 557,
@@ -6081,4 +6081,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":38374,"pyq":6937,"topics":847,"bank":31437};
+window.SYLLABUS_TOTALS = {"total":38375,"pyq":6937,"topics":847,"bank":31438};
