@@ -2,7 +2,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000109,
     "name": "Anatomy",
-    "questionCount": 2111,
+    "questionCount": 2113,
     "moduleCount": 61,
     "modules": [
       {
@@ -171,7 +171,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m21",
         "name": "Cerebellum",
         "section": "Neuroanatomy",
-        "questionCount": 35
+        "questionCount": 37
       },
       {
         "id": 23,
@@ -620,7 +620,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "Regulation of Respiration",
         "section": "The Respiratory System",
-        "questionCount": 29
+        "questionCount": 28
       },
       {
         "id": 82,
@@ -739,7 +739,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m38",
         "name": "Exercise Physiology",
         "section": "Exercise Physiology",
-        "questionCount": 13
+        "questionCount": 14
       },
       {
         "id": 98,
@@ -831,7 +831,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m7",
         "name": "Amino Acid: Metabolic Disorder",
         "section": "Amino Acids and Proteins",
-        "questionCount": 34
+        "questionCount": 33
       },
       {
         "id": 107,
@@ -943,7 +943,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m32",
         "name": "Acid-Base Balance and Buffers",
         "section": "Clinical Biochemistry & Nutrition",
-        "questionCount": 14
+        "questionCount": 15
       },
       {
         "id": 803,
@@ -1007,7 +1007,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m64",
         "name": "Laboratory Techniques and Sample Collection",
         "section": "General Pathology",
-        "questionCount": 19
+        "questionCount": 20
       },
       {
         "id": 126,
@@ -1175,7 +1175,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "Coagulation Pathway Disorders",
         "section": "Hematology",
-        "questionCount": 39
+        "questionCount": 38
       },
       {
         "id": 149,
@@ -2270,7 +2270,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m3",
         "name": "BNS, BNSS, and BSA",
         "section": "Medical Jurisprudence",
-        "questionCount": 115
+        "questionCount": 114
       },
       {
         "id": 821,
@@ -2361,7 +2361,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m24",
         "name": "Forensic Psychiatry",
         "section": "Forensic Psychiatry",
-        "questionCount": 9
+        "questionCount": 10
       },
       {
         "id": 286,
@@ -2741,7 +2741,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m1",
         "name": "Elementary Optics and Physiology of Vision",
         "section": "Basics of Ophthalmology",
-        "questionCount": 51
+        "questionCount": 50
       },
       {
         "id": 331,
@@ -2874,14 +2874,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m19",
         "name": "Strabismus - Introduction, Symptomatology, and Evaluation",
         "section": "Specific Disorders of the Eye",
-        "questionCount": 44
+        "questionCount": 43
       },
       {
         "id": 349,
         "moduleId": "m20",
         "name": "Strabismus - Types and Treatment",
         "section": "Specific Disorders of the Eye",
-        "questionCount": 57
+        "questionCount": 56
       },
       {
         "id": 350,
@@ -2916,7 +2916,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m24",
         "name": "Practical Ophthalmology",
         "section": "Practical Ophthalmology",
-        "questionCount": 6
+        "questionCount": 9
       },
       {
         "id": 354,
@@ -3113,7 +3113,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m25",
         "name": "Demography II: Demographic Indicators",
         "section": "Demography and Family Planning",
-        "questionCount": 89
+        "questionCount": 88
       },
       {
         "id": 381,
@@ -3295,7 +3295,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m51",
         "name": "Correlational and Predictive Techniques",
         "section": "Biostatistics",
-        "questionCount": 17
+        "questionCount": 18
       },
       {
         "id": 407,
@@ -3330,7 +3330,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000119,
     "name": "Medicine",
-    "questionCount": 3358,
+    "questionCount": 3546,
     "moduleCount": 86,
     "modules": [
       {
@@ -3338,7 +3338,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "Clinical Hypotheses",
         "section": "General Medicine",
-        "questionCount": 10
+        "questionCount": 19
       },
       {
         "id": 741,
@@ -3380,14 +3380,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m3",
         "name": "Disorders of Anterior Pituitary",
         "section": "Endocrine System",
-        "questionCount": 32
+        "questionCount": 31
       },
       {
         "id": 415,
         "moduleId": "m4",
         "name": "Pituitary Tumors and Sheehan Syndrome",
         "section": "Endocrine System",
-        "questionCount": 14
+        "questionCount": 15
       },
       {
         "id": 416,
@@ -3415,7 +3415,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m8",
         "name": "Types of Assessment for Diagnosis",
         "section": "Endocrine System",
-        "questionCount": 10
+        "questionCount": 21
       },
       {
         "id": 420,
@@ -3464,7 +3464,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m73",
         "name": "Nutrition, Obesity and Lipid Disorders",
         "section": "Endocrine System",
-        "questionCount": 13
+        "questionCount": 39
       },
       {
         "id": 746,
@@ -3478,7 +3478,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m14",
         "name": "Hyperbilirubinemia and Functions of Liver",
         "section": "Hepatobiliary System",
-        "questionCount": 13
+        "questionCount": 24
       },
       {
         "id": 426,
@@ -3513,7 +3513,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m19",
         "name": "Portal Hypertension",
         "section": "Hepatobiliary System",
-        "questionCount": 12
+        "questionCount": 29
       },
       {
         "id": 431,
@@ -3674,7 +3674,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m38",
         "name": "Sleep Apnea",
         "section": "Respiratory System",
-        "questionCount": 13
+        "questionCount": 43
       },
       {
         "id": 450,
@@ -3800,14 +3800,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m54",
         "name": "Seizure and Epilepsy",
         "section": "Nervous System",
-        "questionCount": 14
+        "questionCount": 100
       },
       {
         "id": 466,
         "moduleId": "m55",
         "name": "Extrapyramidal Syndromes and Movement Disorders",
         "section": "Nervous System",
-        "questionCount": 59
+        "questionCount": 57
       },
       {
         "id": 467,
@@ -4214,7 +4214,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m31",
         "name": "Endocrine Pancreas",
         "section": "Spleen & Pancreatic Surgery",
-        "questionCount": 35
+        "questionCount": 34
       },
       {
         "id": 512,
@@ -4235,7 +4235,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m34",
         "name": "Carcinoma Pancreas",
         "section": "Spleen & Pancreatic Surgery",
-        "questionCount": 17
+        "questionCount": 18
       },
       {
         "id": 515,
@@ -4397,7 +4397,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "Anatomy of Female Pelvic Organs",
         "section": "Fundamentals of Reproduction",
-        "questionCount": 69
+        "questionCount": 68
       },
       {
         "id": 532,
@@ -4614,7 +4614,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m45",
         "name": "Genital Fistulae and Urinary Incontinence",
         "section": "General Gynaecology",
-        "questionCount": 13
+        "questionCount": 14
       },
       {
         "id": 560,
@@ -6081,4 +6081,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":38375,"pyq":6937,"topics":847,"bank":31438};
+window.SYLLABUS_TOTALS = {"total":38565,"pyq":6937,"topics":847,"bank":31628};

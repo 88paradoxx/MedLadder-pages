@@ -17,12 +17,12 @@
 
 ## Subjects
 - [Anaesthesia](https://medladder.top/subjects/anaesthesia) — 1,002 MCQs across 27 topics, with explained answers.
-- [Anatomy](https://medladder.top/subjects/anatomy) — 2,111 MCQs across 61 topics, with explained answers.
+- [Anatomy](https://medladder.top/subjects/anatomy) — 2,113 MCQs across 61 topics, with explained answers.
 - [Biochemistry](https://medladder.top/subjects/biochemistry) — 1,525 MCQs across 34 topics, with explained answers.
 - [Dermatology](https://medladder.top/subjects/dermatology) — 807 MCQs across 25 topics, with explained answers.
 - [ENT](https://medladder.top/subjects/ent) — 1,114 MCQs across 42 topics, with explained answers.
 - [Forensic Medicine](https://medladder.top/subjects/forensic-medicine) — 911 MCQs across 26 topics, with explained answers.
-- [Medicine](https://medladder.top/subjects/medicine) — 3,358 MCQs across 86 topics, with explained answers.
+- [Medicine](https://medladder.top/subjects/medicine) — 3,546 MCQs across 86 topics, with explained answers.
 - [Microbiology](https://medladder.top/subjects/microbiology) — 1,762 MCQs across 37 topics, with explained answers.
 - [OB & G](https://medladder.top/subjects/ob-g) — 1,876 MCQs across 48 topics, with explained answers.
 - [Ophthalmology](https://medladder.top/subjects/ophthalmology) — 1,496 MCQs across 28 topics, with explained answers.
