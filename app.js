@@ -4057,27 +4057,53 @@ window.addEventListener('error', function (ev) {
         return sanitizeQuestionHtml(expanded);
       }
 
-      function formatExplanation(text, images) {
+      function formatExplanation(text, images, q) {
         if (!text) return '';
         var cleaned = String(text)
           .replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, '<span class="explain-text-link">$1</span>')
           .replace(/<a\b[^>]*>/gi, '')
           .replace(/<\/a>/gi, '');
-        return sectionExplanation(renderQuestionContent(cleaned, images));
+        return sectionExplanation(renderQuestionContent(cleaned, images), q);
       }
 
-      // Explanations written with section headings (Answer, Concept overview,
-      // Why, Why not the others, Exam pearls, Reference) are shown as one card
-      // per section. Explanations without headings are left as they are.
-      function sectionExplanation(html) {
-        if (!/<h[234][\s>]/i.test(html)) return html;
+      // Explanations are shown as cards: a "Correct answer" card built from the
+      // question itself, then one card per section for explanations written
+      // with headings (Concept overview, Why, Why not the others, Exam pearls,
+      // Reference), or a single "Explanation" card for those without.
+      function sectionExplanation(html, q) {
         try {
+          var answerCard = null;
+          if (q && q.options && q.answer && q.options[q.answer] != null) {
+            var tmpOpt = document.createElement('div');
+            tmpOpt.innerHTML = String(q.options[q.answer]);
+            answerCard = document.createElement('section');
+            answerCard.className = 'ex-sec ex-answer';
+            var ah = document.createElement('h3'); ah.textContent = 'Correct answer';
+            var ap = document.createElement('p'); var ab = document.createElement('strong');
+            ab.textContent = q.answer + '. ' + (tmpOpt.textContent || '').trim();
+            ap.appendChild(ab); answerCard.appendChild(ah); answerCard.appendChild(ap);
+          }
+          if (!/<h[234][\s>]/i.test(html)) {
+            if (!answerCard) return html;
+            var wrap = document.createElement('div');
+            wrap.className = 'ex-cards';
+            wrap.appendChild(answerCard);
+            var body = document.createElement('section');
+            body.className = 'ex-sec ex-body';
+            var bh = document.createElement('h3'); bh.textContent = 'Explanation';
+            body.appendChild(bh);
+            var bt = document.createElement('template'); bt.innerHTML = html;
+            body.appendChild(bt.content);
+            wrap.appendChild(body);
+            return wrap.outerHTML;
+          }
           var tpl = document.createElement('template');
           tpl.innerHTML = html;
           var nodes = Array.from(tpl.content.childNodes);
           var out = document.createElement('div');
           out.className = 'ex-cards';
-          var cur = null, lead = null;
+          if (answerCard) out.appendChild(answerCard);
+          var cur = null, lead = null, skip = false;
           var kindOf = function (t) {
             t = t.toLowerCase();
             if (/why not|other options|incorrect option|incorrect choice/.test(t)) return 'whynot';
@@ -4093,6 +4119,8 @@ window.addEventListener('error', function (ev) {
             if (isHead) {
               var title = (n.textContent || '').replace(/^\s*\d+\.\s*/, '').trim();
               var kind = kindOf(title);
+              skip = (kind === 'answer' && !!answerCard);
+              if (skip) { cur = null; return; }
               if (kind === 'whynot') {
                 cur = document.createElement('details');
                 var sm = document.createElement('summary');
@@ -4108,7 +4136,9 @@ window.addEventListener('error', function (ev) {
               out.appendChild(cur);
               return;
             }
+            if (skip) return;
             if (!cur) {
+              if (n.nodeType === 3 && !/\S/.test(n.textContent || '')) return;
               if (!lead) { lead = document.createElement('section'); lead.className = 'ex-sec ex-plain'; out.appendChild(lead); }
               lead.appendChild(n);
               return;
@@ -6563,7 +6593,7 @@ window.addEventListener('error', function (ev) {
         var explainHtml = '';
         if (reveal) {
           explainHtml = '<div class="explain show"><span class="exlabel">Rationale</span>' +
-            (q.explanation ? formatExplanation(q.explanation, q.explanationImages) : '<span class="no-explain">No explanation was captured for this item in the source text.</span>') +
+            (q.explanation ? formatExplanation(q.explanation, q.explanationImages, q) : '<span class="no-explain">No explanation was captured for this item in the source text.</span>') +
             (existing && existing.skipped ? '<div class="skip-tag">Time ran out before you answered.</div>' : '') +
             '</div>';
         }
@@ -6690,7 +6720,7 @@ window.addEventListener('error', function (ev) {
             // 2) Explanation, guarded so bad editorial HTML cannot break the tap.
             try {
               var explanationHtml = '<div class="explain show"><span class="exlabel">Rationale</span>' +
-                (q.explanation ? formatExplanation(q.explanation, q.explanationImages) : '<span class="no-explain">No explanation was captured for this item in the source text.</span>') +
+                (q.explanation ? formatExplanation(q.explanation, q.explanationImages, q) : '<span class="no-explain">No explanation was captured for this item in the source text.</span>') +
                 '</div>';
               var rationaleHolder = document.getElementById('rrRationale');
               if (rationaleHolder && !app.querySelector('.explain')) rationaleHolder.innerHTML = explanationHtml;
