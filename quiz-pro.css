@@ -5015,3 +5015,20 @@ html.ml-reading #app #mainContent.rr-setup-d .rr-mode-battle .tname { color: #7C
 html.dark.ml-reading #app #mainContent.rr-setup-d .rr-mode-battle .tname { color: #B69CFF !important; }
 html.ml-reading #app #mainContent.rr-setup-d :is(.btn.start, #startBtn) { background: var(--rr-ok) !important; border-color: var(--rr-ok) !important; color: #fff !important; border-radius: 999px !important; }
 html.dark.ml-reading #app #mainContent.rr-setup-d :is(.btn.start, #startBtn) { color: #06231D !important; }
+
+/* Answer reveal: colour only. Same border width, padding and height before
+   and after answering; no added labels, no animation. */
+html.ml-reading #app .opt,
+html.ml-reading #app .opt.correct,
+html.ml-reading #app .opt.incorrect {
+  border-width: 1.5px !important;
+  border-style: solid !important;
+  padding: 13px 16px !important;
+  margin: 0 !important;
+  width: 100% !important;
+  animation: none !important;
+  transform: none !important;
+}
+html.ml-reading #app .opt.correct > span:last-child::after,
+html.ml-reading #app .opt.incorrect > span:last-child::after { content: none !important; display: none !important; }
+html.ml-reading #app #mainContent.rr-setup-d .rr-mode { border-width: 1.5px !important; transform: none !important; }
