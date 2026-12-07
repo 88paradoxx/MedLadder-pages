@@ -5032,3 +5032,33 @@ html.ml-reading #app .opt.incorrect {
 html.ml-reading #app .opt.correct > span:last-child::after,
 html.ml-reading #app .opt.incorrect > span:last-child::after { content: none !important; display: none !important; }
 html.ml-reading #app #mainContent.rr-setup-d .rr-mode { border-width: 1.5px !important; transform: none !important; }
+
+/* ---- Design D: slim progress bar instead of dots (phones and tablets) --- */
+@media (max-width: 1079px) {
+  html.ml-reading #app .rr-ladder,
+  html.ml-reading #app .rr-ladder-mid,
+  html.ml-reading #app .rr-ladder-dense {
+    display: flex !important; gap: 3px !important; overflow: visible !important; padding: 6px 0 !important; margin: 0 !important;
+  }
+  html.ml-reading #app .rr-ladder-dense { gap: 1px !important; }
+  html.ml-reading #app .rr-ladder .tick {
+    flex: 1 1 0 !important; width: auto !important; min-width: 0 !important; height: 6px !important;
+    border-radius: 3px !important; box-shadow: none !important;
+  }
+  html.ml-reading #app .rr-ladder-dense .tick { border-radius: 0 !important; }
+  html.ml-reading #app .rr-ladder .tick.cur,
+  html.ml-reading #app .rr-ladder .tick.cur:not(.ok):not(.bad) { background: var(--rr-ink-quiet) !important; box-shadow: none !important; }
+}
+
+/* ---- Design D: icons on explanation cards -------------------------------- */
+html.ml-reading #app .explain .ex-sec > h3::before { display: inline-block !important; width: 1.4em !important; }
+html.ml-reading #app .explain .ex-answer > h3::before { content: "\2713" !important; }
+html.ml-reading #app .explain .ex-concept > h3::before { content: "\25CE" !important; }
+html.ml-reading #app .explain .ex-plain > h3::before,
+html.ml-reading #app .explain .ex-body > h3::before,
+html.ml-reading #app .explain .ex-clinical > h3::before { content: "\2630" !important; }
+html.ml-reading #app .explain .ex-pearl > h3::before { content: "\2605" !important; }
+html.ml-reading #app .explain .ex-ref > h3::before { content: "\2756" !important; }
+html.ml-reading #app .explain details.ex-whynot > summary::before { content: "\2263" !important; width: 1.4em !important; display: inline-block !important; }
+html.ml-reading #app .explain details.ex-whynot > summary { justify-content: flex-start !important; gap: 0 !important; }
+html.ml-reading #app .explain details.ex-whynot > summary::after { margin-left: auto !important; }
