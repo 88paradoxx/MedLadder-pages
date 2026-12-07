@@ -5825,7 +5825,9 @@ window.addEventListener('error', function (ev) {
           '</header>';
       }
       // Open by default: the settings are visible on arrival and can be folded away.
-      var setupSettingsOpen = true;
+      // Settings start collapsed: the defaults line shows the choices, and the
+      // panel opens on request (its state is then kept while choosing).
+      var setupSettingsOpen = false;
 
       function wireTopBar(handler) {
         wireThemeBtn();
@@ -6546,6 +6548,7 @@ window.addEventListener('error', function (ev) {
           (q.id ? '<button class="rr-text-btn" id="flagBtn" data-qid="' + q.id + '">Flag</button>' : '<span></span>') +
           '<div class="quiz-shortcuts-hint rr-keys">Keys <strong>1\u20134</strong> or <strong>A\u2013D</strong> \u00b7 <strong>Enter</strong> to advance</div>' +
           '<div class="rr-actions-right">' +
+          (state.idx > 0 ? '<button class="rr-prev-btn" id="prevBtn" type="button" aria-label="Previous question">Previous</button>' : '') +
           (q.id ? '<button class="rr-icon-btn bm-btn' + (isBookmarked(q.id) ? ' active' : '') + '" id="bookmarkBtn" data-qid="' + q.id + '" aria-pressed="' + (isBookmarked(q.id) ? 'true' : 'false') + '" aria-label="' + (isBookmarked(q.id) ? 'Remove bookmark' : 'Bookmark this question') + '">' + RR_BOOKMARK_SVG + '</button>' : '') +
           '<button class="btn" id="nextBtn" ' + (existing ? '' : 'disabled') + '>' + (isLast ? 'See results' : 'Next question') + '</button>' +
           '</div>' +
@@ -6561,6 +6564,14 @@ window.addEventListener('error', function (ev) {
             scrollToPageTop();
             renderQuiz();
           });
+        });
+        var prevBtn = document.getElementById('prevBtn');
+        if (prevBtn) prevBtn.addEventListener('click', function () {
+          var to = state.idx - 1;
+          if (to < 0 || to > (state.navReach == null ? to : state.navReach)) return;
+          state.idx = to;
+          scrollToPageTop();
+          renderQuiz();
         });
         if (state.timeLimit > 0) updateTimerBadge();
 

@@ -4793,3 +4793,127 @@ html:not(.dark) #moduleItemList > .item { background-color: #FFFFFF !important; 
 html.dark #moduleItemList > .item { background-color: #243236 !important; border-color: rgba(255, 255, 255, .20) !important; }
 html:not(.dark) #moduleItemList > .item .num { border: 1px solid rgba(18, 23, 21, .10) !important; box-shadow: none !important; }
 html.dark #moduleItemList > .item .num { border: 1px solid rgba(255, 255, 255, .12) !important; box-shadow: none !important; }
+
+/* ==========================================================================
+   Design D refresh (quiz screen): one sans-serif family, teal feedback,
+   card-style answers, stronger question text, Previous in the action bar.
+   Only visual: every quiz behaviour is unchanged.
+   ========================================================================== */
+html.ml-reading {
+  --rr-serif: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --rr-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --rr-ok: #0B7F6C;
+  --rr-ok-bg: rgba(14, 159, 135, 0.10);
+}
+html.dark.ml-reading {
+  --rr-ok: #34C6A6;
+  --rr-ok-bg: rgba(52, 198, 166, 0.12);
+}
+
+/* Question: the strongest text on the screen. */
+html.ml-reading #app .qtext {
+  font-size: 20px !important;
+  line-height: 1.45 !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* Answers: large, clearly tappable cards. */
+html.ml-reading #app .options {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  border-bottom: 0 !important;
+}
+html.ml-reading #app .opt {
+  align-items: center !important;
+  gap: 14px !important;
+  min-height: 60px !important;
+  padding: 13px 16px !important;
+  background: var(--rr-raised) !important;
+  border: 1px solid var(--rr-rule) !important;
+  border-radius: 14px !important;
+  font-size: 16px !important;
+  line-height: 1.45 !important;
+}
+html.ml-reading #app .opt .letter {
+  flex: 0 0 32px !important;
+  width: 32px !important;
+  height: 32px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 50% !important;
+  background: var(--rr-rule-soft) !important;
+  color: var(--rr-ink) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+@media (hover: hover) {
+  html.ml-reading #app .opt:not(.locked):hover { border-color: var(--rr-ok) !important; }
+}
+html.ml-reading #app .opt.correct,
+html.ml-reading #app .opt.incorrect {
+  width: 100% !important;
+  margin-left: 0 !important;
+  padding-left: 16px !important;
+}
+html.ml-reading #app .opt.correct {
+  background: var(--rr-ok-bg) !important;
+  border: 1.5px solid var(--rr-ok) !important;
+}
+html.ml-reading #app .opt.incorrect {
+  background: var(--rr-bad-bg) !important;
+  border: 1.5px solid var(--rr-bad) !important;
+}
+html.ml-reading #app .opt.correct .letter { background: var(--rr-ok) !important; color: #fff !important; }
+html.ml-reading #app .opt.incorrect .letter { background: var(--rr-bad) !important; color: #fff !important; }
+html.dark.ml-reading #app .opt.correct .letter { color: #06231D !important; }
+
+/* Explanations: sans-serif, comfortable line height, clear section headings. */
+html.ml-reading #app .explain {
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+}
+html.ml-reading #app .explain h1,
+html.ml-reading #app .explain h2,
+html.ml-reading #app .explain h3,
+html.ml-reading #app .explain h4 {
+  margin: 20px 0 6px !important;
+  color: var(--rr-ok) !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+html.ml-reading #app .explain h1:first-child,
+html.ml-reading #app .explain h2:first-child,
+html.ml-reading #app .explain h3:first-child,
+html.ml-reading #app .explain h4:first-child { margin-top: 0 !important; }
+html.ml-reading #app .explain table { font-size: 14px !important; }
+html.ml-reading #app .explain .exlabel { font-size: 14px !important; }
+
+/* Previous sits next to Next in the fixed bottom bar. */
+html.ml-reading #app .rr-prev-btn {
+  min-height: 44px !important;
+  padding: 0 18px !important;
+  background: none !important;
+  border: 1px solid var(--rr-rule) !important;
+  border-radius: 999px !important;
+  color: var(--rr-ink) !important;
+  font-family: var(--rr-sans) !important;
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+html.ml-reading #app .rr-prev-btn:hover { border-color: var(--rr-ok) !important; }
+@media (max-width: 380px) {
+  html.ml-reading #app .rr-prev-btn { padding: 0 12px !important; }
+  html.ml-reading #app .rr-actions-right { gap: 8px !important; }
+}
+html.ml-reading #app .rr-actions #nextBtn {
+  white-space: nowrap !important;
+  background: var(--rr-ok) !important;
+  border-color: var(--rr-ok) !important;
+  color: #fff !important;
+}
+html.dark.ml-reading #app .rr-actions #nextBtn { color: #06231D !important; }
+html.ml-reading #app .rr-actions #nextBtn:disabled { opacity: 0.4 !important; }
