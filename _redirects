@@ -19,3 +19,9 @@
 # ("404-page" in wrangler.jsonc) already serves 404.html for unknown URLs, and
 # the /.well-known/ JSON documents are served directly as static assets
 # (verified live 2026-11-09: /.well-known/ai-catalog.json returns real JSON).
+/subjects/forensic-medicine/mixed-miscellaneous-topics    /subjects/forensic-medicine    301
+/subjects/forensic-medicine/mixed-miscellaneous-topics/    /subjects/forensic-medicine    301
+/subjects/physiology/mixed-miscellaneous-topics    /subjects/physiology    301
+/subjects/physiology/mixed-miscellaneous-topics/    /subjects/physiology    301
+/subjects/psychiatry/mixed-miscellaneous-topics    /subjects/psychiatry    301
+/subjects/psychiatry/mixed-miscellaneous-topics/    /subjects/psychiatry    301
