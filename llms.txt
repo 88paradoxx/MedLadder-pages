@@ -22,16 +22,16 @@
 - [Dermatology](https://medladder.top/subjects/dermatology) — 807 MCQs across 25 topics, with explained answers.
 - [ENT](https://medladder.top/subjects/ent) — 1,114 MCQs across 42 topics, with explained answers.
 - [Forensic Medicine](https://medladder.top/subjects/forensic-medicine) — 911 MCQs across 26 topics, with explained answers.
-- [Medicine](https://medladder.top/subjects/medicine) — 3,546 MCQs across 86 topics, with explained answers.
+- [Medicine](https://medladder.top/subjects/medicine) — 3,672 MCQs across 86 topics, with explained answers.
 - [Microbiology](https://medladder.top/subjects/microbiology) — 1,762 MCQs across 37 topics, with explained answers.
 - [OB & G](https://medladder.top/subjects/ob-g) — 1,876 MCQs across 48 topics, with explained answers.
 - [Ophthalmology](https://medladder.top/subjects/ophthalmology) — 1,496 MCQs across 28 topics, with explained answers.
 - [Orthopaedics](https://medladder.top/subjects/orthopaedics) — 1,385 MCQs across 32 topics, with explained answers.
-- [Pathology](https://medladder.top/subjects/pathology) — 2,119 MCQs across 70 topics, with explained answers.
+- [Pathology](https://medladder.top/subjects/pathology) — 2,269 MCQs across 70 topics, with explained answers.
 - [Pediatrics](https://medladder.top/subjects/pediatrics) — 1,332 MCQs across 43 topics, with explained answers.
-- [Pharmacology](https://medladder.top/subjects/pharmacology) — 2,028 MCQs across 66 topics, with explained answers.
+- [Pharmacology](https://medladder.top/subjects/pharmacology) — 2,149 MCQs across 66 topics, with explained answers.
 - [Physiology](https://medladder.top/subjects/physiology) — 1,735 MCQs across 44 topics, with explained answers.
-- [PSM](https://medladder.top/subjects/psm) — 2,404 MCQs across 56 topics, with explained answers.
+- [PSM](https://medladder.top/subjects/psm) — 2,451 MCQs across 56 topics, with explained answers.
 - [Psychiatry](https://medladder.top/subjects/psychiatry) — 966 MCQs across 37 topics, with explained answers.
 - [Radiology](https://medladder.top/subjects/radiology) — 1,065 MCQs across 22 topics, with explained answers.
 - [Surgery](https://medladder.top/subjects/surgery) — 2,442 MCQs across 63 topics, with explained answers.

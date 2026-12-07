@@ -999,7 +999,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000112,
     "name": "Pathology",
-    "questionCount": 2119,
+    "questionCount": 2269,
     "moduleCount": 70,
     "modules": [
       {
@@ -1070,7 +1070,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m8",
         "name": "Lysosomal and Glycogen Storage Diseases",
         "section": "General Pathology",
-        "questionCount": 10
+        "questionCount": 20
       },
       {
         "id": 135,
@@ -1189,35 +1189,35 @@ window.SYLLABUS_DATA = [
         "moduleId": "m24",
         "name": "Acute Lymphocytic Leukemia (ALL)",
         "section": "Hematology",
-        "questionCount": 11
+        "questionCount": 20
       },
       {
         "id": 151,
         "moduleId": "m25",
         "name": "Acute Myeloid Leukemia (AML)",
         "section": "Hematology",
-        "questionCount": 15
+        "questionCount": 24
       },
       {
         "id": 152,
         "moduleId": "m26",
         "name": "Hodgkin's Lymphoma",
         "section": "Hematology",
-        "questionCount": 13
+        "questionCount": 22
       },
       {
         "id": 153,
         "moduleId": "m27",
         "name": "Non Hodgkin Lymphomas: Low Grade",
         "section": "Hematology",
-        "questionCount": 24
+        "questionCount": 23
       },
       {
         "id": 154,
         "moduleId": "m28",
         "name": "Non Hodgkin Lymphomas: High Grade",
         "section": "Hematology",
-        "questionCount": 12
+        "questionCount": 22
       },
       {
         "id": 155,
@@ -1238,7 +1238,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m31",
         "name": "Leukemoid, Leukocytosis and Lymphadenitis",
         "section": "Hematology",
-        "questionCount": 12
+        "questionCount": 20
       },
       {
         "id": 158,
@@ -1252,14 +1252,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m33",
         "name": "Aneurysm and Dissection",
         "section": "Cardiovascular System",
-        "questionCount": 11
+        "questionCount": 20
       },
       {
         "id": 160,
         "moduleId": "m34",
         "name": "Vascular Tumors",
         "section": "Cardiovascular System",
-        "questionCount": 12
+        "questionCount": 20
       },
       {
         "id": 161,
@@ -1273,7 +1273,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m36",
         "name": "Myocardial and Pericardial Diseases and Cardiac Tumors",
         "section": "Cardiovascular System",
-        "questionCount": 10
+        "questionCount": 20
       },
       {
         "id": 163,
@@ -1287,7 +1287,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m38",
         "name": "Rheumatic Fever and Endocarditis",
         "section": "Cardiovascular System",
-        "questionCount": 11
+        "questionCount": 20
       },
       {
         "id": 165,
@@ -1301,14 +1301,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m40",
         "name": "Tubulointerstitial, Vascular and Cystic Diseases",
         "section": "Genitourinary System",
-        "questionCount": 12
+        "questionCount": 20
       },
       {
         "id": 167,
         "moduleId": "m41",
         "name": "Renal Tumors",
         "section": "Genitourinary System",
-        "questionCount": 12
+        "questionCount": 20
       },
       {
         "id": 168,
@@ -1343,14 +1343,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m46",
         "name": "Autoimmune and Metabolic Liver Diseases",
         "section": "Gastrointestinal System",
-        "questionCount": 17
+        "questionCount": 23
       },
       {
         "id": 173,
         "moduleId": "m47",
         "name": "Neoplasms of Liver and Biliary Tract",
         "section": "Gastrointestinal System",
-        "questionCount": 11
+        "questionCount": 20
       },
       {
         "id": 174,
@@ -1371,7 +1371,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m49",
         "name": "Esophagus",
         "section": "Gastrointestinal System",
-        "questionCount": 11
+        "questionCount": 20
       },
       {
         "id": 176,
@@ -1385,14 +1385,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m51",
         "name": "Small Intestine",
         "section": "Gastrointestinal System",
-        "questionCount": 17
+        "questionCount": 22
       },
       {
         "id": 178,
         "moduleId": "m52",
         "name": "Large Intestine - Non Neoplastic Conditions",
         "section": "Gastrointestinal System",
-        "questionCount": 11
+        "questionCount": 20
       },
       {
         "id": 836,
@@ -1427,7 +1427,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m56",
         "name": "Pituitary, Parathyroid and Pancreas",
         "section": "Endocrine System and Breast",
-        "questionCount": 19
+        "questionCount": 25
       },
       {
         "id": 183,
@@ -1764,7 +1764,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000114,
     "name": "Pharmacology",
-    "questionCount": 2028,
+    "questionCount": 2149,
     "moduleCount": 66,
     "modules": [
       {
@@ -1807,7 +1807,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m3",
         "name": "Drugs for Glaucoma",
         "section": "Autonomic Nervous System",
-        "questionCount": 10
+        "questionCount": 20
       },
       {
         "id": 783,
@@ -1828,7 +1828,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m4",
         "name": "Anti-Anginal Drugs",
         "section": "Cardiovascular System",
-        "questionCount": 14
+        "questionCount": 22
       },
       {
         "id": 226,
@@ -1877,7 +1877,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m11",
         "name": "Anti-diuretics",
         "section": "Cardiovascular System",
-        "questionCount": 10
+        "questionCount": 20
       },
       {
         "id": 784,
@@ -1905,7 +1905,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m13",
         "name": "Anti-manic Drugs",
         "section": "Central and Peripheral Nervous System",
-        "questionCount": 10
+        "questionCount": 20
       },
       {
         "id": 235,
@@ -1954,7 +1954,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m18",
         "name": "General Principles of Antimicrobial Therapy",
         "section": "Antimicrobials",
-        "questionCount": 6
+        "questionCount": 21
       },
       {
         "id": 240,
@@ -1968,7 +1968,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m20",
         "name": "Sulfonamides, Quinolones and Urinary Antiseptics",
         "section": "Antimicrobials",
-        "questionCount": 17
+        "questionCount": 24
       },
       {
         "id": 242,
@@ -1996,14 +1996,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m23",
         "name": "Penicillins",
         "section": "Antimicrobials",
-        "questionCount": 19
+        "questionCount": 18
       },
       {
         "id": 245,
         "moduleId": "m24",
         "name": "Cephalosporins, Vancomycin and Carbapenems",
         "section": "Antimicrobials",
-        "questionCount": 17
+        "questionCount": 24
       },
       {
         "id": 246,
@@ -2052,7 +2052,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m31",
         "name": "Hypothalamus and Pituitary",
         "section": "Endocrine System",
-        "questionCount": 15
+        "questionCount": 22
       },
       {
         "id": 253,
@@ -2073,7 +2073,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m34",
         "name": "Osteoporosis and Calcium Metabolism",
         "section": "Endocrine System",
-        "questionCount": 17
+        "questionCount": 24
       },
       {
         "id": 256,
@@ -2094,14 +2094,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m36",
         "name": "OCPs, Estrogens and Progestins",
         "section": "Endocrine System",
-        "questionCount": 18
+        "questionCount": 25
       },
       {
         "id": 258,
         "moduleId": "m37",
         "name": "Androgens and Drugs for Erectile Dysfunction",
         "section": "Endocrine System",
-        "questionCount": 15
+        "questionCount": 22
       },
       {
         "id": 259,
@@ -2136,7 +2136,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m41",
         "name": "Anti-rheumatoid drugs",
         "section": "Autacoids",
-        "questionCount": 13
+        "questionCount": 25
       },
       {
         "id": 840,
@@ -2178,7 +2178,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m46",
         "name": "Anti-emetics and Drugs Affecting Gastrointestinal Motility",
         "section": "Gastrointestinal System",
-        "questionCount": 23
+        "questionCount": 24
       },
       {
         "id": 268,
@@ -2199,28 +2199,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m48",
         "name": "Monoclonal Antibodies",
         "section": "Anti-Neoplastic Agents",
-        "questionCount": 14
+        "questionCount": 22
       },
       {
         "id": 270,
         "moduleId": "m49",
         "name": "Interleukins, Growth Factors and Targeted Therapies",
         "section": "Anti-Neoplastic Agents",
-        "questionCount": 23
+        "questionCount": 22
       },
       {
         "id": 842,
         "moduleId": "m65",
         "name": "Immunosuppressants",
         "section": "Immunomodulators",
-        "questionCount": 26
+        "questionCount": 23
       },
       {
         "id": 790,
         "moduleId": "m60",
         "name": "Heavy Metal Poisoning, Chelators and Antidotes",
         "section": "Toxicology",
-        "questionCount": 14
+        "questionCount": 24
       },
       {
         "id": 271,
@@ -2432,7 +2432,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m0",
         "name": "Embryology of Ear and Malformations",
         "section": "Ear",
-        "questionCount": 18
+        "questionCount": 11
       },
       {
         "id": 294,
@@ -2558,7 +2558,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m38",
         "name": "Hearing Aids and Implantable Devices",
         "section": "Ear",
-        "questionCount": 13
+        "questionCount": 20
       },
       {
         "id": 309,
@@ -2930,7 +2930,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000118,
     "name": "PSM",
-    "questionCount": 2404,
+    "questionCount": 2451,
     "moduleCount": 56,
     "modules": [
       {
@@ -2994,14 +2994,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m8",
         "name": "Principles of Immunization and Vaccination",
         "section": "Epidemiology",
-        "questionCount": 34
+        "questionCount": 35
       },
       {
         "id": 364,
         "moduleId": "m9",
         "name": "Vaccine Production and Storage",
         "section": "Epidemiology",
-        "questionCount": 10
+        "questionCount": 18
       },
       {
         "id": 365,
@@ -3029,7 +3029,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m13",
         "name": "Bacterial Respiratory Infections",
         "section": "Epidemiology of Communicable Diseases",
-        "questionCount": 12
+        "questionCount": 18
       },
       {
         "id": 369,
@@ -3057,7 +3057,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m17",
         "name": "Zoonotic Infections - Bacterial & Parasitic",
         "section": "Epidemiology of Communicable Diseases",
-        "questionCount": 14
+        "questionCount": 24
       },
       {
         "id": 373,
@@ -3127,7 +3127,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m27",
         "name": "Preventive Obstetrics, Paediatrics and Geriatrics",
         "section": "Preventive Obstetrics, Paediatrics and Geriatrics",
-        "questionCount": 60
+        "questionCount": 61
       },
       {
         "id": 383,
@@ -3162,28 +3162,28 @@ window.SYLLABUS_DATA = [
         "moduleId": "m32",
         "name": "Water - I: Sources and purification of water",
         "section": "Environment and Health",
-        "questionCount": 15
+        "questionCount": 14
       },
       {
         "id": 388,
         "moduleId": "m33",
         "name": "Water- II: Disinfection of water",
         "section": "Environment and Health",
-        "questionCount": 12
+        "questionCount": 20
       },
       {
         "id": 389,
         "moduleId": "m34",
         "name": "Water- III: Water Quality and Standards",
         "section": "Environment and Health",
-        "questionCount": 15
+        "questionCount": 22
       },
       {
         "id": 390,
         "moduleId": "m35",
         "name": "Housing and Ventilation",
         "section": "Environment and Health",
-        "questionCount": 20
+        "questionCount": 22
       },
       {
         "id": 391,
@@ -3295,7 +3295,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m51",
         "name": "Correlational and Predictive Techniques",
         "section": "Biostatistics",
-        "questionCount": 18
+        "questionCount": 23
       },
       {
         "id": 407,
@@ -3330,7 +3330,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000119,
     "name": "Medicine",
-    "questionCount": 3546,
+    "questionCount": 3672,
     "moduleCount": 86,
     "modules": [
       {
@@ -3387,7 +3387,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m4",
         "name": "Pituitary Tumors and Sheehan Syndrome",
         "section": "Endocrine System",
-        "questionCount": 15
+        "questionCount": 41
       },
       {
         "id": 416,
@@ -3408,7 +3408,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m7",
         "name": "Thyroid Disorders - Clinical Features",
         "section": "Endocrine System",
-        "questionCount": 46
+        "questionCount": 47
       },
       {
         "id": 419,
@@ -3464,7 +3464,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m73",
         "name": "Nutrition, Obesity and Lipid Disorders",
         "section": "Endocrine System",
-        "questionCount": 39
+        "questionCount": 40
       },
       {
         "id": 746,
@@ -3485,7 +3485,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m15",
         "name": "Alcoholic Liver Diseases and Non-Alcoholic Fatty Liver Disease",
         "section": "Hepatobiliary System",
-        "questionCount": 16
+        "questionCount": 23
       },
       {
         "id": 427,
@@ -3534,7 +3534,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "Inflammatory Bowel Disease - Clinical Features and Diagnosis",
         "section": "Inflammatory Bowel Disease",
-        "questionCount": 16
+        "questionCount": 29
       },
       {
         "id": 434,
@@ -3555,7 +3555,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m25",
         "name": "Large and medium vessel vasculitis",
         "section": "Rheumatological and Vascular Disorders",
-        "questionCount": 16
+        "questionCount": 27
       },
       {
         "id": 437,
@@ -3681,14 +3681,14 @@ window.SYLLABUS_DATA = [
         "moduleId": "m39",
         "name": "Acute Kidney Injury",
         "section": "Renal System",
-        "questionCount": 43
+        "questionCount": 42
       },
       {
         "id": 451,
         "moduleId": "m40",
         "name": "Chronic Kidney Disease",
         "section": "Renal System",
-        "questionCount": 36
+        "questionCount": 35
       },
       {
         "id": 452,
@@ -3702,7 +3702,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m79",
         "name": "Glomerular Diseases",
         "section": "Renal System",
-        "questionCount": 16
+        "questionCount": 43
       },
       {
         "id": 453,
@@ -3730,7 +3730,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m80",
         "name": "Hypertension and Aortic Disease",
         "section": "Cardiovascular System",
-        "questionCount": 16
+        "questionCount": 40
       },
       {
         "id": 456,
@@ -3751,7 +3751,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m47",
         "name": "Vascular Heart Diseases",
         "section": "Cardiovascular System",
-        "questionCount": 125
+        "questionCount": 124
       },
       {
         "id": 459,
@@ -3877,7 +3877,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m82",
         "name": "Bleeding, Clotting and Transfusion",
         "section": "Haematology and Oncology",
-        "questionCount": 17
+        "questionCount": 34
       },
       {
         "id": 755,
@@ -3912,7 +3912,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m85",
         "name": "Infectious Diseases",
         "section": "Infectious Diseases",
-        "questionCount": 52
+        "questionCount": 54
       },
       {
         "id": 477,
@@ -6081,4 +6081,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":38565,"pyq":6937,"topics":847,"bank":31628};
+window.SYLLABUS_TOTALS = {"total":39009,"pyq":6937,"topics":847,"bank":32072};
