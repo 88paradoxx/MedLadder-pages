@@ -4063,7 +4063,62 @@ window.addEventListener('error', function (ev) {
           .replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, '<span class="explain-text-link">$1</span>')
           .replace(/<a\b[^>]*>/gi, '')
           .replace(/<\/a>/gi, '');
-        return renderQuestionContent(cleaned, images);
+        return sectionExplanation(renderQuestionContent(cleaned, images));
+      }
+
+      // Explanations written with section headings (Answer, Concept overview,
+      // Why, Why not the others, Exam pearls, Reference) are shown as one card
+      // per section. Explanations without headings are left as they are.
+      function sectionExplanation(html) {
+        if (!/<h[234][\s>]/i.test(html)) return html;
+        try {
+          var tpl = document.createElement('template');
+          tpl.innerHTML = html;
+          var nodes = Array.from(tpl.content.childNodes);
+          var out = document.createElement('div');
+          out.className = 'ex-cards';
+          var cur = null, lead = null;
+          var kindOf = function (t) {
+            t = t.toLowerCase();
+            if (/why not|other options|incorrect option|incorrect choice/.test(t)) return 'whynot';
+            if (/^\s*(\d+\.\s*)?(correct\s+)?answer\b/.test(t)) return 'answer';
+            if (/pearl|key point|takeaway|high.yield|remember/.test(t)) return 'pearl';
+            if (/reference|source/.test(t)) return 'ref';
+            if (/concept|overview|definition/.test(t)) return 'concept';
+            if (/clinical/.test(t)) return 'clinical';
+            return 'plain';
+          };
+          nodes.forEach(function (n) {
+            var isHead = n.nodeType === 1 && /^H[234]$/.test(n.tagName);
+            if (isHead) {
+              var title = (n.textContent || '').replace(/^\s*\d+\.\s*/, '').trim();
+              var kind = kindOf(title);
+              if (kind === 'whynot') {
+                cur = document.createElement('details');
+                var sm = document.createElement('summary');
+                sm.textContent = title || 'Why other options are incorrect';
+                cur.appendChild(sm);
+              } else {
+                cur = document.createElement('section');
+                var h = document.createElement('h3');
+                h.textContent = title;
+                cur.appendChild(h);
+              }
+              cur.className = 'ex-sec ex-' + kind;
+              out.appendChild(cur);
+              return;
+            }
+            if (!cur) {
+              if (!lead) { lead = document.createElement('section'); lead.className = 'ex-sec ex-plain'; out.appendChild(lead); }
+              lead.appendChild(n);
+              return;
+            }
+            cur.appendChild(n);
+          });
+          return out.outerHTML;
+        } catch (e) {
+          return html;
+        }
       }
 
       // ---------- TOPIC NOTES ----------
@@ -5825,7 +5880,9 @@ window.addEventListener('error', function (ev) {
           '</header>';
       }
       // Open by default: the settings are visible on arrival and can be folded away.
-      var setupSettingsOpen = true;
+      // Settings start collapsed: the defaults line shows the choices, and the
+      // panel opens on request (its state is then kept while choosing).
+      var setupSettingsOpen = false;
 
       function wireTopBar(handler) {
         wireThemeBtn();
@@ -6076,24 +6133,43 @@ window.addEventListener('error', function (ev) {
             '<span class="rr-last-of">correct of ' + last.done + ' answered</span></div></section>'
           : '';
 
+        var pctOk = (hist && hist.seen > 0) ? Math.round(100 * hist.ok / hist.seen) : null;
+        var tile = function (num, label) { return '<div class="rr-tile"><b>' + num + '</b><span>' + label + '</span></div>'; };
+        var tilesHtml = '<div class="rr-tiles">' + tile(total, 'Questions') +
+          (hist && hist.seen > 0
+            ? tile(hist.seen, 'Answered') + tile(pctOk + '%', 'Correct') + tile(hist.missed || 0, 'To revisit')
+            : (last && last.done > 0 ? tile(last.done, 'Answered') + tile((last.correct || 0), 'Correct') : '')) +
+          '</div>';
+        var modeCard = function (cls, attrs, icon, name, desc) {
+          return '<button class="type-card rr-mode ' + cls + '" ' + attrs + ' type="button"><span class="rr-mode-ic" aria-hidden="true">' + icon + '</span><span class="tname">' + name + '</span><span class="tdesc">' + desc + '</span></button>';
+        };
+        var modesHtml = '<div class="rr-modes">' +
+          '<div id="typeGrid" class="rr-modes-types">' +
+          modeCard(setupChoice.quizType === 'practice' ? 'active' : '', 'data-type="practice"', '\uD83D\uDCD6', 'Practice', 'Learn at your own pace') +
+          modeCard(setupChoice.quizType === 'timed' ? 'active' : '', 'data-type="timed"', '\u23F1\uFE0F', 'Timed Test', 'Exam-like, with a time limit') +
+          '</div>' +
+          modeCard('rr-mode-battle', 'id="battleBtn"', '\u2694\uFE0F', 'Battle', 'With friends, live ranking') +
+          '</div>';
+
         app.innerHTML =
           rrTopBar('Back to topics', setupCrumb) +
-          '<main id="mainContent" role="main" class="rr-setup">' +
-          '<h1 class="setup-chapname">' + esc(setupTitle) + '</h1>' +
-          '<p class="setup-sub">' + total + ' questions, each with an explained answer.</p>' +
+          '<main id="mainContent" role="main" class="rr-setup rr-setup-d">' +
+          '<header class="rr-sh"><h1 class="setup-chapname">' + esc(setupTitle) + '</h1>' +
+          '<p class="setup-sub">' + total + ' questions \u00b7 Detailed explanations</p>' +
+          '<div class="rr-chips"><span>MBBS</span><span>NEET PG</span><span>FMGE</span><span>INI-CET</span></div></header>' +
+          tilesHtml +
           '<div id="qrBanner" hidden></div>' +
+          setupNoteHtml +
+          '<h2 class="rr-h">Start a new quiz</h2>' +
+          modesHtml +
           '<div class="start-btn-wrap">' +
           '<button class="' + startBtnClass + '" id="startBtn">' + startBtnLabel + '</button>' +
-          '<button class="rr-battle" id="battleBtn" type="button"><span><span aria-hidden="true">\u2694\uFE0F</span> Battle with friends</span><small>Same questions, one clock, live ranking</small></button>' +
           '</div>' +
           '<p class="rr-defaults">' + esc(defaultsLine) + '</p>' +
-          setupNoteHtml +
-          '<div id="topicNotes"></div>' +
           '<details class="rr-settings" id="setupSettings"' + (setupSettingsOpen ? ' open' : '') + '>' +
-          '<summary><span>Change settings</span>' + RR_CHEVRON_SVG + '</summary>' +
+          '<summary><span>Quiz settings<small>Questions, time and order</small></span>' + RR_CHEVRON_SVG + '</summary>' +
           '<div class="rr-settings-body">' +
           whichHtml +
-          '<div class="setup-section"><div class="setup-label">Quiz type</div><div class="type-grid" id="typeGrid">' + typeHtml + '</div></div>' +
           '<div class="setup-section"><div class="setup-label">Number of questions</div><div class="pill-row" id="countRow">' + countHtml + '</div>' + customCountHtml + '</div>' +
           '<div class="setup-section"><div class="setup-label">Time limit</div><div class="pill-row" id="timeRow">' + timeHtml + '</div>' + customTimeHtml + '</div>' +
           '<div class="setup-section"><div class="setup-label">Question order</div><div class="pill-row" id="orderRow">' +
@@ -6102,7 +6178,7 @@ window.addEventListener('error', function (ev) {
           '</div></div>' +
           '</div>' +
           '</details>' +
-          lastRunHtml +
+          '<div id="topicNotes"></div>' +
           '<section class="rr-past" id="rrPast" hidden></section>' +
           '</main>';
 
@@ -6546,6 +6622,7 @@ window.addEventListener('error', function (ev) {
           (q.id ? '<button class="rr-text-btn" id="flagBtn" data-qid="' + q.id + '">Flag</button>' : '<span></span>') +
           '<div class="quiz-shortcuts-hint rr-keys">Keys <strong>1\u20134</strong> or <strong>A\u2013D</strong> \u00b7 <strong>Enter</strong> to advance</div>' +
           '<div class="rr-actions-right">' +
+          (state.idx > 0 ? '<button class="rr-prev-btn" id="prevBtn" type="button" aria-label="Previous question">Previous</button>' : '') +
           (q.id ? '<button class="rr-icon-btn bm-btn' + (isBookmarked(q.id) ? ' active' : '') + '" id="bookmarkBtn" data-qid="' + q.id + '" aria-pressed="' + (isBookmarked(q.id) ? 'true' : 'false') + '" aria-label="' + (isBookmarked(q.id) ? 'Remove bookmark' : 'Bookmark this question') + '">' + RR_BOOKMARK_SVG + '</button>' : '') +
           '<button class="btn" id="nextBtn" ' + (existing ? '' : 'disabled') + '>' + (isLast ? 'See results' : 'Next question') + '</button>' +
           '</div>' +
@@ -6561,6 +6638,14 @@ window.addEventListener('error', function (ev) {
             scrollToPageTop();
             renderQuiz();
           });
+        });
+        var prevBtn = document.getElementById('prevBtn');
+        if (prevBtn) prevBtn.addEventListener('click', function () {
+          var to = state.idx - 1;
+          if (to < 0 || to > (state.navReach == null ? to : state.navReach)) return;
+          state.idx = to;
+          scrollToPageTop();
+          renderQuiz();
         });
         if (state.timeLimit > 0) updateTimerBadge();
 
