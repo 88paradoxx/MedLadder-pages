@@ -568,6 +568,11 @@ export default {
       const bm = /^\/battle\/([A-Za-z0-9]{4,8})\/?$/.exec(url.pathname);
       if (bm) return new Response(null, { status: 302, headers: { Location: '/?battle=' + bm[1].toUpperCase(), 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
     }
+    {
+      // Retired topic pages (emptied in the November re-file) go to their subject.
+      const rm = /^\/subjects\/(forensic-medicine|physiology|psychiatry)\/mixed-miscellaneous-topics\/?$/.exec(url.pathname);
+      if (rm) return Response.redirect(url.origin + '/subjects/' + rm[1], 301);
+    }
     return servePage(request, env, ctx);
   }
 };
