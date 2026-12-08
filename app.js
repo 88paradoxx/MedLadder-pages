@@ -4083,6 +4083,34 @@ window.addEventListener('error', function (ev) {
             ab.textContent = q.answer + '. ' + (tmpOpt.textContent || '').trim();
             ap.appendChild(ab); answerCard.appendChild(ah); answerCard.appendChild(ap);
           }
+          // Explanations that mark their sections with a bold "Label:" at the
+          // start of a paragraph (Answer:, Concept overview:, Why:, Why not the
+          // others:, Exam pearls:, Reference:) get real headings first.
+          if (!/<h[234][\s>]/i.test(html)) {
+            var lt = document.createElement('template');
+            lt.innerHTML = html;
+            var LABEL = /^\s*((?:correct\s+)?answer|concept(?:\s+overview)?|clinical[a-z\s\/]*|explanation|why not the others|why (?:the )?other options are (?:incorrect|wrong)|incorrect options?|why|mechanism|exam pearls?|key points?|key takeaways?|high[- ]yield points?|references?)\s*[:\-\u2013]\s*/i;
+            var found = 0;
+            Array.from(lt.content.childNodes).forEach(function (n) {
+              if (n.nodeType !== 1 || !/^(P|DIV)$/.test(n.tagName)) return;
+              var m = LABEL.exec(n.textContent || '');
+              if (!m) return;
+              found++;
+              var cut = m[0].length;
+              var walker = document.createTreeWalker(n, NodeFilter.SHOW_TEXT);
+              var t;
+              while (cut > 0 && (t = walker.nextNode())) {
+                var len = t.nodeValue.length;
+                if (len <= cut) { cut -= len; t.nodeValue = ''; } else { t.nodeValue = t.nodeValue.slice(cut); cut = 0; }
+              }
+              Array.from(n.querySelectorAll('strong,b')).forEach(function (b) { if (!/\S/.test(b.textContent)) b.remove(); });
+              var hd = document.createElement('h3');
+              hd.textContent = m[1].replace(/^./, function (c) { return c.toUpperCase(); });
+              n.parentNode.insertBefore(hd, n);
+              if (!/\S/.test(n.textContent || '') && !n.querySelector('img')) n.remove();
+            });
+            if (found >= 2) html = lt.innerHTML;
+          }
           if (!/<h[234][\s>]/i.test(html)) {
             if (!answerCard) return html;
             var wrap = document.createElement('div');
