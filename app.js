@@ -9382,7 +9382,6 @@ window.addEventListener('error', function (ev) {
           (window.MedLadderNative && window.MedLadderNative.isNative && window.MedLadderNative.setHapticsEnabled ?
             row('bolt', 'Haptic feedback', window.MedLadderNative.hapticsEnabled() ? 'Vibrate on answers' : 'Off', 'id="v3Haptics"', '<span class="v3-switch' + (window.MedLadderNative.hapticsEnabled() ? ' on' : '') + '" aria-hidden="true"><span></span></span>') : '') +
           v3AppVersionRow(row) +
-          row('grid', 'Classic home', 'Use the earlier home screen', 'id="v2ClassicBtn"') +
           (isAdmin(currentUser) ? row('crown', 'Admin console', 'Students, questions, mock tests', 'id="v3Admin"') : '') +
           (currentUser && !pro ? row('crown', 'Go Pro', 'All ' + totalTopics() + ' topics and past papers', 'id="v2ProBtn"') : '') +
           (currentUser && pro && !isAdmin(currentUser) && proState.expiresAt ? row('crown', 'Subscription',
@@ -9405,8 +9404,6 @@ window.addEventListener('error', function (ev) {
         };
         var hp = document.getElementById('v3Haptics');
         if (hp) hp.onclick = function () { window.MedLadderNative.setHapticsEnabled(!window.MedLadderNative.hapticsEnabled()); renderProfileV2(); };
-        var cl = document.getElementById('v2ClassicBtn');
-        if (cl) cl.onclick = function () { setUiMode('old'); };
         var ad = document.getElementById('v3Admin');
         if (ad) ad.onclick = function () { window.location.href = '/admin-mock'; };
         var pb = document.getElementById('v2ProBtn');
