@@ -10675,17 +10675,7 @@ window.addEventListener('error', function (ev) {
             var casesRegionId = CASES_REGION_BY_SLUG[String(openCasesSlug).toLowerCase()] || String(openCasesSlug).toLowerCase();
             setTimeout(function () { mlCases('openRegion', casesRegionId); }, 150);
           } else if (sp.get('screen') === 'pyq') {
-            setTimeout(function () {
-              var wrap = document.getElementById('pyqCardsWrap');
-              var btn = document.getElementById('pyqBankToggle');
-              if (wrap && btn) {
-                wrap.classList.add('open');
-                btn.setAttribute('aria-expanded', 'true');
-                var chevron = btn.querySelector('.pyq-chevron');
-                if (chevron) chevron.classList.add('open');
-                btn.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }
-            }, 150);
+            setTimeout(function () { v2Go('pyq'); }, 150);
           } else if (sp.get('action') === 'upgrade' || sp.get('upgrade') === 'true') {
             var targetPlan = sp.get('plan');
             if (targetPlan && PRO_PLANS.some(function (p) { return p.id === targetPlan; })) {

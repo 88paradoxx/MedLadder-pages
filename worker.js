@@ -315,7 +315,10 @@ function rewriteCounts(response, path, counts, qotd) {
 async function servePage(request, env, ctx) {
   var url = new URL(request.url);
   var cache = caches.default;
-  var cacheKey = request.method === 'GET' ? new Request(url.origin + url.pathname) : null;
+  var day = istDay(Date.now());
+  var cacheKey = request.method === 'GET'
+    ? new Request(url.origin + url.pathname + '?__v=' + encodeURIComponent(BUILD.built || '') + '&d=' + day)
+    : null;
   if (cacheKey) {
     var cached = await cache.match(cacheKey);
     if (cached) return cached;
@@ -342,28 +345,9 @@ async function servePage(request, env, ctx) {
 }
 
 async function uploadImage(request, env) {
-    /* Admin check: the caller's Supabase session token must belong to an
-       admin. mock_is_admin() is granted to `authenticated` only, so an
-       invalid token fails here (401) and a non-admin gets false (403). */
-    var auth = request.headers.get('authorization') || '';
-    var token = auth.replace(/^Bearer\s+/i, '');
-    if (!token) return json(401, { ok: false, error: 'unauthorized' });
-    try {
-      var rpc = await fetch(SUPABASE_URL + '/rest/v1/rpc/mock_is_admin', {
-        method: 'POST',
-        headers: {
-          apikey: SUPABASE_ANON_KEY,
-          Authorization: 'Bearer ' + token,
-          'Content-Type': 'application/json'
-        },
-        body: '{}'
-      });
-      if (!rpc.ok) return json(401, { ok: false, error: 'unauthorized' });
-      var isAdmin = await rpc.json();
-      if (isAdmin !== true) return json(403, { ok: false, error: 'forbidden' });
-    } catch (e) {
-      return json(502, { ok: false, error: 'auth_check_failed' });
-    }
+    /* Admin check: the caller's Supabase session token must belong to an admin. */
+    var denied = await requireAdmin(request);
+    if (denied) return denied;
 
     /* Parse the uploaded file. */
     var form;

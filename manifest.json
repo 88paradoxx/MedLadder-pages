@@ -1,13 +1,13 @@
 {
   "name": "MedLadder — FMGE, NEET PG & NEET SS QBank",
   "short_name": "MedLadder",
-  "description": "Your climb through FMGE, NEET PG & NEET SS — 19 subjects, 36,219 MCQs with Previous Year Questions.",
+  "description": "Your climb through FMGE, NEET PG & NEET SS — 19 subjects, 40,484 MCQs with Previous Year Questions.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#EAE1F7",
-  "theme_color": "#7B2FF7",
+  "background_color": "#F3F7F6",
+  "theme_color": "#13806B",
   "lang": "en",
   "categories": ["education", "medical"],
   "icons": [
@@ -78,7 +78,7 @@
       "name": "PYQ Bank",
       "short_name": "PYQ",
       "description": "Jump straight to Previous Year Questions",
-      "url": "/?screen=pyq",
+      "url": "/?go=pyq",
       "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
     }
   ]
