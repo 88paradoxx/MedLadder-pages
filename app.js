@@ -8963,8 +8963,8 @@ window.addEventListener('error', function (ev) {
         } else if (currentUser) {
           examChip = '<button class="v3-exam ghost" id="v2ExamEdit">' + v3Ic('calendar', 18) + '<span>Set your exam date</span>' + v3Ic('chev', 16) + '</button>';
         }
-        var colA = '<section class="v3-hello"><div class="v3-hello-t"><h1>' + (currentUser ? v2Greeting() + ' <span class="v3-wave" aria-hidden="true">👋</span>' : 'Welcome to MedLadder') + '</h1>' +
-          '<p>' + (currentUser ? 'Ready for today’s learning?' : totalQuestions().toLocaleString() + ' questions with explanations, free to start.') + '</p>' + examChip + '</div>' +
+        var colA = '<section class="v3-hello"><div class="v3-hello-t"><h1>' + (currentUser ? v2Greeting() + ' <span class="v3-wave" aria-hidden="true">👋</span>' : 'MedLadder — Medical MCQ Question Bank') + '</h1>' +
+          '<p>' + (currentUser ? 'Ready for today’s learning?' : totalQuestions().toLocaleString() + ' MCQs with textbook-referenced explanations for MBBS, NEET PG, FMGE, INI-CET &amp; NEET SS — free to start.') + '</p>' + examChip + '</div>' +
           v3Art(['physiology', 'pathology', 'pharmacology'], true) + '</section>';
         colA += v2ExamLine(ix).replace(/^<p class="v2-exam">[\s\S]*?<\/p>/, '');
 
@@ -9093,7 +9093,17 @@ window.addEventListener('error', function (ev) {
             '<small>All ' + totalTopics() + ' topics, past papers and full-subject mocks' + (proFromPrice() ? ' from ' + esc(proFromPrice()) : '') + '.</small></span>' + v3Ic('chev', 20) + '</button>';
         }
 
-        var out = '<div class="v3-home"><div class="v3-col">' + colA + '</div><div class="v3-col">' + colB + '</div></div>';
+        var seoDirHtml = !currentUser
+          ? '<section class="v3-sec" aria-label="Browse question bank by exam and subject" style="margin-top:24px;padding-top:18px;border-top:1px solid var(--hairline,rgba(127,127,127,.2));">' +
+            '<h2 style="font-size:1.05rem;margin:0 0 8px;">Practise by exam &amp; subject</h2>' +
+            '<p style="font-size:.9rem;opacity:.85;margin:0 0 12px;line-height:1.55;">Explore ' + totalQuestions().toLocaleString() + ' MCQs across 19 MBBS subjects, ' +
+            '<a href="/pyqs">previous-year papers (PYQs)</a>, <a href="/clinical-cases">clinical cases</a>, <a href="/mock-test">free mock tests</a>, and <a href="/books">free PDF books</a>.</p>' +
+            '<div style="display:flex;flex-wrap:wrap;gap:8px;font-size:.85rem;">' +
+            '<a href="/neet-pg">NEET PG</a> · <a href="/fmge">FMGE</a> · <a href="/inicet">INI-CET</a> · <a href="/neet-ss">NEET SS</a> · ' +
+            SUBJECT_INDEX.map(function (sx) { return '<a href="' + subjectPath(sx) + '">' + esc(sx.name) + '</a>'; }).join(' · ') +
+            '</div></section>'
+          : '';
+        var out = '<div class="v3-home"><div class="v3-col">' + colA + '</div><div class="v3-col">' + colB + '</div></div>' + seoDirHtml;
         v2Paint('home', v2Shell('home', v2Header(), '<div class="v2-bold v3-page">' + out + '</div>', ix.due.length));
         wireV2Shell();
         wireV2Common();

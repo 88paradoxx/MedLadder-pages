@@ -1,19 +1,29 @@
 # MedLadder
 
-> Medical entrance exam question bank for FMGE, NEET PG, INI-CET and NEET SS preparation.
+> Medical entrance exam question bank for MBBS, FMGE, NEET PG, INI-CET and NEET SS preparation — 40,484 multiple-choice questions (33,547 subject-wise across 19 subjects and 847 topics, plus 6,937 previous-year questions) with textbook-referenced explanations.
 
 ## Main Pages
 - [MedLadder Home](https://medladder.top/) — Medical MCQ question bank and study dashboard.
+- [NEET PG](https://medladder.top/neet-pg) — NEET PG 2027 preparation resources, syllabus, and previous-year questions.
 - [FMGE](https://medladder.top/fmge) — FMGE preparation resources and previous-year questions.
-- [NEET PG](https://medladder.top/neet-pg) — NEET PG preparation resources and previous-year questions.
 - [INI-CET](https://medladder.top/inicet) — INI-CET preparation resources and previous-year questions.
 - [NEET SS](https://medladder.top/neet-ss) — NEET SS preparation resources and question bank.
 
-## Pricing
-- [MedLadder Pro pricing](https://medladder.top/pricing) — Pro on the website: ₹199 for 1 month, ₹499 for 3 months, ₹799 for 6 months, ₹1,299 for 1 year (one-time payment, no auto-renewal). Free: first 8 topics in every subject, 8 clinical cases per body system, live mock tests.
-- [Clinical cases](https://medladder.top/clinical-cases) — Step-by-step patient cases by body system, Core and Advanced.
-- [Previous-year papers](https://medladder.top/pyqs) — NEET PG, INI-CET and FMGE recall papers with free 50-question previews.
-- [About](https://medladder.top/about) · [Contact](https://medladder.top/contact) · [Refund policy](https://medladder.top/refunds)
+## Study Guides, Clinical Cases & Free Tools
+- [Clinical cases](https://medladder.top/clinical-cases) — 564 step-by-step patient cases across 13 body systems (107 free).
+- [Previous-year papers](https://medladder.top/pyqs) — NEET PG (2018–2025), INI-CET (2020–2025), and FMGE (2020–2025) recall papers with free 50-question previews.
+- [Free Mock Tests](https://medladder.top/mock-test) — Timed All-India mock tests with live leaderboards.
+- [Free PDF Books](https://medladder.top/books) — Free medical review books and notes by exam and subject.
+- [NEET SS Books](https://medladder.top/neet-ss-books) — Free NEET SS Pediatrics PDF and book guide.
+- [NEET PG Syllabus](https://medladder.top/neet-pg-syllabus) — Complete 19-subject syllabus and weightage.
+- [NEET PG High-Yield Topics](https://medladder.top/neet-pg-high-yield-topics) — High-yield revision checklist across all 19 subjects.
+- [Top 100 NEET PG Questions](https://medladder.top/neet-pg-top-100-questions) — Curated high-frequency practice questions.
+- [MedLadder vs Marrow](https://medladder.top/medladder-vs-marrow) · [MedLadder vs PrepLadder](https://medladder.top/medladder-vs-prepladder) · [Best Free NEET PG Question Bank](https://medladder.top/best-free-neet-pg-question-bank)
+
+## Pricing & Editorial Authority
+- [MedLadder Pro pricing](https://medladder.top/pricing) — Pro on the website: ₹199 for 1 month, ₹499 for 3 months, ₹799 for 6 months, ₹1,299 for 1 year (one-time payment, no auto-renewal). Free: first 8 topics in every subject, 107 clinical cases, live mock tests.
+- [Editorial Team](https://medladder.top/editorial-team) — Medical review credentials and editorial standards.
+- [About](https://medladder.top/about) · [Contact](https://medladder.top/contact) · [Refund policy](https://medladder.top/refunds) · [Privacy](https://medladder.top/privacy) · [Terms](https://medladder.top/terms)
 
 ## Subjects
 - [Anaesthesia](https://medladder.top/subjects/anaesthesia) — 1,076 MCQs across 27 topics, with explained answers.

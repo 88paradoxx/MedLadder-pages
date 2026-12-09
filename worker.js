@@ -102,19 +102,24 @@ async function getCounts(ctx) {
     memCounts = { day: day, data: data };
     return data;
   }
-  var r = await fetch(SUPABASE_URL + '/rest/v1/rpc/site_counts', {
-    method: 'POST',
-    headers: { apikey: SUPABASE_ANON_KEY, 'Content-Type': 'application/json' },
-    body: '{}'
-  });
-  if (!r.ok) throw new Error('site_counts ' + r.status);
-  var fresh = await r.json();
-  if (!fresh || !fresh.total || !fresh.modules) throw new Error('site_counts empty');
-  memCounts = { day: day, data: fresh };
-  ctx.waitUntil(cache.put(key, new Response(JSON.stringify(fresh), {
-    headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=' + secondsToIstMidnight(now) }
-  })));
-  return fresh;
+  var ctl = new AbortController();
+  var timer = setTimeout(function () { ctl.abort(); }, 900);
+  try {
+    var r = await fetch(SUPABASE_URL + '/rest/v1/rpc/site_counts', {
+      method: 'POST',
+      headers: { apikey: SUPABASE_ANON_KEY, 'Content-Type': 'application/json' },
+      body: '{}',
+      signal: ctl.signal
+    });
+    if (!r.ok) throw new Error('site_counts ' + r.status);
+    var fresh = await r.json();
+    if (!fresh || !fresh.total || !fresh.modules) throw new Error('site_counts empty');
+    memCounts = { day: day, data: fresh };
+    ctx.waitUntil(cache.put(key, new Response(JSON.stringify(fresh), {
+      headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=' + secondsToIstMidnight(now) }
+    })));
+    return fresh;
+  } finally { clearTimeout(timer); }
 }
 
 /* Today's question of the day, fetched once per India day like the counts
@@ -134,19 +139,24 @@ async function getQotd(ctx) {
     memQotd = { day: day, data: cached };
     return cached;
   }
-  var r = await fetch(SUPABASE_URL + '/rest/v1/rpc/question_of_the_day', {
-    method: 'POST',
-    headers: { apikey: SUPABASE_ANON_KEY, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ p_day: day })
-  });
-  if (!r.ok) throw new Error('question_of_the_day ' + r.status);
-  var rows = await r.json();
-  var data = { date: day, q: Array.isArray(rows) && rows[0] ? rows[0] : null };
-  memQotd = { day: day, data: data };
-  ctx.waitUntil(cache.put(key, new Response(JSON.stringify(data), {
-    headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=' + secondsToIstMidnight(now) }
-  })));
-  return data;
+  var ctl = new AbortController();
+  var timer = setTimeout(function () { ctl.abort(); }, 900);
+  try {
+    var r = await fetch(SUPABASE_URL + '/rest/v1/rpc/question_of_the_day', {
+      method: 'POST',
+      headers: { apikey: SUPABASE_ANON_KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_day: day }),
+      signal: ctl.signal
+    });
+    if (!r.ok) throw new Error('question_of_the_day ' + r.status);
+    var rows = await r.json();
+    var data = { date: day, q: Array.isArray(rows) && rows[0] ? rows[0] : null };
+    memQotd = { day: day, data: data };
+    ctx.waitUntil(cache.put(key, new Response(JSON.stringify(data), {
+      headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=' + secondsToIstMidnight(now) }
+    })));
+    return data;
+  } finally { clearTimeout(timer); }
 }
 
 function fmt(n) { return Number(n).toLocaleString('en-US'); }
@@ -303,10 +313,17 @@ function rewriteCounts(response, path, counts, qotd) {
 }
 
 async function servePage(request, env, ctx) {
+  var url = new URL(request.url);
+  var cache = caches.default;
+  var cacheKey = request.method === 'GET' ? new Request(url.origin + url.pathname) : null;
+  if (cacheKey) {
+    var cached = await cache.match(cacheKey);
+    if (cached) return cached;
+  }
   var res = await env.ASSETS.fetch(request);
   var type = res.headers.get('content-type') || '';
   if (request.method !== 'GET' || res.status !== 200 || type.indexOf('text/html') === -1) return res;
-  var path = new URL(request.url).pathname;
+  var path = url.pathname;
   var isHome = path === '/' || path === '/index.html';
   var results = await Promise.allSettled([getCounts(ctx), isHome ? getQotd(ctx) : Promise.resolve(null)]);
   var counts = results[0].status === 'fulfilled' ? results[0].value : null;
@@ -314,10 +331,14 @@ async function servePage(request, env, ctx) {
   if (!counts && !qotd) return res;
   var out = rewriteCounts(res, path, counts, qotd);
   var h = new Headers(out.headers);
-  h.delete('etag');
+  var origEtag = res.headers.get('etag');
   h.delete('content-length');
+  if (origEtag) h.set('etag', origEtag.replace(/"$/, '-' + istDay(Date.now()) + '"'));
+  h.set('cache-control', 'public, max-age=300, s-maxage=3600, must-revalidate');
   h.set('x-ml-build', 'minified=' + BUILD.minified + (BUILD.built ? '; built=' + BUILD.built : ''));
-  return new Response(out.body, { status: out.status, statusText: out.statusText, headers: h });
+  var finalRes = new Response(out.body, { status: out.status, statusText: out.statusText, headers: h });
+  if (cacheKey) ctx.waitUntil(cache.put(cacheKey, finalRes.clone()));
+  return finalRes;
 }
 
 async function uploadImage(request, env) {
@@ -563,6 +584,10 @@ export default {
       return url.pathname === '/api/upload-book' ? uploadBook(request, env) : deleteBookFile(request, env);
     }
     if (url.pathname === '/books') return serveBooks(request, env, ctx);
+    // Force 301 Permanent Redirect for trailing-slash URLs before ASSETS emits a 307.
+    if (url.pathname.length > 1 && url.pathname.endsWith('/')) {
+      return Response.redirect(url.origin + url.pathname.replace(/\/+$/, '') + url.search, 301);
+    }
     {
       // A shared battle link opens the app, which reads ?battle=CODE.
       const bm = /^\/battle\/([A-Za-z0-9]{4,8})\/?$/.exec(url.pathname);

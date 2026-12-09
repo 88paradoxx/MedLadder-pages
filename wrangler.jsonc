@@ -34,7 +34,18 @@
       "/inicet*",
       "/landing*",
       "/best-free-neet-pg-question-bank*",
-      "/medladder-vs-*"
+      "/medladder-vs-*",
+      "/clinical-cases",
+      "/clinical-cases/*",
+      "/about*",
+      "/pricing*",
+      "/contact*",
+      "/editorial-team*",
+      "/mock-test*",
+      "/neet-ss-books*",
+      "/privacy*",
+      "/terms*",
+      "/refunds*"
     ]
   },
   "r2_buckets": [

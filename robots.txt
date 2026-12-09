@@ -1,8 +1,30 @@
 User-agent: *
 Allow: /
-
-# Keep the public app, landing page, subject pages, and exam guides discoverable.
 Disallow: /supabase/
 Disallow: /tools/
 Disallow: /battle/
+Disallow: /admin-mock
+
+# Explicit AI search & generative engine crawler allowances (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://medladder.top/sitemap.xml
