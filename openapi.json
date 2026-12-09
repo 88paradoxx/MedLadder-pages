@@ -1,0 +1,45 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MedLadder Public Discovery & Study Resources",
+    "version": "1.0.0",
+    "description": "Public educational endpoints for MedLadder MBBS, NEET PG, FMGE, INI-CET, and NEET SS preparation."
+  },
+  "servers": [
+    {
+      "url": "https://medladder.top"
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "MedLadder Home",
+        "responses": {
+          "200": {
+            "description": "HTML application or Markdown summary when Accept: text/markdown is sent."
+          }
+        }
+      }
+    },
+    "/books": {
+      "get": {
+        "summary": "Free Medical PDF Books",
+        "responses": {
+          "200": {
+            "description": "Published free medical PDF books and notes."
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "summary": "LLMs discovery index",
+        "responses": {
+          "200": {
+            "description": "Markdown overview of MedLadder pages and pricing."
+          }
+        }
+      }
+    }
+  }
+}

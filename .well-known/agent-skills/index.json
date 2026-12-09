@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "medladder-qbank",
+      "type": "skill-md",
+      "description": "Navigate and cite MedLadder medical MCQs, 844 topic guides, PYQ papers, clinical cases, and free PDF books.",
+      "url": "https://medladder.top/.well-known/agent-skills/medladder-qbank/SKILL.md",
+      "digest": "sha256:61ddc76448785f97efa69c345b63766a47bdcabcec62a12dba3b1c784426b9ed"
+    }
+  ]
+}

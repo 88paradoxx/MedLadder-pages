@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://medladder.top/",
+      "service-desc": [
+        {
+          "href": "https://medladder.top/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://medladder.top/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://medladder.top/",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

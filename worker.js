@@ -312,12 +312,48 @@ function rewriteCounts(response, path, counts, qotd) {
     .transform(response);
 }
 
+function htmlToMarkdown(html, pageUrl) {
+  var titleM = html.match(/<title>([\s\S]*?)<\/title>/i);
+  var descM = html.match(/<meta[^>]+name=["']description["'][^>]*content=["']([^"']*)["']/i);
+  var mainM = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
+  var body = mainM ? mainM[1] : html;
+  body = body
+    .replace(/<script[\s\S]*?<\/script>/gi, '')
+    .replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<nav[\s\S]*?<\/nav>/gi, '')
+    .replace(/<svg[\s\S]*?<\/svg>/gi, '')
+    .replace(/<h1[^>]*>([\s\S]*?)<\/h1>/gi, '\n# $1\n\n')
+    .replace(/<h2[^>]*>([\s\S]*?)<\/h2>/gi, '\n## $1\n\n')
+    .replace(/<h3[^>]*>([\s\S]*?)<\/h3>/gi, '\n### $1\n\n')
+    .replace(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, function (_, href, txt) {
+      var u = href.charAt(0) === '/' ? 'https://medladder.top' + href : href;
+      return '[' + txt.replace(/<[^>]+>/g, '').trim() + '](' + u + ')';
+    })
+    .replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, '- $1\n')
+    .replace(/<tr[^>]*>([\s\S]*?)<\/tr>/gi, '$1\n')
+    .replace(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/gi, '| $1 ')
+    .replace(/<(?:p|div|section|article|br)[^>]*>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&nbsp;/g, ' ')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+  var header = '';
+  if (titleM) header += '---\ntitle: "' + titleM[1].replace(/<[^>]+>/g, '').trim().replace(/"/g, '\\"') + '"\n';
+  if (descM) header += 'description: "' + descM[1].trim().replace(/"/g, '\\"') + '"\n';
+  header += 'url: "' + pageUrl + '"\n---\n\n';
+  return header + body + '\n';
+}
+
 async function servePage(request, env, ctx) {
   var url = new URL(request.url);
+  var accept = request.headers.get('accept') || '';
+  var wantsMarkdown = /(?:^|,)\s*text\/markdown\b/i.test(accept) && !/^\s*text\/html\b/i.test(accept);
   var cache = caches.default;
   var day = istDay(Date.now());
   var cacheKey = request.method === 'GET'
-    ? new Request(url.origin + url.pathname + '?__v=' + encodeURIComponent(BUILD.built || '') + '&d=' + day)
+    ? new Request(url.origin + url.pathname + '?__v=' + encodeURIComponent(BUILD.built || '') + '&d=' + day + (wantsMarkdown ? '&fmt=md' : ''))
     : null;
   if (cacheKey) {
     var cached = await cache.match(cacheKey);
@@ -328,6 +364,22 @@ async function servePage(request, env, ctx) {
   if (request.method !== 'GET' || res.status !== 200 || type.indexOf('text/html') === -1) return res;
   var path = url.pathname;
   var isHome = path === '/' || path === '/index.html';
+  if (wantsMarkdown) {
+    var rawHtml = await res.text();
+    var md = htmlToMarkdown(rawHtml, url.origin + path);
+    var mdHeaders = new Headers({
+      'content-type': 'text/markdown; charset=utf-8',
+      'vary': 'Accept',
+      'cache-control': 'public, max-age=300, s-maxage=3600',
+      'x-content-type-options': 'nosniff'
+    });
+    if (isHome) {
+      mdHeaders.set('link', '</.well-known/api-catalog>; rel="api-catalog", </llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"');
+    }
+    var mdRes = new Response(md, { status: 200, headers: mdHeaders });
+    if (cacheKey) ctx.waitUntil(cache.put(cacheKey, mdRes.clone()));
+    return mdRes;
+  }
   var results = await Promise.allSettled([getCounts(ctx), isHome ? getQotd(ctx) : Promise.resolve(null)]);
   var counts = results[0].status === 'fulfilled' ? results[0].value : null;
   var qotd = results[1].status === 'fulfilled' ? results[1].value : null;
@@ -336,7 +388,8 @@ async function servePage(request, env, ctx) {
   var h = new Headers(out.headers);
   var origEtag = res.headers.get('etag');
   h.delete('content-length');
-  if (origEtag) h.set('etag', origEtag.replace(/"$/, '-' + istDay(Date.now()) + '"'));
+  if (origEtag) h.set('etag', origEtag.replace(/"$/, '-' + day + '"'));
+  h.set('vary', 'Accept');
   h.set('cache-control', 'public, max-age=300, s-maxage=3600, must-revalidate');
   h.set('x-ml-build', 'minified=' + BUILD.minified + (BUILD.built ? '; built=' + BUILD.built : ''));
   var finalRes = new Response(out.body, { status: out.status, statusText: out.statusText, headers: h });

@@ -70,6 +70,7 @@ function keep(absPath) {
   if (!rel || rel.startsWith('..')) return false;
   const parts = rel.split(sep);
   if (EXCLUDE_ENTRIES.has(parts[0])) return false;
+  if (parts[0] === '.well-known') return true;
   if (EXCLUDE_SUFFIX.some((s) => rel.toLowerCase().endsWith(s))) return false;
   return true;
 }

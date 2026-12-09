@@ -15,6 +15,10 @@
 # pages feels instant. Served as a header so the CSP needs no inline script.
 /
   Speculation-Rules: "/speculation-rules.json"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"
+/.well-known/api-catalog
+  Content-Type: application/linkset+json
+  Cache-Control: public, max-age=3600
 /mock-test
   Speculation-Rules: "/speculation-rules.json"
 /neet-ss-books

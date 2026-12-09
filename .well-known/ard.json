@@ -12,7 +12,35 @@
             "url": "https://medladder.top/"
         },
         {
-            "description": "Sitemap listing discoverable pages on the MedLadder website.",
+            "description": "Concise LLM-friendly index of MedLadder exams, subjects, clinical cases, PYQs, and pricing.",
+            "displayName": "MedLadder llms.txt",
+            "identifier": "urn:air:medladder.top:document:llms",
+            "type": "text/markdown",
+            "url": "https://medladder.top/llms.txt"
+        },
+        {
+            "description": "564 clinical case vignettes across 13 body systems for NEET PG, INI-CET, and FMGE.",
+            "displayName": "MedLadder Clinical Cases",
+            "identifier": "urn:air:medladder.top:collection:clinical-cases",
+            "type": "text/html",
+            "url": "https://medladder.top/clinical-cases"
+        },
+        {
+            "description": "Previous-year recall papers for NEET PG, INI-CET, and FMGE with free previews.",
+            "displayName": "MedLadder Previous-Year Papers",
+            "identifier": "urn:air:medladder.top:collection:pyqs",
+            "type": "text/html",
+            "url": "https://medladder.top/pyqs"
+        },
+        {
+            "description": "Free medical PDF books and high-yield notes for MBBS, NEET PG, FMGE, INI-CET, and NEET SS.",
+            "displayName": "MedLadder Free Books",
+            "identifier": "urn:air:medladder.top:collection:books",
+            "type": "text/html",
+            "url": "https://medladder.top/books"
+        },
+        {
+            "description": "Sitemap index listing all discoverable pages on the MedLadder website.",
             "displayName": "MedLadder XML Sitemap",
             "identifier": "urn:air:medladder.top:catalog:sitemap",
             "type": "application/xml",
