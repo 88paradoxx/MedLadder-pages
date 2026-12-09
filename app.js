@@ -2618,10 +2618,6 @@ window.addEventListener('error', function (ev) {
           '<span>View my progress</span>' +
           '<svg class="dropdown-progress-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg>' +
           '</button>' +
-          '<button class="dropdown-action-btn" id="dropdownUiModeBtn">' +
-          '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>' +
-          (v2On() ? 'Switch to classic home' : 'Switch to new home') +
-          '</button>' +
           '<div class="dropdown-divider dropdown-divider-wide"></div>' +
           '<button class="dropdown-action-btn" id="authSignOutBtn">' +
           '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>' +
@@ -3003,15 +2999,6 @@ window.addEventListener('error', function (ev) {
             dropdown.classList.toggle('hidden', !isHidden);
             userBtn.classList.toggle('open', isHidden);
             userBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
-          };
-        }
-        var uiModeBtn = document.getElementById('dropdownUiModeBtn');
-        if (uiModeBtn) {
-          uiModeBtn.onclick = function (e) {
-            e.stopPropagation();
-            var dd = document.getElementById('authDropdown');
-            if (dd) dd.classList.add('hidden');
-            setUiMode(v2On() ? 'old' : 'new');
           };
         }
         var signOutBtn = document.getElementById('authSignOutBtn');
@@ -4956,259 +4943,13 @@ window.addEventListener('error', function (ev) {
         root.style.scrollBehavior = prev;
       }
 
-      function renderHome(force) {
+      function renderHome() {
         // Home is document-dependent (home-only scripts, URL, title, tags):
         // on any other document, load the real homepage instead of
         // rendering home content in place and dropping pieces of it.
         if (window.location.pathname !== '/' && window.location.pathname !== '/index.html' && window.location.pathname !== '') { goHomeFromSeo(); return; }
-        if (v2On()) { state.screen = 'home'; renderHomeV2(); return; }
-        clearTimer();
-        releaseQuizPayload();
         state.screen = 'home';
-        trackPageView('/', 'home');
-        scrollToPageTop();
-        if (app) {
-          app.classList.remove('screen-quiz', 'screen-setup', 'screen-results');
-        }
-
-        var grid = document.getElementById('subjectGrid');
-        // The static shell includes a subject-grid placeholder. Rebuild it when
-        // the current home markup does not yet include the custom module entry.
-        var alreadyRendered = !force && !!grid && grid.children.length > 0 && !!document.getElementById('customModuleCard');
-
-        if (!alreadyRendered) {
-          var rows = SUBJECT_INDEX.map(function (s, i) {
-            var p = progress[s.subjectId + ':all'];
-            var scoreHtml = '';
-            if (p && p.done > 0) {
-              var scorePct = Math.round((p.correct / p.done) * 100);
-              scoreHtml = '<span class="score-pill">✓ ' + scorePct + '% last run</span>';
-            }
-            var slug = s.name.toLowerCase().replace(/&/g, '-').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-            var iconHtml = '<img src="/assets/subjects-webp/' + slug + '.webp" alt="' + esc(s.name) + '" class="subject-icon-img" width="36" height="36" loading="lazy">';
-            return (
-              '<button class="item" data-sid="' + s.subjectId + '" data-cat="' + s.cat + '" data-name="' + esc(s.name.toLowerCase()) + '" style="animation-delay:' + (Math.min(i, 12) * 0.02) + 's">' +
-              '<div class="item-icon-box">' + iconHtml + '</div>' +
-              '<div class="info">' +
-              '<span class="item-category-tag">' + s.catLabel + '</span>' +
-              '<span class="cname">' + esc(s.name) + scoreHtml + '</span>' +
-              '<span class="cmeta">' + s.questionCount.toLocaleString() + ' questions · ' + s.moduleCount + ' topics</span>' +
-              '</div>' +
-              '<span class="arrow">›</span>' +
-              '</button>'
-            );
-          }).join('');
-
-          // Build PYQ Bank collapsible section
-          var isProUser = isUserPro(currentUser);
-          var pyqCardsHtml = PYQ_EXAMS.map(function (exam) {
-            var coverageHtml = exam.coverage ? '<span class="pyq-year-badge">📅 ' + esc(exam.coverage) + '</span>' : '';
-            var lockHtml = isProUser
-              ? '<span class="pyq-exam-lock unlocked" style="margin-left:auto;flex-shrink:0;font-size:10px;font-weight:800;padding:3px 8px;border-radius:999px;background:rgba(34,197,94,.12);color:#16a34a;border:1px solid rgba(34,197,94,.3);">✓ UNLOCKED</span>'
-              : '<span class="pyq-exam-lock">🔒 PRO</span>';
-            return '<button class="pyq-exam-card" data-pyq-exam="' + esc(exam.id) + '" title="' + esc(exam.label) + '">' +
-              '<span class="pyq-exam-icon">' + exam.icon + '</span>' +
-              '<span class="pyq-exam-info">' +
-              '<strong>' + esc(exam.name) + '</strong>' +
-              '<span>' + esc(exam.label) + '</span>' +
-              coverageHtml +
-              '</span>' +
-              lockHtml +
-              '</button>';
-          }).join('');
-
-          var pyqSectionHtml =
-            '<div class="pyq-section-wrap">' +
-            '<button class="pyq-section-header" id="pyqBankToggle" aria-expanded="' + pyqExpanded + '">' +
-            '<div class="pyq-header-left">' +
-            '<span class="pyq-header-icon">📚</span>' +
-            '<div class="pyq-header-text">' +
-            '<strong>Previous Year Questions (PYQ Bank)</strong>' +
-            '<span>NEET PG · INICET · AIIMS · NEET SS · FMGE — Pro Feature</span>' +
-            '</div>' +
-            '</div>' +
-            '<div class="pyq-header-right">' +
-            (isProUser
-              ? '<span class="pyq-pro-badge unlocked" style="font-size:9.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:linear-gradient(135deg,#10b981,#059669);color:#fff;box-shadow:0 2px 8px rgba(16,185,129,.3);">✓ UNLOCKED</span>'
-              : '<span class="pyq-pro-badge">⭐ PRO</span>') +
-            '<span class="pyq-chevron' + (pyqExpanded ? ' open' : '') + '">▾</span>' +
-            '</div>' +
-            '</button>' +
-            '<div class="pyq-cards-wrap' + (pyqExpanded ? ' open' : '') + '" id="pyqCardsWrap">' +
-            '<div class="pyq-cards-grid">' + pyqCardsHtml + '</div>' +
-            '</div>' +
-            '</div>';
-
-          app.innerHTML =
-            '<header class="masthead glass" role="banner">' +
-            '<a href="/" class="brand" style="text-decoration:none;"><span class="brand-icon" style="overflow:hidden;display:inline-flex;align-items:center;justify-content:center;"><img src="/icons/icon-72.webp" alt="" width="72" height="72" style="width:100%;height:100%;border-radius:inherit;display:block;object-fit:cover;"></span><span>MedLadder</span></a>' +
-            '<span class="right"><span class="stat"><span class="stat-dot"></span>' + totalQuestions().toLocaleString() + ' MCQs</span>' + proHeaderBtnHtml() + authBtnHtml() + themeBtnHtml() + '</span>' +
-            '</header>' +
-            '<main id="mainContent" role="main">' +
-            '<div class="hero-wrap">' +
-            '<div class="hero-eyebrow">⚡ FMGE · NEET PG · INI-CET · NEET SS</div>' +
-            '<h1 class="title">Med<span class="brand-gradient">Ladder</span></h1>' +
-            '<p class="subtitle">Your climb through MBBS, FMGE, NEET PG, INICET &amp; NEET SS — ' + SUBJECT_INDEX.length + ' subjects, ' + totalQuestions().toLocaleString() + ' MCQs including Previous Year Questions. Pick a subject or launch a PYQ test.</p>' +
-            '<div class="bento-bar">' +
-            '<div class="bento-stat"><div class="bento-stat-num">' + SUBJECT_INDEX.length + '</div><div class="bento-stat-lbl">Subjects</div></div>' +
-            '<div class="bento-stat"><div class="bento-stat-num">' + totalTopics() + '</div><div class="bento-stat-lbl">Topics</div></div>' +
-            '<div class="bento-stat"><div class="bento-stat-num">' + totalQuestions().toLocaleString() + '</div><div class="bento-stat-lbl">Total MCQs</div></div>' +
-            '<div class="bento-stat"><div class="bento-stat-num">5 Exams</div><div class="bento-stat-lbl">PYQ Papers</div></div>' +
-            '</div>' +
-            '<div class="home-controls">' +
-            '<div class="home-search-wrap">' +
-            '<span class="home-search-icon">🔍</span>' +
-            '<input type="text" id="homeSearchInput" class="home-search-input" placeholder="Search 19 subjects or keywords (e.g. Anatomy, Cardiology, Surgery)..." autocomplete="off" />' +
-            '<button class="home-search-clear hidden" id="homeSearchClear">✕</button>' +
-            '</div>' +
-            '<div class="category-tabs">' +
-            '<button class="cat-tab' + (activeHomeCategory === 'all' ? ' active' : '') + '" data-filter="all">All (19)</button>' +
-            '<button class="cat-tab' + (activeHomeCategory === 'pre' ? ' active' : '') + '" data-filter="pre">Pre-Clinical (3)</button>' +
-            '<button class="cat-tab' + (activeHomeCategory === 'para' ? ' active' : '') + '" data-filter="para">Para-Clinical (4)</button>' +
-            '<button class="cat-tab' + (activeHomeCategory === 'clinical' ? ' active' : '') + '" data-filter="clinical">Clinical (12)</button>' +
-            '<button class="cat-tab' + (activeHomeCategory === 'pyq' ? ' active' : '') + '" data-filter="pyq">⭐ PYQ Banks (5)</button>' +
-            '</div>' +
-            '</div>' +
-            '</div>' +
-            '<div class="quick-actions-label">Quick actions</div>' +
-            '<div class="quick-actions-grid" id="quickActionsGrid">' +
-            '<div class="custom-module-card" id="customModuleCard" role="button" tabindex="0">' +
-            '<span class="custom-module-icon">🧩</span>' +
-            '<span class="custom-module-copy"><strong>Custom Module</strong></span>' +
-            '<span class="custom-module-arrow">›</span>' +
-            '</div>' +
-            bookmarksHomeCardHtml() +
-            '</div>' +
-            '<div class="section-divider divider-subjects"></div>' +
-            '<div class="subject-grid" id="subjectGrid">' + rows + '</div>' +
-            '<div id="homeNoMatch" class="no-match-card hidden">No subjects match your search.</div>' +
-            '<div class="section-divider divider-pyq"></div>' +
-            pyqSectionHtml +
-            modeNoteHtml() +
-            '</main>' +
-            footerHtml(); hideStaticFooter();
-        }
-
-        function setPyqExpanded(expanded) {
-          pyqExpanded = expanded;
-          var wrap = document.getElementById('pyqCardsWrap');
-          var toggle = document.getElementById('pyqBankToggle');
-          var chevron = toggle ? toggle.querySelector('.pyq-chevron') : document.querySelector('.pyq-chevron');
-          if (wrap) wrap.classList.toggle('open', pyqExpanded);
-          if (chevron) chevron.classList.toggle('open', pyqExpanded);
-          if (toggle) toggle.setAttribute('aria-expanded', pyqExpanded ? 'true' : 'false');
-        }
-
-        function wireHomeEvents() {
-          wireThemeBtn();
-          wireAuthControls();
-          wireRipples('.item, .reset-link, .auth-btn, .btn-go-pro, .cat-tab');
-          app.querySelectorAll('.item[data-sid]').forEach(function (btn) {
-            btn.onclick = function () { renderModuleList(parseInt(btn.getAttribute('data-sid'), 10)); };
-          });
-          var customModuleCard = document.getElementById('customModuleCard');
-          if (customModuleCard) {
-            customModuleCard.onclick = function () { setupChoice.count = 'all'; renderCustomSetup(); };
-            customModuleCard.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setupChoice.count = 'all'; renderCustomSetup(); } };
-          }
-          // Bookmarks card: injected here too so cached home renders (which
-          // skip the full rebuild) still get it.
-          var bmHomeCard = document.getElementById('bookmarksHomeCard');
-          if (!bmHomeCard && customModuleCard && customModuleCard.parentNode) {
-            customModuleCard.insertAdjacentHTML('afterend', bookmarksHomeCardHtml());
-            bmHomeCard = document.getElementById('bookmarksHomeCard');
-          }
-          if (bmHomeCard) {
-            bmHomeCard.onclick = function () { renderBookmarks(); };
-            bmHomeCard.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); renderBookmarks(); } };
-          }
-          var resetBtn = document.getElementById('resetAll');
-          if (resetBtn) {
-            resetBtn.onclick = function () { resetAllProgress(); };
-          }
-
-          // Search filter logic
-          var searchInput = document.getElementById('homeSearchInput');
-          var searchClear = document.getElementById('homeSearchClear');
-          var grid = document.getElementById('subjectGrid');
-          var noMatch = document.getElementById('homeNoMatch');
-
-          var searchTrackTimer = null;
-          function filterHomeSubjects() {
-            var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
-            if (searchClear) searchClear.classList.toggle('hidden', q.length === 0);
-            var items = grid ? grid.querySelectorAll('.item[data-sid]') : [];
-            var visible = 0;
-            items.forEach(function (el) {
-              var cat = el.getAttribute('data-cat') || '';
-              var name = el.getAttribute('data-name') || '';
-              var matchesCat = (activeHomeCategory === 'all' || cat === activeHomeCategory);
-              var matchesSearch = (!q || name.indexOf(q) !== -1);
-              var show = matchesCat && matchesSearch;
-              el.classList.toggle('hidden', !show);
-              if (show) visible++;
-            });
-            if (noMatch) noMatch.classList.toggle('hidden', visible > 0);
-
-            if (q.length >= 3) {
-              clearTimeout(searchTrackTimer);
-              searchTrackTimer = setTimeout(function () {
-                trackEvent('search', { search_term: q, results_count: visible });
-              }, 600);
-            }
-          }
-
-          if (searchInput) searchInput.oninput = filterHomeSubjects;
-          if (searchClear) {
-            searchClear.onclick = function () {
-              searchInput.value = '';
-              filterHomeSubjects();
-              searchInput.focus();
-            };
-          }
-
-          // Category tab filter logic
-          app.querySelectorAll('.cat-tab[data-filter]').forEach(function (tab) {
-            tab.onclick = function () {
-              var f = tab.getAttribute('data-filter');
-              if (f === 'pyq') {
-                setPyqExpanded(true);
-                var toggle = document.getElementById('pyqBankToggle');
-                if (toggle) {
-                  toggle.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-                return;
-              }
-              activeHomeCategory = f;
-              app.querySelectorAll('.cat-tab').forEach(function (t) { t.classList.remove('active'); });
-              tab.classList.add('active');
-              filterHomeSubjects();
-            };
-          });
-
-          // PYQ Bank toggle (single idempotent onclick)
-          var pyqToggle = document.getElementById('pyqBankToggle');
-          if (pyqToggle) {
-            pyqToggle.onclick = function (e) {
-              e.preventDefault();
-              setPyqExpanded(!pyqExpanded);
-            };
-          }
-
-          // PYQ exam card clicks
-          app.querySelectorAll('.pyq-exam-card[data-pyq-exam]').forEach(function (btn) {
-            btn.onclick = function () {
-              var examId = btn.getAttribute('data-pyq-exam');
-              renderPYQSetup(examId);
-            };
-          });
-
-          updateMastheadAuth();
-          updateModeNote();
-          updatePyqSectionLocks();
-        }
-
-        wireHomeEvents();
+        renderHomeV2();
       }
 
       // ---------- PYQ SETUP: configure and launch a PYQ quiz ----------
@@ -7490,21 +7231,9 @@ window.addEventListener('error', function (ev) {
       // attempt_answers rows); nothing here writes anything new.
       // ======================================================================
       var V2_KEY = 'ml_ui';
-      function setUiMode(mode) {
-        try { localStorage.setItem(V2_KEY, mode); } catch (e) {}
-        try {
-          if (/[?&]ui=/.test(window.location.search || '')) history.replaceState(null, '', window.location.pathname + window.location.hash);
-        } catch (e) {}
-        renderHome(true);
-        if (typeof updateMastheadAuth === 'function') updateMastheadAuth();
-      }
       function v2On() {
-        try {
-          var m = /[?&]ui=(new|old)\b/.exec(window.location.search || '');
-          if (m) localStorage.setItem(V2_KEY, m[1]);
-          // The new home is the default; ?ui=old keeps the classic one.
-          return localStorage.getItem(V2_KEY) !== 'old';
-        } catch (e) { return true; }
+        try { localStorage.removeItem(V2_KEY); } catch (e) {}
+        return true;
       }
 
       // ---- review history ---------------------------------------------------
