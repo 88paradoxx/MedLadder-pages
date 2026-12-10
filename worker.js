@@ -95,7 +95,7 @@ async function getCounts(ctx) {
   var day = istDay(now);
   if (memCounts && memCounts.day === day) return memCounts.data;
   var cache = caches.default;
-  var key = new Request('https://medladder.top/__site_counts/' + day);
+  var key = new Request('https://medladder.top/__site_counts/' + day + '-' + BAKED.total);
   var hit = await cache.match(key);
   if (hit) {
     var data = await hit.json();
