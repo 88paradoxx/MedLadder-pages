@@ -3330,7 +3330,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000119,
     "name": "Medicine",
-    "questionCount": 3677,
+    "questionCount": 3678,
     "moduleCount": 86,
     "modules": [
       {
@@ -3793,7 +3793,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m53",
         "name": "Cerebral Neurology: Dementia, Death and Coma",
         "section": "Nervous System",
-        "questionCount": 60
+        "questionCount": 61
       },
       {
         "id": 465,
@@ -4733,7 +4733,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000122,
     "name": "Pediatrics",
-    "questionCount": 1524,
+    "questionCount": 1523,
     "moduleCount": 43,
     "modules": [
       {
@@ -4748,7 +4748,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m1",
         "name": "Diseases in Neonates requiring Special Care",
         "section": "Neonatology",
-        "questionCount": 62
+        "questionCount": 61
       },
       {
         "id": 577,
