@@ -337,7 +337,7 @@ const write = (file, next) => {
   return true;
 };
 
-let sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+let sitemap = fs.readFileSync(path.join(ROOT, 'sitemap-cases.xml'), 'utf8');
 const origSitemap = sitemap;
 sitemap = updateSitemap(sitemap, today);
 let anyHub = false;
@@ -348,7 +348,7 @@ for (const [slug, id] of REGIONS) {
 }
 const template = fs.readFileSync(path.join(HUB_DIR, 'cardiovascular', 'index.html'), 'utf8');
 if (write(path.join(HUB_DIR, 'index.html'), buildIndex(template, all, today)) || anyHub) sitemap = bumpLastmod(sitemap, `${SITE}/clinical-cases`, today);
-if (sitemap !== origSitemap) write(path.join(ROOT, 'sitemap.xml'), sitemap);
+if (sitemap !== origSitemap) write(path.join(ROOT, 'sitemap-cases.xml'), sitemap);
 
 const sum = Object.values(all).reduce((s, r) => s + r.total, 0);
 for (const w of warnings) console.warn('warn:', w);
