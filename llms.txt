@@ -1,6 +1,6 @@
 # MedLadder
 
-> Medical entrance exam question bank for MBBS, FMGE, NEET PG, INI-CET and NEET SS preparation — 50,191 multiple-choice questions (43,254 subject-wise across 19 subjects and 1098 topics, plus 6,937 previous-year questions) with textbook-referenced explanations.
+> Medical entrance exam question bank for MBBS, FMGE, NEET PG, INI-CET and NEET SS preparation — 49,604 multiple-choice questions (42,667 subject-wise across 19 subjects and 1101 topics, plus 6,937 previous-year questions) with textbook-referenced explanations.
 
 ## Main Pages
 - [MedLadder Home](https://medladder.top/) — Medical MCQ question bank and study dashboard.
@@ -26,25 +26,25 @@
 - [About](https://medladder.top/about) · [Contact](https://medladder.top/contact) · [Refund policy](https://medladder.top/refunds) · [Privacy](https://medladder.top/privacy) · [Terms](https://medladder.top/terms)
 
 ## Subjects
-- [Anaesthesia](https://medladder.top/subjects/anaesthesia) — 1,664 MCQs across 45 topics, with explained answers.
-- [Anatomy](https://medladder.top/subjects/anatomy) — 2,773 MCQs across 70 topics, with explained answers.
-- [Biochemistry](https://medladder.top/subjects/biochemistry) — 2,020 MCQs across 44 topics, with explained answers.
-- [Dermatology](https://medladder.top/subjects/dermatology) — 1,247 MCQs across 35 topics, with explained answers.
-- [ENT](https://medladder.top/subjects/ent) — 1,664 MCQs across 51 topics, with explained answers.
-- [Forensic Medicine](https://medladder.top/subjects/forensic-medicine) — 1,347 MCQs across 36 topics, with explained answers.
-- [Medicine](https://medladder.top/subjects/medicine) — 4,359 MCQs across 99 topics, with explained answers.
-- [Microbiology](https://medladder.top/subjects/microbiology) — 2,253 MCQs across 49 topics, with explained answers.
-- [OB & G](https://medladder.top/subjects/ob-g) — 2,455 MCQs across 59 topics, with explained answers.
-- [Ophthalmology](https://medladder.top/subjects/ophthalmology) — 1,845 MCQs across 36 topics, with explained answers.
-- [Orthopaedics](https://medladder.top/subjects/orthopaedics) — 1,898 MCQs across 43 topics, with explained answers.
-- [Pathology](https://medladder.top/subjects/pathology) — 2,995 MCQs across 82 topics, with explained answers.
-- [Pediatrics](https://medladder.top/subjects/pediatrics) — 2,018 MCQs across 55 topics, with explained answers.
-- [Pharmacology](https://medladder.top/subjects/pharmacology) — 2,711 MCQs across 75 topics, with explained answers.
-- [Physiology](https://medladder.top/subjects/physiology) — 2,355 MCQs across 57 topics, with explained answers.
-- [PSM](https://medladder.top/subjects/psm) — 2,864 MCQs across 67 topics, with explained answers.
-- [Psychiatry](https://medladder.top/subjects/psychiatry) — 1,452 MCQs across 46 topics, with explained answers.
-- [Radiology](https://medladder.top/subjects/radiology) — 1,410 MCQs across 31 topics, with explained answers.
-- [Surgery](https://medladder.top/subjects/surgery) — 3,213 MCQs across 77 topics, with explained answers.
+- [Anaesthesia](https://medladder.top/subjects/anaesthesia) — 1,589 MCQs across 45 topics, with explained answers.
+- [Anatomy](https://medladder.top/subjects/anatomy) — 2,652 MCQs across 70 topics, with explained answers.
+- [Biochemistry](https://medladder.top/subjects/biochemistry) — 1,914 MCQs across 44 topics, with explained answers.
+- [Dermatology](https://medladder.top/subjects/dermatology) — 1,208 MCQs across 35 topics, with explained answers.
+- [ENT](https://medladder.top/subjects/ent) — 1,567 MCQs across 51 topics, with explained answers.
+- [Forensic Medicine](https://medladder.top/subjects/forensic-medicine) — 1,302 MCQs across 36 topics, with explained answers.
+- [Medicine](https://medladder.top/subjects/medicine) — 4,649 MCQs across 99 topics, with explained answers.
+- [Microbiology](https://medladder.top/subjects/microbiology) — 2,181 MCQs across 49 topics, with explained answers.
+- [OB & G](https://medladder.top/subjects/ob-g) — 2,389 MCQs across 59 topics, with explained answers.
+- [Ophthalmology](https://medladder.top/subjects/ophthalmology) — 1,780 MCQs across 36 topics, with explained answers.
+- [Orthopaedics](https://medladder.top/subjects/orthopaedics) — 1,798 MCQs across 43 topics, with explained answers.
+- [Pathology](https://medladder.top/subjects/pathology) — 3,246 MCQs across 82 topics, with explained answers.
+- [Pediatrics](https://medladder.top/subjects/pediatrics) — 1,912 MCQs across 55 topics, with explained answers.
+- [Pharmacology](https://medladder.top/subjects/pharmacology) — 2,604 MCQs across 75 topics, with explained answers.
+- [Physiology](https://medladder.top/subjects/physiology) — 2,280 MCQs across 57 topics, with explained answers.
+- [PSM](https://medladder.top/subjects/psm) — 2,767 MCQs across 67 topics, with explained answers.
+- [Psychiatry](https://medladder.top/subjects/psychiatry) — 1,373 MCQs across 46 topics, with explained answers.
+- [Radiology](https://medladder.top/subjects/radiology) — 1,385 MCQs across 31 topics, with explained answers.
+- [Surgery](https://medladder.top/subjects/surgery) — 3,189 MCQs across 77 topics, with explained answers.
 
 ## Discovery
 - [Sitemap](https://medladder.top/sitemap.xml) — Full list of indexable MedLadder URLs.
