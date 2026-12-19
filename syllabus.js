@@ -1805,7 +1805,7 @@ window.SYLLABUS_DATA = [
   {
     "subjectId": 1000185,
     "name": "Microbiology",
-    "questionCount": 2415,
+    "questionCount": 2412,
     "moduleCount": 49,
     "modules": [
       {
@@ -1883,7 +1883,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m5",
         "name": "Corynebacterium, Listeria and Actinomyces",
         "section": "Bacteriology",
-        "questionCount": 41
+        "questionCount": 40
       },
       {
         "id": 196,
@@ -2051,7 +2051,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m34",
         "name": "Respiratory Viruses - Orthomyxo, Paramyxo and Adenoviruses",
         "section": "Virology",
-        "questionCount": 43
+        "questionCount": 42
       },
       {
         "id": 762,
@@ -2093,7 +2093,7 @@ window.SYLLABUS_DATA = [
         "moduleId": "m22",
         "name": "Superficial and Systemic Mycoses",
         "section": "Mycology",
-        "questionCount": 93
+        "questionCount": 92
       },
       {
         "id": 213,
@@ -7551,4 +7551,4 @@ window.SYLLABUS_DATA = [
     ]
   }
 ];
-window.SYLLABUS_TOTALS = {"total":54928,"pyq":6937,"topics":1101,"bank":47991};
+window.SYLLABUS_TOTALS = {"total":54925,"pyq":6937,"topics":1101,"bank":47988};
