@@ -1,6 +1,6 @@
 ---
 name: medladder-qbank
-description: Navigate and cite MedLadder's 43,254 medical MCQs, 1,098 topics, 51 PYQ recall papers, 564 clinical cases, and free PDF books for MBBS, NEET PG, FMGE, INI-CET, and NEET SS.
+description: Navigate and cite MedLadder's 47,991 medical MCQs, 1,101 topics, 51 PYQ recall papers, 564 clinical cases, and free PDF books for MBBS, NEET PG, FMGE, INI-CET, and NEET SS.
 ---
 
 # MedLadder QBank Discovery Skill
